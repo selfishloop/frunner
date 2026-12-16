@@ -1,6 +1,6 @@
 # Captures the Frunner window for README screenshots: opens it with the hotkey, types a query, saves a PNG of the window.
 # Usage: shot.ps1 -Query "usd" -Out docs\screenshots\rates.png [-Pad 40]
-param([string]$Query = '', [string]$Out, [int]$Pad = 40, [int]$Wait = 1500, [switch]$Settings, [string]$Hotkey = '^( )')
+param([string]$Query = '', [string]$Out, [int]$Pad = 40, [int]$Wait = 1500, [switch]$Settings, [string]$Hotkey = '^( )', [int]$FixedHeight = 0)
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 Add-Type @'
 using System; using System.Runtime.InteropServices;
@@ -33,6 +33,7 @@ $sb = New-Object System.Text.StringBuilder 256
 Write-Host ("window: '{0}' {1},{2} {3}x{4}" -f $sb, $r.L, $r.T, ($r.R - $r.L), ($r.B - $r.T))
 $x = [Math]::Max(0, $r.L - $Pad); $y = [Math]::Max(0, $r.T - $Pad)
 $w = ($r.R - $r.L) + 2 * $Pad; $hgt = ($r.B - $r.T) + 2 * $Pad
+if ($FixedHeight -gt 0) { $hgt = $FixedHeight }
 $bmp = New-Object System.Drawing.Bitmap $w, $hgt
 $g = [System.Drawing.Graphics]::FromImage($bmp)
 $g.CopyFromScreen($x, $y, 0, 0, (New-Object System.Drawing.Size $w, $hgt))

@@ -17,16 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/main.png" alt="Frunner main window" width="640">
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/content.png" alt="Search inside file contents" width="380">
-  <img src="docs/screenshots/mail.png" alt="Outlook mail search" width="380">
-</p>
-<p align="center">
-  <img src="docs/screenshots/rates.png" alt="Exchange rate" width="380">
-  <img src="docs/screenshots/system.png" alt="System tools, found despite a typo" width="380">
+  <img src="docs/screenshots/gallery.png" alt="Files, file contents, mail, system tools, exchange rates and calculator" width="780">
 </p>
 <p align="center"><sub>Sample data only: the files and mails in these screenshots are made up.</sub></p>
 
