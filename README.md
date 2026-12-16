@@ -1,35 +1,28 @@
-<p align="center">
-  <img src="assets/brand/frunner-logo.svg" alt="Frunner" width="96">
-</p>
+<div align="center">
+  <img src="assets/brand/frunner-logo.svg" alt="Frunner Logo" width="96" height="96" />
+  <h1>Frunner</h1>
+  <p><strong>Instant file search and app launcher for Windows</strong><br />Native AOT · Rust search engine · NTFS Fast Mode · File contents and Outlook mail search</p>
 
-<h1 align="center">Frunner</h1>
+  <p>
+    <a href="https://github.com/selfishloop/frunner/releases/latest"><img src="https://img.shields.io/badge/version-0.5.0-0ea5e9?style=flat-square" alt="Version 0.5.0" /></a>
+    <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1e293b?style=flat-square&logo=windows11&logoColor=38bdf8" alt="Windows x64" />
+    <img src="https://img.shields.io/badge/built%20with-.NET%2010%20%C2%B7%20WinUI%203-512bd4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10, WinUI 3" />
+    <img src="https://img.shields.io/badge/engine-Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust engine" />
+    <img src="https://img.shields.io/badge/search-NTFS%20MFT%20%2B%20content-10b981?style=flat-square" alt="NTFS MFT and content search" />
+    <img src="https://img.shields.io/badge/license-all%20rights%20reserved-6366f1?style=flat-square" alt="All rights reserved" />
+  </p>
 
-<p align="center">
-  Instant file search and app launcher for Windows.<br>
-  Press <kbd>Ctrl</kbd>+<kbd>Space</kbd>, type, hit <kbd>Enter</kbd>.
-</p>
+  <p><strong>English</strong> · <a href="#turkce">Türkçe</a> · <a href="#install">Install</a> · <a href="#features">Features</a> · <a href="#fast-mode-optional">Fast Mode</a> · <a href="https://github.com/selfishloop/frunner/releases">Releases</a></p>
+</div>
 
-<p align="center">
-  <a href="https://github.com/selfishloop/frunner/releases/latest"><img src="https://img.shields.io/badge/version-0.5.0-0ea5e9?style=flat-square" alt="Version 0.5.0" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1e293b?style=flat-square&logo=windows11&logoColor=38bdf8" alt="Windows x64" />
-  <img src="https://img.shields.io/badge/.NET-10%20%C2%B7%20WinUI%203%20%C2%B7%20Native%20AOT-512bd4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10, WinUI 3, Native AOT" />
-  <img src="https://img.shields.io/badge/search%20engine-Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust search engine" />
-  <img src="https://img.shields.io/badge/NTFS-MFT%20Fast%20Mode-10b981?style=flat-square" alt="NTFS MFT Fast Mode" />
-  <img src="https://img.shields.io/badge/UI-T%C3%BCrk%C3%A7e%20%C2%B7%20English-6366f1?style=flat-square" alt="Turkish and English UI" />
-  <img src="https://img.shields.io/badge/license-all%20rights%20reserved-64748b?style=flat-square" alt="All rights reserved" />
-</p>
+<br />
 
-<p align="center">
-  <a href="#install">Install</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#fast-mode-optional">Fast Mode</a> ·
-  <a href="#turkce">Türkçe</a>
-</p>
+<div align="center">
+  <img src="docs/screenshots/gallery.png" alt="Files, file contents, mail, system tools, exchange rates and calculator" width="920" />
+  <p><sub>Sample data only: the files and mails in these screenshots are made up.</sub></p>
+</div>
 
-<p align="center">
-  <img src="docs/screenshots/gallery.png" alt="Files, file contents, mail, system tools, exchange rates and calculator" width="780">
-</p>
-<p align="center"><sub>Sample data only: the files and mails in these screenshots are made up.</sub></p>
+---
 
 Frunner is a rewrite (2026, .NET 10, WinUI 3, Native AOT) of a launcher I started in 2010 and never finished.
 It is small, local-first and built for people who live in files and mail all day. Nothing you type leaves
