@@ -1,0 +1,143 @@
+# Elle yazılmış gerçekçi sınama cümleleri (eğitimde HİÇ kullanılmaz). Biçim: etiket|cümle. Yeni gerçek örnekler buraya eklenir.
+# Etiketler: file, mail, rate, calc, app, web, chat
+file|ihale şartnamesi son hali
+file|geçen hafta masaüstüne attığım excel
+file|tedarikçi fiyat listesi 2026 xlsx
+file|sözleşme taslağı v3 docx nerede
+file|müşteri sunumu pptx
+file|stok sayımı csv
+file|indirilenlerdeki pdf faturalar
+file|proje klasörü içinde teklif dosyası
+file|d sürücüsünde yedek zip
+file|ahmetin gönderdiği şartname dosyası
+file|logo png
+file|toplantı notları word
+file|bütçe tablosu güncel
+file|irsaliye scan jpg
+file|2025 yıllık rapor dosyası
+mail|ahmetten gelen son mail
+mail|tedarikçiyle yazışmalarım
+mail|fiyat teklifi maili kimden geldi
+mail|geçen hafta gelen fatura e-postaları
+mail|outlookta sipariş onayı
+mail|zeynepe gönderdiğim teklif
+mail|okunmamış mailler
+mail|müşteri şikayeti maili
+mail|toplantı daveti kim gönderdi
+mail|ödeme hatırlatması maili
+mail|ekinde pdf olan mailler
+mail|mehmetle ihale yazışması
+mail|kargo bilgisi gelen e-posta
+mail|dünkü mailime cevap geldi mi
+mail|gelen kutusunda sözleşme
+rate|dolar kuru
+rate|bugün euro ne kadar
+rate|250 dolar kaç lira
+rate|sterlin alış satış
+rate|100 euro kaç tl
+rate|usd try
+rate|dolar kaç oldu
+rate|merkez bankası döviz kuru
+rate|30 eylül euro kuru
+rate|1500 gbp kaç tl eder
+rate|frank kaç lira
+rate|dolar euro paritesi
+rate|yen kuru bugün
+rate|tcmb dolar satış
+rate|500 usd tl
+calc|125*8
+calc|1250 artı 340
+calc|450 un yüzde 18 i
+calc|(12+8)*3
+calc|1000 bölü 8
+calc|kdv dahil 1180 ise hariç kaç
+calc|36 çarpı 12
+calc|2500 + 17%
+calc|karekök 144
+calc|15 ile 25 toplamı
+calc|99 / 3
+calc|1.250,50 * 3
+calc|750 eksi 125
+calc|8 üzeri 3
+calc|12 kere 15
+app|chrome
+app|hesap makinesi
+app|excel aç
+app|outlook
+app|görev yöneticisi
+app|notepad
+app|ayarlar
+app|vs code aç
+app|spotify
+app|word başlat
+app|teams
+app|paint
+app|terminali aç
+app|zoom
+app|powershell
+web|istanbul hava durumu
+web|enflasyon nedir
+web|galatasaray maç sonucu
+web|iphone 15 fiyatı
+web|menemen nasıl yapılır
+web|en yakın eczane
+web|kdv oranları 2026
+web|ankara nüfusu
+web|bitcoin ne kadar oldu
+web|tesla model y yorumları
+web|nöbetçi eczane kadıköy
+web|vergi levhası nasıl alınır
+web|ps5 en ucuz
+web|ozon tabakası nedir
+web|trabzon yarın yağmur var mı
+chat|bana bir tebrik mesajı yaz
+chat|bu e-postayı daha kibar yaz
+chat|şu metni özetler misin
+chat|yeni ürün için slogan öner
+chat|toplantı için gündem maddeleri çıkar
+chat|bunu ingilizceye çevir
+chat|iş görüşmesi için cevap hazırla
+chat|satınalma sürecini bana anlat
+chat|dilekçe taslağı yazar mısın
+chat|bu cümleyi düzelt
+chat|tedarikçiye özür maili taslağı
+chat|sence hangisi daha iyi
+chat|bir şiir yaz
+chat|bunun avantajları dezavantajları neler
+chat|açıklayabilir misin
+# ---- 2. tur: eğitimde olmayan taze sınama cümleleri (claude-2 yazıldıktan SONRA ve ondan bağımsız yazıldı)
+file|yıllık bütçe planı xlsx
+file|geçen perşembe indirdiğim sözleşme
+file|logo klasörü
+file|ürün fotoğrafları jpg
+file|müşteri toplantı sunumu
+mail|firmadan gelen son teklif yazısı
+mail|ödeme bildirimi geldi mi
+mail|mehmet beyle ihale konuşması
+mail|toplantı daveti outlook
+mail|ürün iade talebi yazışması
+rate|kaç tl 750 euro
+rate|dolar kuru şu an
+rate|merkez bankası sterlin kuru
+rate|1000 dolar tl çevir
+rate|bugün euro alış fiyatı
+calc|1450 * 12
+calc|yüzde 18 kdv 2000 tl
+calc|75 bölü 3
+calc|(80+20)/5
+calc|600 nın yüzde 15i
+app|sticky notes
+app|ekran kaydı
+app|windows güvenliği
+app|zoom toplantısı başlat
+app|güç ayarları
+web|yarın istanbul yağmur
+web|rtx 4060 laptop fiyatı
+web|vergi borcu sorgulama
+web|dünya kupası finali kim kazandı
+web|kısa vadeli kredi faizi
+chat|bunu müşteriye nasıl söylerim
+chat|tedarikçi toplantısı için gündem öner
+chat|bu e-postayı özetle
+chat|resmi bir mektup taslağı hazırla
+chat|şunu ingilizce yaz

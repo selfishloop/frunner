@@ -1,0 +1,94 @@
+# Yazım hatalı gerçekçi sınama cümleleri (eğitimde HİÇ kullanılmaz). Biçim: etiket|cümle. Etiketler: file, mail, rate, calc, app, other
+rate|dolr kaç tl
+rate|euroo kuru
+rate|sterlin kuri
+rate|dolar kac tl bugn
+rate|avro ne kdr
+rate|dolarr kuru
+rate|usd tl kurr
+rate|100 dolr kc lira
+rate|1000 euor kaç tl
+rate|sterln alış fiyatı
+rate|frank kc tl
+rate|eur try kurru
+rate|dolr alis satis
+rate|yen kuru buguun
+rate|ruble kaç lıra
+rate|doalr kaç para
+rate|500 euro kaçtl
+rate|dolarkaçtl
+rate|euro bugun nekadar
+rate|gbp tlkuru
+rate|bugünkü dolr kuru
+rate|2500 sterlin kc tl eder
+rate|dolar eur parite kaç
+rate|merkez bnkası dolar
+rate|uro kaç lira
+rate|dollar kaç tl
+rate|eurro tl çevir
+mail|ahmeten gelen mail
+mail|faturaa maili
+mail|gelen kutusunda tklif maili
+mail|outlokta sipariş
+mail|mayl kutusu fatura
+mail|okunmamıs mailer
+mail|ahmetten gelen e-psota
+mail|tedarikçi mailni bul
+mail|zeynepe attğım mail
+mail|eposta geldimi
+mail|yazışmalarmı ara
+mail|mail attımı ahmet
+mail|ihle hakkinda yazısma
+mail|cevp bekleyen mailer
+mail|faturayı kim yolldı mail
+mail|müşteri tklif maili
+mail|toplantı davti maili
+mail|sipariş onay emaili
+mail|gelen mailerde ödeme
+mail|mehmet beyn son maili
+mail|outlook gelen kutsu
+mail|kargo bilgisi maıl
+mail|gönderilen mailerim
+mail|e-postamda şartnme
+mail|dün gelen maıller
+mail|ayşe hanımdan gelen epsota
+app|excell
+app|chrmoe
+app|hesap makinsi
+app|notpad
+app|wrod aç
+app|gorev yöneticisi
+app|outlok
+app|powerpont
+app|paınt
+app|ayarlr
+app|terminli aç
+app|tems
+app|vs cdoe
+app|spotfy
+app|zomm
+app|denetim masasi
+app|bluetoth ayarları
+app|calculatör
+app|exel aç
+app|chorme
+app|hesapmakinesi
+app|goreyöneticisi
+app|powrshell
+app|wındows ayarları
+app|notepadd
+app|slck
+app|firfox
+app|eksel aç
+other|hava drumu istanbul
+other|bnaa bir şiir yaz
+other|menemn tarifi
+other|bu metni özetle lütfn
+other|ankara istanbul uçak bileti fıyat
+other|bana mail taslağı yaz tedarikçye
+file|sözleşme tasalağı docx
+file|fatura pdff
+file|buğdet 2026 xlsx
+file|msaüstündeki rapor
+calc|125 çarpı 8 kdv dhail
+calc|1500 yüzde 18 i

@@ -1,0 +1,257 @@
+using System.IO.Compression;
+using System.Text;
+using System.Xml;
+
+namespace Frunner.Extract;
+
+/// <summary>docx, xlsx, pptx: zip içindeki XML'den metin. Akışla okur, sınır dolunca bırakır.</summary>
+internal static class OpenXmlReader
+{
+    private const string W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main";
+    private const string S = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
+    private const string A = "http://schemas.openxmlformats.org/drawingml/2006/main";
+
+    /// <summary>Tek bir XML parçasından okunacak en çok bayt (zip bombasına karşı).</summary>
+    internal const long MaxEntryBytes = 128L * 1024 * 1024;
+    /// <summary>Paylaşılan dize tablosunda tutulacak en çok karakter.</summary>
+    private const long MaxSharedChars = 16L * 1024 * 1024;
+
+    public static void Docx(ZipArchive zip, TextSink sink, CancellationToken ct)
+    {
+        var entry = zip.GetEntry("word/document.xml") ?? throw new InvalidDataException("word/document.xml yok");
+        using var r = Xml(entry);
+        int steps = 0;
+        bool more = r.Read();
+        while (more && !sink.Full)
+        {
+            if ((++steps & 0x3FF) == 0) ct.ThrowIfCancellationRequested();
+            if (r.NodeType == XmlNodeType.Element && r.NamespaceURI == W)
+            {
+                switch (r.LocalName)
+                {
+                    case "t":
+                        sink.Append(r.ReadElementContentAsString());
+                        more = !r.EOF;
+                        continue;
+                    case "delText":
+                    case "instrText":
+                        r.Skip();
+                        more = !r.EOF;
+                        continue;
+                    case "tab": sink.Add('\t'); break;
+                    case "br":
+                    case "cr": sink.Add('\n'); break;
+                    case "p": if (r.IsEmptyElement) sink.Add('\n'); break;
+                }
+            }
+            else if (r.NodeType == XmlNodeType.EndElement && r.NamespaceURI == W && r.LocalName == "p") sink.Add('\n');
+            more = r.Read();
+        }
+    }
+
+    public static void Pptx(ZipArchive zip, TextSink sink, CancellationToken ct)
+    {
+        var slides = zip.Entries.Where(e => IsPart(e.FullName, "ppt/slides/slide")).OrderBy(e => NumberOf(e.FullName)).ToList();
+        if (slides.Count == 0) throw new InvalidDataException("slayt yok");
+        var notes = zip.Entries.Where(e => IsPart(e.FullName, "ppt/notesSlides/notesSlide")).OrderBy(e => NumberOf(e.FullName));
+        foreach (var e in slides.Concat(notes))
+        {
+            if (sink.Full) return;
+            ct.ThrowIfCancellationRequested();
+            using var r = Xml(e);
+            bool more = r.Read();
+            while (more && !sink.Full)
+            {
+                if (r.NodeType == XmlNodeType.Element && r.NamespaceURI == A)
+                {
+                    if (r.LocalName == "t")
+                    {
+                        sink.Append(r.ReadElementContentAsString());
+                        more = !r.EOF;
+                        continue;
+                    }
+                    if (r.LocalName == "br") sink.Add('\n');
+                    else if (r.LocalName == "p" && r.IsEmptyElement) sink.Add('\n');
+                }
+                else if (r.NodeType == XmlNodeType.EndElement && r.NamespaceURI == A && r.LocalName == "p") sink.Add('\n');
+                more = r.Read();
+            }
+            sink.Add('\n');
+        }
+    }
+
+    public static void Xlsx(ZipArchive zip, TextSink sink, CancellationToken ct)
+    {
+        var sheets = zip.Entries.Where(e => IsPart(e.FullName, "xl/worksheets/sheet")).OrderBy(e => NumberOf(e.FullName)).ToList();
+        if (sheets.Count == 0) throw new InvalidDataException("sayfa yok");
+        AppendSheetNames(zip, sink);
+        var shared = ReadSharedStrings(zip, ct);
+        foreach (var e in sheets)
+        {
+            if (sink.Full) return;
+            ct.ThrowIfCancellationRequested();
+            using var r = Xml(e);
+            int steps = 0;
+            bool more = r.Read();
+            while (more && !sink.Full)
+            {
+                if ((++steps & 0x3FF) == 0) ct.ThrowIfCancellationRequested();
+                if (r.NodeType == XmlNodeType.Element && r.NamespaceURI == S && r.LocalName == "c")
+                {
+                    ReadCell(r, shared, sink);
+                    more = !r.EOF;
+                    continue;
+                }
+                if (r.NodeType == XmlNodeType.EndElement && r.NamespaceURI == S && r.LocalName == "row") sink.Add('\n');
+                more = r.Read();
+            }
+            sink.Add('\n');
+        }
+    }
+
+    private static void AppendSheetNames(ZipArchive zip, TextSink sink)
+    {
+        var entry = zip.GetEntry("xl/workbook.xml");
+        if (entry is null) return;
+        using var r = Xml(entry);
+        while (r.Read())
+        {
+            if (r.NodeType == XmlNodeType.Element && r.NamespaceURI == S && r.LocalName == "sheet")
+            {
+                var name = r.GetAttribute("name");
+                if (!string.IsNullOrEmpty(name)) { sink.Append(name); sink.Add('\n'); }
+            }
+        }
+    }
+
+    private static List<string> ReadSharedStrings(ZipArchive zip, CancellationToken ct)
+    {
+        var list = new List<string>();
+        var entry = zip.GetEntry("xl/sharedStrings.xml");
+        if (entry is null) return list;
+        long chars = 0;
+        using var r = Xml(entry);
+        bool more = r.Read();
+        while (more)
+        {
+            if (r.NodeType == XmlNodeType.Element && r.NamespaceURI == S && r.LocalName == "si")
+            {
+                var s = ReadSharedItem(r);
+                list.Add(s);
+                chars += s.Length;
+                if (chars > MaxSharedChars) break;
+                if ((list.Count & 0xFFF) == 0) ct.ThrowIfCancellationRequested();
+                more = !r.EOF;
+                continue;
+            }
+            more = r.Read();
+        }
+        return list;
+    }
+
+    /// <summary>Konumdaki <c>c</c> hücresini okur; bitince okuyucu hücrenin kapanışının ardındadır.</summary>
+    private static void ReadCell(XmlReader r, List<string> shared, TextSink sink)
+    {
+        string? type = r.GetAttribute("t");
+        string? value = null;
+        StringBuilder? inline = null;
+        if (!r.IsEmptyElement)
+        {
+            int depth = r.Depth;
+            r.Read();
+            while (!r.EOF && !(r.NodeType == XmlNodeType.EndElement && r.Depth == depth))
+            {
+                if (r.NodeType == XmlNodeType.Element && r.NamespaceURI == S)
+                {
+                    if (r.LocalName == "v") { value = r.ReadElementContentAsString(); continue; }
+                    if (r.LocalName == "rPh") { r.Skip(); continue; }
+                    if (r.LocalName == "t") { (inline ??= new()).Append(r.ReadElementContentAsString()); continue; } // yalnız <is> altında olur
+                }
+                r.Read();
+            }
+        }
+        r.Read();
+        string? text = type switch
+        {
+            "s" => int.TryParse(value, out var i) && i >= 0 && i < shared.Count ? shared[i] : null,
+            "inlineStr" => inline?.ToString(),
+            "str" or "d" => value,
+            null or "n" => value is { Length: > 0 and <= 20 } ? value : null,
+            _ => null, // b (mantıksal), e (hata)
+        };
+        if (!string.IsNullOrEmpty(text)) { sink.Append(text); sink.Add('\t'); }
+    }
+
+    /// <summary>Konumdaki <c>si</c> öğesinin metnini toplar; bitince okuyucu kapanışının ardındadır.</summary>
+    private static string ReadSharedItem(XmlReader r)
+    {
+        if (r.IsEmptyElement) { r.Read(); return ""; }
+        int depth = r.Depth;
+        StringBuilder? sb = null;
+        string? single = null;
+        r.Read();
+        while (!r.EOF && !(r.NodeType == XmlNodeType.EndElement && r.Depth == depth))
+        {
+            if (r.NodeType == XmlNodeType.Element && r.NamespaceURI == S)
+            {
+                if (r.LocalName == "rPh") { r.Skip(); continue; } // yazılış (furigana) metni
+                if (r.LocalName == "t")
+                {
+                    var t = r.ReadElementContentAsString();
+                    if (single is null && sb is null) single = t;
+                    else { sb ??= new StringBuilder(single); single = null; sb.Append(t); }
+                    continue;
+                }
+            }
+            r.Read();
+        }
+        r.Read();
+        return sb?.ToString() ?? single ?? "";
+    }
+
+    private static bool IsPart(string name, string prefix) =>
+        name.StartsWith(prefix, StringComparison.Ordinal) && name.EndsWith(".xml", StringComparison.Ordinal)
+        && name.IndexOf('/', prefix.LastIndexOf('/') + 1) < 0;
+
+    private static int NumberOf(string name)
+    {
+        var f = Path.GetFileNameWithoutExtension(name.AsSpan());
+        int i = f.Length;
+        while (i > 0 && char.IsAsciiDigit(f[i - 1])) i--;
+        return int.TryParse(f[i..], out var n) ? n : int.MaxValue;
+    }
+
+    private static XmlReader Xml(ZipArchiveEntry entry)
+    {
+        var settings = new XmlReaderSettings { DtdProcessing = DtdProcessing.Prohibit, XmlResolver = null, CloseInput = true };
+        return XmlReader.Create(new BoundedStream(entry.Open(), MaxEntryBytes), settings);
+    }
+
+    /// <summary>Açılmış (sıkıştırması çözülen) bayt sayısını sınırlar; aşılırsa bozuk sayılır.</summary>
+    private sealed class BoundedStream(Stream inner, long limit) : Stream
+    {
+        private long _read;
+        public override bool CanRead => true;
+        public override bool CanSeek => false;
+        public override bool CanWrite => false;
+        public override long Length => throw new NotSupportedException();
+        public override long Position { get => throw new NotSupportedException(); set => throw new NotSupportedException(); }
+        public override void Flush() { }
+        public override int Read(byte[] buffer, int offset, int count) => Read(buffer.AsSpan(offset, count));
+        public override int Read(Span<byte> buffer)
+        {
+            int n = inner.Read(buffer);
+            _read += n;
+            if (_read > limit) throw new InvalidDataException("parça çok büyük açılıyor");
+            return n;
+        }
+        public override long Seek(long offset, SeekOrigin origin) => throw new NotSupportedException();
+        public override void SetLength(long value) => throw new NotSupportedException();
+        public override void Write(byte[] buffer, int offset, int count) => throw new NotSupportedException();
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing) inner.Dispose();
+            base.Dispose(disposing);
+        }
+    }
+}

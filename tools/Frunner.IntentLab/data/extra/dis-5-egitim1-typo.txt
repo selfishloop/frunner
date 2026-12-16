@@ -1,0 +1,600 @@
+rate|350 çin yuani euroda kac eder
+app|çizim üzerinde çalışacağım inkscape uygulamasını bilgisayarda hemen aç
+other|örnek eposta imzasi hazırla
+file|serviss planı hangi klasörde
+mail|karsilik vermedigim okunmus epostalar
+mail|konu teslim tarihi olanlar
+app|onenote
+other|enyakın açık eczne
+app|ekran metni boyutunu ayarlıycam windows erisilebilirlik ayarını aç
+other|proforma ne demek
+other|işlerin önceliğini nasıl belirleyeceğimi örneklerle bana anlat
+other|metni almancaya cevır teslim tarihi kesinleşmedi
+app|ekran koruycu ayarları
+rate|euuro kaç türk lirası
+mail|gidenlerde amortisman dökümuu
+app|mysql workbench
+rate|16 eylul 2026 euro doviz alisi
+rate|hindistan rupsi 900 tl değeri
+rate|tcmb isvicre frank satışı 22 mart 2024
+calc|yüzde 18 kddv dahil 4720 liranın matrahı kac eder
+app|spotifyı çalıştır
+other|alanyaspor maç sonucu
+mail|geçen hafta cemree ile yaptığımız ödeme görüşmesini outlokta ara
+mail|selimin bana attığı kartvizit maili
+mail|başlığı boş olan ekli iletiler
+app|android studio aç
+rate|doların geçen çarşamba açıklanan alış değerini getir
+app|windows indirme klasorunun depolama temizleme ayarını aç
+rate|audtry kuru
+app|adobe acrobat reader
+rate|2600 lirayı ruble olarak göster
+other|zeytinyağlı enginar tarfi
+app|sesayarlari
+file|sozlesmeeyedek.zip
+calc|87 artıı 43 eksi 16
+app|klvaye kısayollarının erişilebilirlik ayarını aç
+app|ekran klavyesini getir
+rate|18,40 frang tl karsiligi
+app|şifre degiştirme sayfası
+rate|sek try satışş
+rate|gbptry efktif satış
+app|gelen kutuma bakacağım bilgisayardaki outlook programını benim için başlat
+app|masaüstü arkaplanını değiştirmek için windows duvar kağıdı ayarını aç
+app|rufuss aç
+app|winscp
+file|yerel dosyalarda eski kur excelinii arıyorum
+mail|deryanın teklifimize dönüş yaptığı son mail zincirini bul
+app|donanım hızlandrmalı gpu ayarı
+other|en yakın nöbetçi veteriner
+calc|42500 liralık toplamı 17 eşit takside bölersek kaç olur
+other|limonlu kek tarifi
+other|tedarikçiye daha düşük fiyat isteyen bir eposta taslağı oluştur
+mail|hakanın kasım ayindaki epostasına yanıt verip vermediğimi gelenlerde ara
+app|7zip
+other|avcılar noter adresii
+mail|paketleme çizimi maili hangi tedarikçiden gelmiş
+other|şu cümleyi düzlet onayınızdan sonra sevk ederiz
+mail|hakanın maili ekindekii dosya
+mail|teklifin geçerlilik süresini uzattığım son epostaya gelen cevabı bul
+other|yeni başlayan çalışana yollayacağım hoş geldin mailini olustur
+app|bilgisayarı yeniden başlatınca açılan programları ayarlayacağım windows ekranını getr
+rate|3500 lirayla alınabilecek euro miktarını güncel satış kurundan hesapla
+mail|maildemalzeme listesi
+rate|110 misir lirasi tl olark ne eder
+rate|güney kore wonu tl paritesi
+rate|rubele 420 kaç lira
+app|vluetooth ayarları
+app|ekran alıntısı aracını başlat
+calc|6400den 7040a cıkınca zam oranı yuzde kaç
+rate|150 danimarka kronu kaç euro
+mail|edaya attıgım ödeme tarihi maili
+app|iş hesabbi ekleme sayfası
+other|amortismanı bir makine örneği üzerinden basit bir dille açıkla
+calc|23500den yüzde 8 indirim düş kalan tutarı hesapla
+app|tarayici için varsayılan program secme ayarı
+rate|taylannd bahtı kaç lira
+rate|isviçre frangı satıl kaç
+rate|ruble satış
+mail|sinemin bana mail attigi son protokol
+app|anydeskki başlat
+rate|frankın dünkü döviz alışını bul
+rate|randın doviz satşını getir
+mail|ccyeeklendğim mail zinciri
+mail|okulmamış gümrük mailleri
+mail|satış müdürü kimleri mailde bilgiye koymuş
+app|yazici ekleme ekranı
+app|veritabani baglantisi için datagrip uygulamasını ac
+mail|doğrudan bana gelen son yönetim duyurusu epostası
+rate|28 yuann kaç sterlin eder
+rate|1400 ruble türk lirasına çevrilsin
+file|masaustune kaydettigim kargo teslim tutanaginin docx dosyasini ariyorum
+rate|pound başına kaç tl öderim
+mail|eposta arsivinde sevkiyat iadesi
+rate|cuma günkü kura göre 720 euro kaç lira yapıyordu
+app|geceışıgı ayarı
+rate|sterlib kaç lira bugün
+mail|arşivde kredi kartı ekstresi maili
+rate|birleşik arap emirlikleri dirhemi kaç tl
+other|geç teslimat için özür maili hazırla
+mail|okunmamıs yönetim duyurusu
+app|ağ sifirlama ekranı
+mail|buay gelen ödeme hatırlatmaları
+app|touchpad hassasyeti
+rate|norvec kronunun alis fiyati
+other|müşteri kazanmak için kampanya fikirleri öner
+rate|78 meksika pezosu bugunku tl degeri
+app|sql server management studio
+rate|5 riyal kaç tl ediyor
+mail|gelenkutusunda avans onayı
+mail|konu kur tablosu olan eposta
+rate|doalr tl alış
+app|veritabanına bağlanacağım dbeaver programını şimdi benim için başlat
+mail|gülce ödeme tarihi için mail yazmış mı
+rate|dünün tcmb usd alş fiyatını göster
+app|windowsun yüksek karşıtlık temalarını seçeceğim ayarr sayfasına git
+mail|kime burak olan epostalar
+calc|240 liralık 9 kutunun yuzde 20 kdvli toplamini hesapla
+app|hizmetler yönetim ekranı
+mail|hemmer yapıdan gelmiş iskonto mailii
+app|disk temizleme aracını çalıştır
+mail|11 şubatta hakanın gönderdiği dosya bağlantısı maili
+other|bu cumleyi daha kurumsal yaz siparişiniz bugün hazır olcak
+app|nodejs komut istemiini getir
+mail|cihan tedarik takvimini mail attımı gelenlerden bak
+mail|mail ekinde png olanlar
+other|epostaa taslağını biraz daha yumuşak hale getir
+app|wordü aç
+file|toplantinotlari klasörü
+rate|dolaravro paritesi
+rate|03.02.2026 tarihli merkez bankası dolar kuru
+other|ingilizceye çevir ürünler depoya ulaştı
+mail|pazartesi sabahı gelen döviz kuru duyurusu epostası
+mail|teklifimizi reddeden firma yazışması
+mail|gönderdiğim fiyat karşılaştırma epostasına kim yanıt vermiş
+mail|özgenin fiyat listesi yolladığı epostyi bul
+rate|55 dithemi liraya cevir
+mail|9 nisanda gelen servis planı mailini getir
+app|paint programı
+mail|ppsta kutusunda eksik belge
+rate|avustralya doları alış fiyatı
+other|ekip çatışmasnı çözmek için öneriler ver
+rate|800 avroyu guncl kur üzerinden türk lirasina dönüştür
+app|powershell penceresini getir
+app|tarihvesaat ayarına git
+mail|mailde okundu bilgisi
+app|bir hatırlatma notu tutacağım windows yapışkan notlar uygulamasını aç
+app|gizlilikte konum iznini kapatacağım ilgili windows ayarına gti
+mail|kapora dekontu gelenlerde
+mail|semra maillle göndermiş mi çizimi
+mail|burcudan gleen depo listesi
+rate|eur gbp 625
+app|kişisellestrme renkler
+app|basit bir hesap yapacağım windows hesap makinesi uygulamasını aç
+app|otomatikoynat ayarları
+rate|dünkü yuan satış kuru kaçtı
+mail|ekinde fotoğraf bulunan tedarikçi mailleri
+app|uyku süresini degistirecegim windows güç sayfasını aç
+rate|dirmem satışını tl olarak göster
+rate|1200 riyallin tl karsiligi nedir
+mail|ekinde zippp olan yazışma
+rate|420 norvec kronu turk lirasinda ne eder
+rate|singapr dolarının tl kuru bugün
+rate|7 temmuz 2020 pound alış satış
+mail|giden kutusunda gümrük
+mail|geçen perşembe bana gönderdikleri arıza fotoğrafı ekli epostayı getir
+app|olay görüntüleyicisi
+rate|20 poundun euro cinsinden değeri
+app|gelişmis sistem ayarları
+rate|3800 lirayla kaç kanada doları alınır
+rate|saudi riyal kac tl
+app|firefoxu başlat
+rate|2021 yılının son iş günündeki euro kuru
+app|ses kaydedicisi
+rate|1900 yne kac tl yapar
+app|yüklüuygulamalar sayfasını aç
+rate|yenin bugun satış degeri
+other|istanbuldan izmire otobus saatleri
+rate|dkk kuru tlne göre
+mail|gonderilenlerde yillik izin
+app|ethernet bağdaştrıcısının ayarını aç
+rate|frnak tl 26
+app|depolma ayarları
+mail|son tedarikçii onay yazışması
+mail|sadece ek dosyası bulunan okunmamış fatura maillerini göster
+rate|danimarka kronu ile türk lirası arasındaki güncel kuru göster
+rate|240 euro bozdurunca kaç tl alırım
+other|dereceli cetvel fiyatini internette bak
+file|sözleşme_son.docx
+other|teslimat sorununa farklı cozumler oner
+other|bu epostayi kisaca ozetle
+mail|gönderilen öğelerde bilgisayar arizasıyla ilgili kendi epostami bul
+other|iş arkadaşıma teşekkür mesajı yaz
+file|masaüstündeki taramalarr arasından imzalı zimmet formunun resmini bul
+mail|denize ilettiğim stok sayımı epostasını bul
+app|vscode
+calc|325 euroluk tutara yuzde 12 iskonto uygula
+rate|130 riyal bugunku kurdann kaç lira
+rate|30 gbp kac chf
+mail|toplantı iptaline verdiğim yanıt maili
+other|teknik şartname için giriş paragrafı yaz
+rate|tcmb döviz listesinde kanada dolarının satışını göster
+rate|riyall bozdurma kuru
+mail|konu satırında acil geçen müşteri epostaları
+other|kargo teslim edildi cümlesini italyancaya çevir
+rate|dolar euro çapraz kuru
+rate|kanada dolari bugun kac para
+app|bilgisayarın iki ekrandaki düzenini ayarlamak için goruntu ayarlarını aç
+other|en yakın araç muayene istasyonu
+mail|faturaa iletildi konusu
+mail|teslimata ilişkin giden posta
+other|doğumgünü icin mesaj üret
+app|winrar arayüzünü aç
+mail|ekinde csv bulunan son rapor mailini aç
+app|brave aç
+app|wifii ağlarını seçebileceğim windows bağlantı ayar sayfasını getir
+file|ag surucusunde tekliff listesi
+mail|gidenkutusu peşin ödeme
+rate|40 dirhem ile kaç türk lirası alınır
+mail|outlokta teslimat
+app|windowsun geri yukleme noktasını oluşturma ekranını aç
+other|bluetooth neden kopar
+other|excelde grafik türleri nedir
+rate|dolar tl satş merkez bankası
+file|dosyalarımda geçen ayın taranmış taşıma irsaliyesini ara
+mail|alperin eski mailine attığım cevabi posta kutusundan ara
+mail|toplantı davetine attıgm yanıtı göster
+mail|ekinde xml bulnan faturalar
+mail|27 haziran akşamı yolladığım teklif düzeltme mailini getir
+mail|didem servis güzergahını mail attı mı
+mail|putlook faturalar 2022
+mail|seda ccde olan fiyat görüşmeleri
+other|bu epostaya müşteri memnuniyetini koruyacak şekilde yanıt taslagı yaz
+mail|okunmamış bakım epostaları
+mail|depo mudurunden gelen mail
+mail|mira elektronik garanti maili
+file|fatura klasru nerde
+app|windowsguncelleme
+calc|560bölü7
+calc|3uzeri5
+rate|sterlinin döviz alış fiyatını göster
+app|windows fotoğraflar
+app|windows güvenlik merkezini aç
+other|iş planı nedr
+calc|(72+18)/6
+mail|emineye gonderdigim siparis maili
+other|yarın sakaryada hava durumu
+mail|bayram öncesi gelen ve eki bulunan tebrik maillerini göster
+calc|385+926
+rate|85 singapur dolarının lira karşılığı ne
+app|teams masaüstü uygulaması
+mail|kkimin mailinde teklif süresi yazıyor
+app|uzaktan baglantıyı açabileceğim windows uzak masaüstü ayarrlarına gir
+rate|90 sterln kaç tl yapar
+rate|200 tl ile ne kadar yen satın alabilirim
+other|ingilzceye çevir fatura yeniden düzenlendi
+mail|konu firmm değişikliği
+rate|sterlinin efketif alışını göster
+rate|65 rubleyi lira olrak hesapla
+other|teklif reddine gerekçe yaz
+file|arşiv 2023 klasörü nerede
+rate|yuanın bugünkü alış ve satış değerleri
+mail|dun aycaya gönderdiğim teklif mailine bugün bir yanit gelmiş mi
+mail|birim fiyatı bildiren mail kimden
+rate|950 kanada doları türk lirası cinsinden ne tutuyor
+mail|arvenya makindan gelen son eposta
+app|disk yönetimi penceresini aç
+app|docker desktop
+mail|son otuz günde ortak posta kutusuna gelen teklifler
+rate|dolar banknot satış değeri
+mail|2026 mayıs ayında zeyneple yazıştığımız vade değişikliğini mailde bul
+rate|6500tl sterline cevir
+rate|145 eoru kaç lira tutar
+mail|mailekteki kalite sertifikası
+app|microsoft excel
+other|çalışanın izin talebine nazik bir cevap metni hazırla
+other|eposta ekindeki metni anlamını koruyarak daha kısa yaz
+other|kalibrasyon nedir
+mail|işlemci alımıyla ilgili okunmamış mailler
+app|blender
+mail|15nisan tarihli mal kabul epostaları
+other|efatura ne işe yarr
+mail|sarayen plastik fiyat artışı maili
+file|indirilenlerdekki son tarama
+other|bulut depolma nedir
+rate|çin yaunı lira karşılığı
+mail|gidenposta teslim onayı
+app|projeyi düzenlemek için kurulu visual studio uygulamasını açar mısın
+mail|6 maysta açtığımız ihale için gelen mail cevaplarını bul
+app|uzak destek alacağım teamviwer programını hemen bilgisayarda çalıştır
+calc|6700ün yüzde 14ü
+rate|avro banknot alışını öğrenmek istiyorum
+app|ventoyy
+app|google chrome
+app|vlc media player
+app|güç pil kullanmı ekranı
+mail|eseren metalin dün akşam attıgı ilk teklif epostasını getir
+mail|onay yazışmsı nezihle
+app|libreoffixe writer
+mail|sozleşme eki olan ve hala okunmamış iletileri outllookta bul
+app|pgadmin
+rate|meksika pesosu alış kuru
+app|varsayilan uygulamalar ekranını aç
+rate|125 doların bugun banknott alış değeriyle tl karşılığı
+mail|dersaad plastikten geln renk numunesi maili
+mail|3 kasimda aldigim planlama epostasi
+mail|konusuzemailler dekont
+other|kur riskni şirket içinde basit bir örnekle açıklayabilir misin
+mail|okunnmuş sözleşme mailim
+other|yarın istanbulda yağmurun hangi saatlerde başlayacağını internetten öğren
+other|hızlı bir öğle yemeği tarifi
+file|kalitee planını bilgisayardaki pdf dosyaları arasında tarihine göre bul
+app|sistem bilgilerini gösteren windows programını başlat
+rate|tcmb dolr satışı 6 haziran 2025
+other|galatsaray maçının skoru
+rate|500 rubleyi euro cinsinden göster
+rate|brezilya reali kaç türk lirası
+mail|izel depoyu mailde hangi isimle tanıtmıs
+mail|outlook posta kutusunda yüzdelik iskonto hesabı olan mesajlar
+app|sistem ayarını değiştireceğim windows kayıt defteri düzenleyicisini yönetici olarak aç
+rate|12 dolr 75 sent kaç tl
+other|satınalma asistanı pozisyonuna uygun bir ilan metni hazırla
+mail|banaatilan stok raporu
+app|intellij idea
+mail|yildizli garanti mailleri
+other|merkez bankası hangi şehirde
+rate|dolarrdan rubleye çevir 100
+mail|net tutarr bildirilen mail
+rate|375euro kac lira eder
+rate|600 zlotii kaç tl
+app|microsoft access
+mail|elifin gonderdigi pdf ekli mail
+file|belgelrrimde eğitim sertifikası
+app|web kamerayı görüntülemek için windows kamera uygulmasını başlat
+mail|konu sözleşme olan iletileri gönderen kişiye göre ara
+file|son açtığım eğitim dokümanı
+mail|iade paketini konuştuğumuz yazışmalar
+rate|yuan kuru 09.04.2024 alıs satıs
+app|not defterini açar mısın
+app|github desktop
+app|bildirmlerin geldiği windows ayarını aç
+rate|amerikan doları bugün kaç lira
+app|kaynak izleyicisini aç
+file|masaüstüne kaydettiğim fatura dökümünün pdf dosyasını bul
+rate|240 avusturalya doları liraya çevir
+other|gecikn sipariş için özür mesajı hazrla
+file|paylaşımdaki teknik resimler dizini
+app|windpws etkinleştirme ayarları
+app|foxit pdf reader
+file|klasör adı muhasebee olanı aç
+app|obs studioyu aç
+rate|cad doviz alis kuru 14 subat 2020
+mail|konu toplantti saati
+file|teklif numarası 975 olan bilgisayardaki dosyayı arıyorum
+app|opsiyonel özellkler sayfası
+mail|gidenlerrde nakliye faturası
+mail|tedarikçinin excel yerine pdf eklediği son mesajı epostalarda bul
+rate|yarım sterlin tl karşılığı
+other|tarhana corbasi tarifi
+mail|8 aralık tarihli teklifin gönderildiği maili outlookta arıyorum
+app|varsayılan hoparlör secimi
+other|tedarikçi değerlendirmesni basit örneklerle bana açıkla
+other|usd ile eur arasındaki fark nedir
+app|yeni tabloyu düzenleyeceğim bilgisayardaki libreoffice calcc uygulamasını açar mısın
+app|gimp uygulamasını başlat
+mail|sinana gönderdiğim ihale daveti epostası
+file|sirketlogo.png
+mail|ayaz ccde
+app|tortoisegit ayarlarını aç
+other|okul mezuniyeti için kısa kutlama mesajı yaz
+other|yarın tekirdag hava nasil
+other|tedarikçiye yeni bir mail taslağı yaz
+mail|gelenlerde satınalma eğitimi
+app|denetim masasını aç
+other|internetten bugunkü trafik durumunu ara
+app|baglanti için vpn ayarlari
+rate|norveç kronu dün kaç liraydı
+rate|danimarka kornu tl 700
+mail|yöneticimin bugün gönderdiği son onay mesajını posta kutusunda ara
+app|opera
+mail|önemsiz postada başvuru
+rate|10000 yen türk lirasına çevrilince kaç eder
+rate|85 avustralya doları lira olarak ne tutar
+app|baslangic uygulamalari
+app|buyutecin büyütme oranını seçme ayarı
+other|şu maili cevaplamadan önce söylemek istediğini bana özetle
+app|tarayıcidan gelen bildirim izinleri ayarını aç
+rate|tcmb yen kuru 11 mart 2025
+rate|dirhemdendolara dönüşüm 36
+rate|tl chf 900
+rate|eur chf güncel kur
+rate|iki bin riyalin güncel kurdan türk lirası karşılığı ne
+other|ofiste geri dönüşümü artıracak fikirler üret
+rate|yeni zelanda dolarını tl olarak görmek istiyorum
+mail|semaya gönderilen toplantı gündemi maili
+other|marmaray çalışma saatleri
+file|yedek diskteki teknik kataloğun son sürüm dosyasını bulamıyorm
+other|bana bir rapor başlığı öner
+mail|4 temuz günü murata attığım sevk mailini bul
+other|iş başvurusu yaparken göndereceğim maili benim için yaz
+app|performans izleyicisi
+rate|60 norveç kronunu türk lirası üzerinden hesapla
+rate|fornt kuru türk lirası
+other|lazer ölçüm cihazı fiyatları
+mail|outlookta ekim personel listesi
+app|cihazları kablosuz yansıtabileceğim windows bağlan uygulamsını hemen getir
+file|bilgisayarımdaki kurulum dosyaları içinde yazıcı sürücüsünün exe paketini bul
+file|bilgisayarimdaji projeler dizininde ağ planını gösteren dwg dosyasını bul
+other|prizli uzatma kablosu fiyatlrı
+app|ortm değişkenleri penceresi
+other|kutu adetlerini yanlış bildirdiğimizi açıklayan samimi bir mail hazirla
+app|usb kameranın erişim izinlerini düzenleyeceğim windows ayarrını aç
+rate|600 hong kong doları kaç amerikan doları yapar
+other|maildekı uzun açıklamayı ana fikirleri kalacak şekilde kıslt
+rate|28 kasım 2024 dolar efektif satış
+mail|alıcısı yalnızca ben olan iletiler
+rate|bin isveç kronunun tl karşılığı
+app|sublime text
+app|rustdeskk
+mail|eposta kutumda kartuş talebi
+rate|49,95 euroyu tl olarak hesapla
+rate|12000 yeen kaç türk lirası eder
+app|mikrofon iznleri
+mail|konu bakm olan epostalar
+app|putty
+app|fusionn 360
+mail|arsivde toner yazışması
+app|klavye dilii ayarı
+file|geçen cuma kaydedilen klasörlerimdeki word belgelerini tarihine göre ara
+rate|lirayie yene dönüştür 480
+rate|çek krounu liraya çevirmek istiyorm
+app|karakter eşlem
+app|windows ses karıştrıcı
+rate|32 singapur doları euro olarak ne eder
+mail|dün attığım mailde serkan kime kısmında mıydı
+other|stok hatasına dair müşterye göndereceğim bir cevap epostası hazırla
+rate|2000 macar forinti lira olarak ne yapar
+file|malzmeler.csv
+rate|yeenn kuru bugün
+other|sabahdan beri internet yavaş neden olabilir
+app|ftp bağlantısı kurmak için bilgisayardaki filezilla uygulamasını çalıştır
+rate|15 eylül 2023 tarihli sterlin döviz kuru
+file|resimlerimde ürün etiketi jpg
+other|kdvnasıl hesaplanır mantığını anlat
+calc|32 çarpı 19
+rate|130 güney afrika randı lirada ne kadar yapar
+app|metin düzenleyeceğim bilgisayardaki notepad plus plus programını aç
+rate|dirhhem kac tl ediyo
+rate|isveç kronunun 18 ağustos 2025 kuru
+rate|bir euro bugün kaç japon yeni ediyor
+file|satınalma arşivinin bulunduğu klasör
+rate|170 pounnd bugün lirada ne ediyor
+file|sevkiyat planının v4 diye kaydettiğim xlsx dosyası nerede
+calc|121in kaerkökü
+rate|isviçre frangı kuru 12 ekm 2023
+app|thunderbrd posta uygulaması
+rate|dirhem alış ve satış arasındaki kur değerleri
+mail|2025 yılındaki fabrika ziyareti yazışmaları
+mail|mart ayında elife gönderip cevap alamadığım teklif maillerini ara
+other|bu yazının dilini sadeleştir
+mail|okunmamıs sevkiyat mailleri
+other|döviz kurları neden sürekli değişiyor
+mail|mailkutumda emniyet eğitimi
+app|windows ayarları
+file|indirilenlerde deneme_241.xlsx
+mail|bora mail ekinde sözleşme yollamış mı
+calc|24 dolardan 7 dolar çıkar
+file|antet.svg
+other|yöneticime eğitim bütcesi için ikna edici bir metin yaz
+rate|126,80 avro kaç lira olarak hesabıma geçer
+mail|ekte lisans anahtarı yazan maili bul
+rate|75 frankın türk lirası karşılığı
+mail|şirket yemeği için yaptığımız yazışmaları eski maillerimin icnde bul
+other|bu epostayı müdürüme ileteceğim şekilde daha resmi yaz
+mail|maliye cc olduğumm mailler
+rate|180 yeni zelanda doları kaç sterlin eder
+mail|taslak kutusunda avans isteği
+rate|brezilya realii alış satış
+app|visio aç
+mail|nihalden gelen son mutabakat maili
+rate|650 riyali liraya çevir
+calc|yüzde 20 kdv dahil 9120 liranın vergi tutarını ayır
+rate|mısır lirası türk lirasına göre kaç
+app|pycharm
+other|bana satin alma birimi için eğlenceli sloganlar bul
+app|publisher
+file|13 şubatta indirdigim irsaliyenin pdf dosyası hangi klasorde duruyor
+app|aygıt yöneticisine git
+other|gelen bu epostayı özetle
+app|kilit ekrani ayari
+app|wireshark
+rate|300 hint rupisini türk lirasına çevir
+mail|yıldız koyduğum sevkiyat yazışmaları
+other|yenifirma tanıtım yazısı
+mail|banagelen görev yoneticisi duyurusu maili
+app|ekran cozunurlugu ayarina git
+rate|hong kong doları kaç tl
+mail|gelen kutusunda maliyet revizyonu
+mail|banuuun gönderdiği revize tablo maili
+mail|temmuzda gelen servis sözleşmesi ekli maillleri gönderen adına göre ara
+other|interneten ofis sandalyesi fiyatına bak
+rate|rus rublesni euroya çevir 150
+rate|abro kuru ne olmuş
+rate|iki yüz yuanın bugünkü kur üzerinden kaç lira ettiğini göster
+other|yarinki futbol macları hangi kanalda
+mail|selcuka dün gönderdiğim izin talebi mailini gönderilende bul
+rate|çek korunası satış değeri
+other|bu hafta iş toplantısı için sunumm fikri ver
+other|kaynak gözlüğü fiyatı
+rate|bugün 120 dolar satarsam kaç lira elime geçer
+other|bu toplantı notlarını okuyup üç cümlelik bir özet çıkar
+other|firma için isim öner
+app|görev yöneticisini getir
+file|dün düzenlediğim değerlendirme formunu belgeler klasöründe adıyla bul
+app|slack masaüstü istemcisi
+app|bilgisayar yönetimine gir
+file|ağ sürücüsündeki devamsızlık çizelgesi
+app|fare imlecinin rengini değiştireceğim windows erşilebilirlik sayfasını getir
+app|shotcutt
+rate|12 frank bozdurmanın tl karşılığı
+rate|750 kanada dolarını euroya çevirmek istiyorum
+rate|usd cad paritesi
+app|pencere animasynlarını ayarlama ekranı
+file|kur tablosu csv dosyası
+mail|arşivlenen sipariş 728 yazışmaları
+mail|geln maillerde vade farrkı
+rate|tayland bahtının güncel tl değerini göster
+rate|polonya zlotisi kuru
+rate|sterlinden dolara dönüşüm 850
+app|büyüteç uygulamasını aç
+app|audactiy aç
+app|güç seçeneklerni getir
+file|belgelerde aylık raprr.xlsx
+app|kablosuz ekran eklemee
+mail|erkanın eski teslimat teyidini giden gelen maillerde ara
+file|outlooktan indirdiğim ekin yerel pdf dosyasını bul
+rate|80 strelinin tl karsiligi
+mail|gidenlerde süresi geçmiş teklif
+calc|760un yuzdde 9u
+mail|gelen iletilerde fatura 6147
+other|mutabakat mailini daha kısaa ve anlaşılır şekilde yeniden yaz
+mail|mutfağın menüsünü ileten son epostayı bul
+other|tedarikçiye fiyat indirimi isteyen msil yaz
+app|zoom
+other|mail yazışmasını okuyup benim icin önemli yerlerini özetle
+app|bilgisayardaki logitech options uygulamasını mouse ayarı için acarmısın
+other|bu hafta mecliste ekonomi konusunda çıkan haberleri webde ara
+rate|won kac turk lirasi 45000
+rate|90 hk dolari kac euro
+mail|konu tutanak olan ve nilgünün gonderdiği son iletileri getir
+rate|euroyu tlye cevir 880
+other|bugün altay maçında kim gol attı
+app|ekran parlaklıgı ayarını aç
+other|bu akşamki milli maçın başlama saatini internetten bul
+file|bordroo tablosu ods
+mail|fiyat revizynunu kim epostayla göndermiş
+app|bolge ayarlari
+rate|3750 lirayı çin yuanına dönüştür
+mail|fatura yazışmalrında benim son cevabım
+rate|yeni zelenda doları satış 5 mayıs 2022
+rate|27 kron isvec liraya cevir
+mail|konu satırı eksik evrak olan yazışmalar
+mail|dün tarama resminin ekli olduğu epostaa kimden gelmiş
+mail|deneme siparişimiz için aldığımız son yanıtı outlookta bul
+app|git bash
+mail|gelen kutusunda numune onayı
+mail|eposta konu satırında evraakk geçenler
+other|sipariş onayını almancaya çevir
+calc|289 karekök
+app|yedeklmeyi ayarlayacağım windows dosya geçmişi sayfasını aç
+calc|48 adet ürünü 27,50 liradan yüzde 10 kdvyle hesapla
+file|sonactigim sunum pptx
+app|powerpointi çalıştır
+app|dil pakti yükleme ayarına git
+rate|son açıklanan isviçre frangı kuru
+app|windows medya oynatıcısı
+app|görev cubugu özellkleri
+mail|muhasebeden gelen havale bildirimleri
+other|bugunun teknoloji haberleri
+mail|nesrinden geln faturaa
+other|toplantidan sonraki teşekkür mailini yazarmısın
+app|bir internet sayfasına bakacağım edge tarayıcısını yeni pencerede aç
+app|proxxy ayar sayfası
+app|postman uygulamasını aç
+mail|outlook arşivinde prim
+other|bu maili okuyup anladıgnı iki cümlede özetle
+file|bilgisayarımda hizmet sözleşmesi pdf
+app|görev zamanlayıcısını başlat
+mail|talipden gleen kargo haberi
+mail|okuduğum ama cevaplamadığım son fiyat maili
+mail|dünkü mailde araç plakası geçen mesajı bul
+app|webex aç
+rate|isveç krnu kuru
+rate|430 cad kac turk lirasi
+app|libreoffice imprss
+mail|ekliemailler son hafta
+app|windows terminal
+rate|dolarkaçlira 315
+rate|250 euoru kaç abd doları
+calc|84 carpi 13
+file|bilgisayara indirdiğim toplantı kaydının mp3 kopyasını bul

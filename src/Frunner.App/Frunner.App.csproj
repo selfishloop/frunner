@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <RootNamespace>Frunner.App</RootNamespace>
+    <AssemblyName>Frunner</AssemblyName>
+    <!-- Sürüm bilgisi (Ayarlar → Hakkında ve exe dosya özellikleri). Derleme numarası = commit sayısı, hash/tarih derlemede git'ten alınır (aşağıdaki hedef). -->
+    <Version>0.5.0</Version>
+    <Product>Frunner</Product>
+    <Authors>Serkan</Authors>
+    <Company>Serkan</Company>
+    <Copyright>© 2026 Serkan</Copyright>
+    <Description>Windows için anında dosya arama ve uygulama başlatıcı</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Logo: tools/brand/make-icons.cs üretir (kaynak assets/brand/frunner-logo-kaynak.png) -->
+    <ApplicationIcon>Assets/app.ico</ApplicationIcon>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-x64</RuntimeIdentifier>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+    <PublishAot>true</PublishAot>
+    <!-- CLAUDE.md "WinUI / AOT tuzakları" -->
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CsWinRTAotWarningLevel>2</CsWinRTAotWarningLevel>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.5.1" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Frunner.Launcher\Frunner.Launcher.csproj" />
+    <ProjectReference Include="..\Frunner.Plugins\Frunner.Plugins.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\logo.png" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Assets\app.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(FrunnerRustDll)" Condition="Exists('$(FrunnerRustDll)')" Link="frunner_index_capi.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <!-- İçerik çıkarıcı işçisi + PDF okuyucu: pdfium.dll işçinin yanında olmalı (yoksa PDF'ler atlanır) -->
+    <Content Include="$(FrunnerExtractExe)" Condition="Exists('$(FrunnerExtractExe)')" Link="frunner-extract.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(FrunnerPdfiumDll)" Condition="Exists('$(FrunnerPdfiumDll)')" Link="pdfium.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(FrunnerSiftwakeDll)" Condition="Exists('$(FrunnerSiftwakeDll)')" Link="siftwake_capi.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- git'ten commit kısa hash'i + sayısı: InformationalVersion "0.2.0+abc1234" olur, derleme numarası ve tarihi AssemblyMetadata'ya yazılır.
+       git yoksa/depo yoksa sessizce atlanır (numara "0", hash boş). -->
+  <Target Name="FrunnerGitInfo" BeforeTargets="AddSourceRevisionToInformationalVersion;GenerateAssemblyInfo">
+    <Exec Command="git rev-parse --short HEAD" ConsoleToMSBuild="true" IgnoreExitCode="true" StandardOutputImportance="low" WorkingDirectory="$(MSBuildProjectDirectory)">
+      <Output TaskParameter="ConsoleOutput" PropertyName="FrunnerGitHash" />
+    </Exec>
+    <Exec Command="git rev-list --count HEAD" ConsoleToMSBuild="true" IgnoreExitCode="true" StandardOutputImportance="low" WorkingDirectory="$(MSBuildProjectDirectory)">
+      <Output TaskParameter="ConsoleOutput" PropertyName="FrunnerBuildNumber" />
+    </Exec>
+    <PropertyGroup>
+      <SourceRevisionId>$(FrunnerGitHash)</SourceRevisionId>
+      <FrunnerBuildNumber Condition="'$(FrunnerBuildNumber)' == ''">0</FrunnerBuildNumber>
+      <FrunnerBuildDate>$([System.DateTime]::UtcNow.ToString('yyyy-MM-dd HH:mm'))</FrunnerBuildDate>
+    </PropertyGroup>
+    <ItemGroup>
+      <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+        <_Parameter1>BuildNumber</_Parameter1>
+        <_Parameter2>$(FrunnerBuildNumber)</_Parameter2>
+      </AssemblyAttribute>
+      <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+        <_Parameter1>BuildDateUtc</_Parameter1>
+        <_Parameter2>$(FrunnerBuildDate)</_Parameter2>
+      </AssemblyAttribute>
+    </ItemGroup>
+  </Target>
+</Project>

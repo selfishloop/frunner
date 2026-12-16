@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Authors>Serkan</Authors>
+    <Product>Frunner</Product>
+    <!-- Rust arama motoru DLL: ayrı depo sdb deposu (cargo build release, paket frunner_index_capi); FrunnerRustDll özelliğiyle yol değişir -->
+    <FrunnerRustDll Condition="'$(FrunnerRustDll)' == ''">D:\Vibeprojects\sdb\target\release\frunner_index_capi.dll</FrunnerRustDll>
+    <!-- İçerik çıkarıcı işçisi ve PDF okuyucu (sdb deposu: cargo build release, paket frunner_extract; pdfium.dll sdb\vendor\pdfium) -->
+    <FrunnerExtractExe Condition="'$(FrunnerExtractExe)' == ''">D:\Vibeprojects\sdb\target\release\frunner-extract.exe</FrunnerExtractExe>
+    <FrunnerPdfiumDll Condition="'$(FrunnerPdfiumDll)' == ''">D:\Vibeprojects\sdb\vendor\pdfium\pdfium.dll</FrunnerPdfiumDll>
+    <!-- İçerik arama motoru DLL: Siftwake deposu (RUSTFLAGS=-C target-feature=+crt-static; paket siftwake-capi, release, hedef x86_64-pc-windows-msvc) -->
+    <FrunnerSiftwakeDll Condition="'$(FrunnerSiftwakeDll)' == ''">C:\Users\Serkan\Documents\ChatGPT\fdb\target\x86_64-pc-windows-msvc\release\siftwake_capi.dll</FrunnerSiftwakeDll>
+  </PropertyGroup>
+</Project>

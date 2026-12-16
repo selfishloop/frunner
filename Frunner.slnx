@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/spikes/">
+    <Project Path="spikes/Frunner.Spike.Shared/Frunner.Spike.Shared.csproj" />
+    <Project Path="spikes/Frunner.Spike.Wpf/Frunner.Spike.Wpf.csproj" />
+    <Project Path="spikes/Frunner.Spike.WinUI/Frunner.Spike.WinUI.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Frunner.App/Frunner.App.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="src/Frunner.Core/Frunner.Core.csproj" />
+    <Project Path="src/Frunner.Launcher/Frunner.Launcher.csproj" />
+    <Project Path="src/Frunner.Plugins/Frunner.Plugins.csproj" />
+    <Project Path="src/Frunner.Protocol/Frunner.Protocol.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Frunner.Tests/Frunner.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+  </Folder>
+</Solution>

@@ -1,0 +1,345 @@
+# Claude, 3. tur: kur / mail / uygulama için yazım hatalı, eksik harfli, bitişik, klavye kaymalı cümleler (+ birkaç "other" ve diğer araç)
+rate|dolr kaç lira
+rate|dolar kaç tll
+rate|doalr ne kadar
+rate|doları kaç tl
+rate|dollar kuru
+rate|dolar kuru bugn
+rate|dolar kaçtl
+rate|dolarkaç para
+rate|bugün dolar ne kdar
+rate|dolr alış kuru
+rate|dolr satış kuru
+rate|dolar alıs satıs
+rate|usd kuru kaç
+rate|ud tl kuru
+rate|euro kaç tll
+rate|eurro kuru
+rate|euo kaç lira
+rate|uro ne kadar
+rate|avro kaç tl
+rate|avro kuru bugün
+rate|avru kaç lira
+rate|euro bugun kac lira
+rate|eoro tl
+rate|eurk kuru
+rate|eur tl kuru bugn
+rate|sterlin kaç tll
+rate|sterln kuru
+rate|sterlinn ne kadar
+rate|steling kaç lira
+rate|pound kaç tl
+rate|poundd kuru
+rate|gbp tl kuru bugn
+rate|gpb try
+rate|frank kaç lıra
+rate|isviçre frangı kaç tll
+rate|ysviçre frankı kuru
+rate|yen kaç tl
+rate|yenn kuru
+rate|rubel kaç lira
+rate|ruble kuru bugn
+rate|kanada dolrı kaç tl
+rate|riyal kaç tll
+rate|dirhm kuru
+rate|100 dolr kaç tl
+rate|100 doalr kaç lıra
+rate|250 euro kaç tll
+rate|500 eurro kaç lira
+rate|1000 doalr kaç türk lirası
+rate|2000 sterln kaç tl
+rate|50 avro kaç tl
+rate|75 euro kaç tl yapr
+rate|300 dolar kaç lıra yapıyor
+rate|1500 euro tl karşılığı
+rate|dolar eur parite
+rate|dolr euro paritesi
+rate|euro dolar paritesii
+rate|döviz kurlrı
+rate|döviz krları
+rate|bugünkü döviz kuru neydi
+rate|merkez bankasi dolar kuru
+rate|mrkez bankası euro kuru
+rate|tcmb dolar kuuru
+rate|tcmb eur satış
+rate|kur çevirici dolr
+rate|dolar kuru ne olmus
+rate|dolar kaç lira olmuş
+rate|euro kaç lira olmuş
+rate|dolar tl kuru nedr
+rate|dun dolar kaç tl idi
+rate|dün euro kaç liraydı
+rate|dolar bugün kaç tl dir
+rate|dolar kuru kaçdır
+rate|dolr ne kadr
+rate|dolar nekadar
+rate|euro nekadar
+rate|dolar kac para
+rate|dolar kaç para etti
+rate|dolr bozdurusam kaç tl
+rate|euro bozdursam ne kadar
+mail|ahmeten gelen mailler
+mail|ahmetten gelen mailler
+mail|ahmetdn gelen mail
+mail|mehmetten gelen e-psota
+mail|ayşeden gelen mail
+mail|zeynepten gelen epsota
+mail|müdürden gelen mial
+mail|tedarikçiden gelen mailr
+mail|müşteriden gelen maıl
+mail|faturaa maili
+mail|fatura maillri
+mail|fatura mailleri nerdw
+mail|fatura mialı
+mail|faturalı maıl
+mail|teklif maili bul
+mail|tklif maili
+mail|teklf mailleri
+mail|sipariş mailı
+mail|sipariş onay maili
+mail|sipriş onay maili
+mail|sevkiyat bilgisi maıl
+mail|sevkyat maili
+mail|kargo maili
+mail|ödeme maili
+mail|odeme mailli
+mail|ödeme hatırlatma maıli
+mail|toplantı daveti maili
+mail|toplantı davetı mail
+mail|toplntı daveti
+mail|outlook gelen kutusu
+mail|outlok gelen kutusu
+mail|outloook mail
+mail|outlokta ara fatura
+mail|outlookta teklif
+mail|outlokta sipariş maili
+mail|gelen kutusunda fatura
+mail|gelen kutsu teklif
+mail|gelen kutusnda sipariş
+mail|giden kutusu fatura
+mail|gönderilen mailerim
+mail|gönderdiğim mailler
+mail|gonderdiğim mail
+mail|okunmamış mailer
+mail|okunmamıs mailler
+mail|okunmamış mailleri göster
+mail|okunmamıs eposta
+mail|yazışmalarım
+mail|yazısmalarım
+mail|yazışmalarmı bul
+mail|ahmetle yazışma
+mail|ahmtle yazışmam
+mail|mail atmış mı
+mail|mail attımı
+mail|mail atmışmı ahmet
+mail|e-posta geldi mi
+mail|eposta geldimi
+mail|e-psota
+mail|epsota kutusu
+mail|emial
+mail|e mail
+mail|emaıl
+mail|mailde fatura
+mail|mailimde fatura
+mail|mailinde teklif
+mail|mailimde şartnme
+mail|maile gelen ek
+mail|maile ek olan pdf
+mail|ekli mailler
+mail|ekli dosya olan mailler
+mail|cevap bekleyen mailr
+mail|cevp bekleyen mailler
+mail|yanıtlamadığım mailler
+mail|yanıt vermediğim maıller
+mail|dün gelen maıller
+mail|dün gelen mailr
+mail|bugün gelen mailler
+mail|bu hafta gelen maiıler
+mail|geçen hafta gelen mail
+mail|gecen hafta gelen mailer
+mail|müşteri tklif maili
+mail|müşteri şikayet maili
+mail|musteri maili
+mail|tedarikçi mailni bul
+mail|tedarikçi maili
+mail|tedarikci maili
+mail|firma maili
+mail|firmadan gelen maıl
+mail|yönetimden gelen mail
+mail|yöntimden gelen mail
+mail|ihale mailleri
+mail|ihle maili
+mail|şartname maili
+mail|şartnme maili
+mail|davet maıli
+mail|davetiye maili
+mail|duyuru maili
+mail|duyru maili
+mail|bildirim maili
+mail|bildirm maili
+mail|hatırlatma maili
+mail|hatırlatma mailı
+mail|iade maili
+mail|iade mailli
+app|excell
+app|exel
+app|eksel aç
+app|exce aç
+app|ecxel
+app|excel ac
+app|exceli aç
+app|wrod
+app|wordd aç
+app|wod aç
+app|wor aç
+app|word aç
+app|powerpont
+app|powerpoint aç
+app|powrpoint
+app|power point aç
+app|pwerpoint
+app|outlok
+app|outlok aç
+app|outlookk
+app|outlokk
+app|outlook aç
+app|chrmoe
+app|chorme
+app|chrom aç
+app|crome aç
+app|chrome aç
+app|google chrmoe
+app|firfox
+app|firefx aç
+app|edgee
+app|egde aç
+app|hesap makinsi
+app|hesap makinası
+app|hesapmakinesi
+app|hesap makinesii
+app|hesap makines aç
+app|calculatör
+app|calcultor
+app|notpad
+app|notepadd
+app|notepd aç
+app|not defteri
+app|not defetri
+app|nt defteri aç
+app|paınt
+app|pant aç
+app|paint aç
+app|terminli aç
+app|termnal
+app|terminall
+app|powrshell
+app|powershel
+app|powershell aç
+app|cmd aç
+app|komut istmi
+app|komut istemi
+app|gorev yöneticisi
+app|görev yönetcisi
+app|görev yöneticisii
+app|task mangar
+app|task mnager
+app|denetim masasi
+app|denetim msası
+app|dnetim masası
+app|ayarlr
+app|ayrlar
+app|ayarlar aç
+app|wındows ayarları
+app|windos ayarları
+app|bluetoth ayarları
+app|bluethoot
+app|blutooth ayarlar
+app|wifi ayarlrı
+app|wi fi ayarları
+app|ses ayarlrı
+app|ekran ayrları
+app|spotfy
+app|spotify aç
+app|spotfy aç
+app|slck
+app|slak aç
+app|zomm
+app|zoom aç
+app|zoo aç
+app|teams aç
+app|tems
+app|tams aç
+app|teamss
+app|vs cdoe
+app|vscdoe
+app|vs code aç
+app|visual stduio
+app|visual studo
+app|discrod
+app|disocrd
+app|whatsap
+app|watsapp aç
+app|telegarm
+app|photshop
+app|fotoshop
+app|vlc aç
+app|vlcc
+app|7zp
+app|winrr
+app|winrar aç
+app|explorer aç
+app|eksplorer
+app|dosya gezgnini
+app|dosya gezgini
+app|dosya gezgini aç
+app|regdit
+app|regeidt aç
+app|kayıt defteri
+app|kyıt defteri
+app|aygıt yöneticisi
+app|aygıt yönetcisi
+app|aygıt yönetisi aç
+other|dolar neden yükseliyor
+other|dolar neden yükseliyr
+other|dolar tahmini 2026
+other|euro neden düştü
+other|bitcon fiyatı
+other|altın fiyatı bugn
+other|hava drumu ankara
+other|hava durumu istanbl
+other|yarın hava nasıl olcak
+other|menemn tarifi
+other|baklava tarifi
+other|bana bir şiir yaz
+other|bnaa mail taslağı yaz
+other|bu metni özetle lütfn
+other|tedarikçye yazacğım mail taslağı
+other|müşteriye özür mesajı yaz
+other|ingilizceye çevir lütfn
+other|ankara istanbul uçak bileti
+other|en yakın eczne
+other|nöbetçi eczane kadıköy
+other|iphone fiyatı
+other|samsung s24 fiyat
+file|sözleşme taslağı docx
+file|sözleşme tasalğı docx
+file|fatura pdff
+file|faturaa pdf
+file|bütçe xlsx
+file|buğdet 2026 xlsx
+file|masaüstündeki rapor
+file|msaüstündeki excel
+file|indirlenler klasörü
+file|indirilenlerdeki pdf
+file|şartnam pdf
+file|şartname pdff
+file|toplantı notları wrod
+calc|125 çarpı 8
+calc|125 çrapı 8
+calc|1500 yüzde 18
+calc|1500 yüzde 18 i
+calc|kdv dhail 1200
+calc|kdv hariç 5000
+calc|kdv hariç 5000 tl
+calc|2500 bölü 5
+calc|2500 böl 5

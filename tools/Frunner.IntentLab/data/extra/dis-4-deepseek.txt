@@ -1,0 +1,511 @@
+önleyici faaliyet formu nerede	file
+risk analizi dosyası nerede	file
+risk analiz raporu nerede	file
+risk değerlendirme formu nerede	file
+risk kayıt defteri nerede	file
+risk matrisi dosyasi	file
+fırsat kayıt defteri nerede	file
+paydaş analiz dosyasi nerede	file
+swot analizi nerede	file
+swot dosyasi	file
+pest analizi nerede	file
+rakip analizi nerede	file
+pazar analizi dosyasi	file
+pazar araştırması raporu nerede	file
+müşteri anket sonuçları nerede	file
+müşteri profil dosyasi	file
+müşteri segment raporu nerede	file
+hedef kitle analizi nerede	file
+kampanya sonuç raporu nerede	file
+reklam bütçe dosyasi	file
+sosyal medya raporu nerede	file
+dijital pazarlama planı nerede	file
+içerik takvimi nerede	file
+icerik takvimi excel	file
+iletişim planı nerede	file
+kriz iletişim planı nerede	file
+basın bülteni nerede	file
+basin aciklamasi dosyasi	file
+kurumsal sunum nerede	file
+kurumsal kimlik dosyasi	file
+logo dosyaları nerede	file
+logo vektör dosyasi	file
+kurumsal renk dosyasi	file
+kartvizit tasarımı nerede	file
+antetli kağıt şablonu nerede	file
+antetli kagit sablonu	file
+fatura şablonu nerede	file
+fatura sablonu excel	file
+irsaliye şablonu nerede	file
+sipariş şablonu nerede	file
+teklif şablonu nerede	file
+teklif sablonu dosyasi	file
+sözleşme şablonu nerede	file
+sozlesme sablonu word	file
+tutanak şablonu nerede	file
+toplantı tutanağı şablonu nerede	file
+toplanti tutanagi sablonu	file
+karar defteri nerede	file
+karar tutanağı nerede	file
+genel kurul tutanağı nerede	file
+yönetim kurulu kararı nerede	file
+vekaletname nerede	file
+vekaletname dosyasi	file
+temsil yetki belgesi nerede	file
+imza beyannamesi nerede	file
+kaşe dosyası nerede	file
+kaşe görseli nerede	file
+mühür dosyasi nerede	file
+paraflı kağıt şablonu nerede	file
+fatura koçanı nerede	file
+makbuz koçanı nerede	file
+sevk irsaliye koçanı nerede	file
+gider pusulası nerede	file
+gider pusulasi ornegi	file
+müstahsil makbuzu nerede	file
+serbest meslek makbuzu nerede	file
+kiralama makbuzu nerede	file
+tahsilat makbuzu nerede	file
+ödeme makbuzu nerede	file
+banka dekontu nerede	file
+havale dekontu nerede	file
+eft dekontu nerede	file
+banka ekstresi nerede	file
+banka ekstresi pdf	file
+kredi kartı ekstresi nerede	file
+kredi karti ekstre dosyasi	file
+kasa sayım tutanağı nerede	file
+kasa sayim formu	file
+kasa defteri nerede	file
+yevmiye defteri nerede	file
+büyük defter nerede	file
+buyuk defter dosyasi	file
+envanter defteri nerede	file
+demirbaş defteri nerede	file
+amortisman tablosu nerede	file
+amortisman dosyasi excel	file
+sabit kıymet listesi nerede	file
+sabit kiymet dosyasi	file
+maddi duran varlık listesi nerede	file
+maddi olmayan duran varlık listesi nerede	file
+yeniden değerleme raporu nerede	file
+enflasyon düzeltme dosyasi	file
+kur farkı dosyası nerede	file
+kur farki hesaplama excel	file
+reeskont dosyasi nerede	file
+karşılık ayırma dosyası nerede	file
+şüpheli alacak listesi nerede	file
+supheli alacak dosyasi	file
+değersiz alacak listesi nerede	file
+icra dosyasi nerede	file
+icra takip listesi nerede	file
+hukuk dosyasi nerede	file
+dava dosyasi nerede	file
+avukat yazismasi nerede	file
+ihtarname nerede	file
+ihtarname ornegi	file
+noter evraklari nerede	file
+noter belgesi nerede	file
+tasdikname nerede	file
+ruhsat dosyasi nerede	file
+izin belgesi nerede	file
+lisans belgesi nerede	file
+tescil belgesi nerede	file
+patent basvurusu nerede	file
+marka tescil dosyasi nerede	file
+marka tescili belgesi	file
+faydalı model dosyasi	file
+endüstriyel tasarım dosyası nerede	file
+telif hakkı dosyasi nerede	file
+gizlilik anlaşması nerede	file
+nda dosyasi nerede	file
+nda sozlesmesi pdf	file
+mutabakat zabıtı nerede	file
+mutabakat zabiti pdf	file
+protokol dosyasi nerede	file
+ek protokol nerede	file
+zeyilname nerede	file
+sözleşme eki nerede	file
+sozlesme ekleri klasoru	file
+iş ortaklığı sözleşmesi nerede	file
+konsorsiyum sözleşmesi nerede	file
+joint venture dosyasi	file
+hisse devir sözleşmesi nerede	file
+ortaklık yapısı dosyasi	file
+pay defteri nerede	file
+hissedarlar listesi nerede	file
+genel kurul karar defteri nerede	file
+yönetim kurulu karar defteri nerede	file
+müdürler kurulu kararı nerede	file
+temsilci atama yazisi nerede	file
+istifa dilekcesi yonetim	file
+azil karari nerede	file
+atanma karari nerede	file
+görev devir teslim tutanağı nerede	file
+gorev devir teslim formu	file
+zimmet tutanağı nerede	file
+teslim tutanağı nerede	file
+teslim tesellum formu	file
+kabul tutanağı nerede	file
+geçici kabul tutanağı nerede	file
+kesin kabul tutanağı nerede	file
+hakediş raporu nerede	file
+hakedis dosyasi	file
+metraj dosyasi nerede	file
+keşif dosyası nerede	file
+kesif raporu	file
+yaklaşık maliyet dosyası nerede	file
+yaklasik maliyet hesabi	file
+birim fiyat listesi nerede	file
+birim fiyat teklifi	file
+pursantaj dosyasi	file
+ilerleme raporu nerede	file
+iş programı nerede	file
+is programi excel	file
+imalat raporu nerede	file
+kabul formu insaat	file
+şantiye raporu nerede	file
+santiye dosyasi	file
+günlük şantiye raporu nerede	file
+personel puantaj insaat	file
+isg saha raporu	file
+makine ekipman listesi nerede	file
+arac listesi nerede	file
+arac takip dosyasi	file
+filo yönetim raporu nerede	file
+yakıt gider dosyasi	file
+yakit takip listesi	file
+bakım dosyası nerede	file
+bakim kayitlari	file
+servis kaydi nerede	file
+muayene kaydi nerede	file
+araç muayene dosyasi	file
+sigorta yenileme listesi nerede	file
+kasko yenileme dosyasi	file
+trafik cezasi dosyasi	file
+hasar dosyasi nerede	file
+kaza tutanagi kasko	file
+egzoz raporu nerede	file
+kantar fişi nerede	file
+kantar kayitlari	file
+irsaliye arsiv klasoru	file
+sevkiyat plani nerede	file
+sevk emri nerede	file
+yükleme listesi nerede	file
+yukleme plani	file
+paketleme talimati nerede	file
+etiket dosyasi nerede	file
+barkod listesi nerede	file
+urun barkod dosyasi	file
+stok hareket raporu nerede	file
+stok kartlari nerede	file
+stok kartlari excel	file
+ürün ağacı nerede	file
+urun agaci dosyasi	file
+reçete dosyası nerede	file
+recete excel	file
+maliyet dosyasi nerede	file
+maliyet hesaplama excel	file
+mamul maliyet raporu nerede	file
+yarı mamul listesi nerede	file
+hammadde listesi nerede	file
+hammadde stok dosyasi	file
+tedarik listesi nerede	file
+tedarikci performans raporu nerede	file
+tedarikci degerlendirme formu	file
+satınalma talebi nerede	file
+satinalma talep formu	file
+satınalma siparişi nerede	file
+satinalma siparis formu	file
+satınalma raporu nerede	file
+satinalma dosyasi excel	file
+ihale komisyonu tutanağı nerede	file
+ihale ilan metni nerede	file
+ihale karar tutanagi	file
+teklif zarfı tutanağı nerede	file
+yaklaşık maliyet raporu nerede	file
+sozlesme tasarisi ihale	file
+şartname ihale dosyasi	file
+idari şartname nerede	file
+idari sartname pdf	file
+teknik şartname nerede	file
+teknik sartname dosyasi	file
+ek teknik şartname nerede	file
+birim fiyat teklif mektubu nerede	file
+aşırı düşük teklif açıklaması nerede	file
+kesin teminat mektubu nerede	file
+geçici teminat mektubu nerede	file
+teminat iadesi dilekçesi nerede	file
+damga vergisi makbuzu nerede	file
+ihale karar pulu nerede	file
+sözleşme damga vergisi nerede	file
+ihale dosyasi arsiv	file
+kamu ihale kurumu yazisi	file
+kik karari nerede	file
+itiraz dilekcesi nerede	file
+şikayet dilekçesi nerede	file
+kamu ihale basvuru	file
+yasaklilik karari nerede	file
+ihale iptal karari	file
+ihale sonuc bildirimi	file
+sonuc bildirim yazisi	file
+sipariş onay yazisi nerede	file
+onay yazisi ornegi	file
+görevlendirme yazisi nerede	file
+gorevlendirme formu	file
+talimat yazisi nerede	file
+genelge dosyasi nerede	file
+sirkuler dosyasi nerede	file
+yonerge taslagi nerede	file
+tebliğ dosyasi nerede	file
+resmi gazete kupuru	file
+kanun metni pdf	file
+yönetmelik dosyasi	file
+yonetmelik pdf	file
+mevzuat dosyasi nerede	file
+mevzuat takip listesi	file
+guncel mevzuat excel	file
+vergi mevzuati nerede	file
+sgk mevzuati nerede	file
+is hukuku dokumani	file
+ticaret hukuku dosyasi	file
+borclar kanunu pdf	file
+turk ticaret kanunu	file
+kvkk mevzuati	file
+gdpr uyum dosyasi	file
+iso 27001 dokumanlari	file
+bilgi guvenligi politikasi	file
+siber guvenlik raporu	file
+olay mudahale plani	file
+is surekliligi plani	file
+bcp dokumani	file
+dr plani nerede	file
+felaket kurtarma plani	file
+yedekleme proseduru	file
+log kayitlari sistem	file
+erisim kayitlari nerede	file
+yetki talep formu	file
+hesap acma formu	file
+hesap kapama formu	file
+vpn kayit formu	file
+uzaktan erisim formu	file
+bilgisayar zimmet formu	file
+telefon zimmet formu	file
+cihaz zimmet formu	file
+it destek talep formu	file
+ariza kaydi nerede	file
+bakim talep formu	file
+envanter sayim formu it	file
+yazilim envanteri nerede	file
+lisans envanteri nerede	file
+donanim envanteri nerede	file
+kablo plani nerede	file
+ag semasi nerede	file
+network topolojisi	file
+ip listesi nerede	file
+sunucu listesi nerede	file
+veritabani yedek plani	file
+erp dokumantasyonu nerede	file
+erp kullanici kilavuzu	file
+crm dokumanlari nerede	file
+crm raporu nerede	file
+bi raporu nerede	file
+dashboard powerbi nerede	file
+power bi dosyasi	file
+tableau dosyasi nerede	file
+excel makrolu dosya nerede	file
+pivot tablo dosyasi	file
+formul listesi excel	file
+hesap tablosu nerede	file
+fiyat karsilastirma dosyasi	file
+tedarik karsilastirma excel	file
+teklif karsilastirma tablosu	file
+ihale karsilastirma dosyasi	file
+butce karsilastirma excel	file
+gerceklesen butce raporu	file
+butce sapma raporu nerede	file
+butce revize dosyasi	file
+gelir gider tablosu nerede	file
+kasa defteri excel	file
+banka mutabakat dosyasi	file
+hesap ozeti nerede	file
+nakit pozisyon raporu nerede	file
+nakit akis projeksiyonu	file
+tahsilat plani nerede	file
+odeme plani nerede	file
+cek takip dosyasi	file
+senet takip dosyasi	file
+vadeli islemler listesi	file
+teminat listesi nerede	file
+akreditif listesi nerede	file
+ithalat dosyasi nerede	file
+ihracat dosyasi nerede	file
+gumruk beyannamesi nerede	file
+gumruk musaviri yazisi	file
+dolaşım belgesi nerede	file
+eur1 belgesi nerede	file
+menşe şahadetnamesi nerede	file
+konsolosluk faturasi	file
+ticari fatura nerede	file
+proforma dosyasi nerede	file
+paketleme listesi nerede	file
+konşimento nerede	file
+bill of lading dosyasi	file
+cmr belgesi nerede	file
+ati karnesi nerede	file
+tir karnesi nerede	file
+tasima sozlesmesi nerede	file
+nakliye fatura dosyasi	file
+gumruk fatura dosyasi	file
+antrepo dosyasi nerede	file
+serbest bolge dosyasi	file
+dahilde isleme izni	file
+haricde isleme izni	file
+gecici ithalat dosyasi	file
+ihracat beyannamesi pdf	file
+ihracat tesvik dosyasi	file
+tesvik basvuru formu	file
+hibe basvuru dosyasi	file
+kOSGEB basvuru dosyasi	file
+tübitak proje dosyası nerede	file
+tubitak basvuru formu	file
+ab proje dosyasi nerede	file
+ipard basvuru dosyasi	file
+kalkinma ajansi dosyasi	file
+sanayi bakanligi yazisi	file
+ticaret bakanligi yazisi	file
+vergi dairesi yazisi	file
+sgk yazisi nerede	file
+e devlet ciktisi nerede	file
+e devlet belgesi pdf	file
+vergi levhasi e devlet	file
+faaliyet belgesi e devlet	file
+borcu yoktur yazisi nerede	file
+borcu yoktur e devlet	file
+imalatci belgesi nerede	file
+sanayi sicil belgesi	file
+kapasite raporu nerede	file
+yerli mali belgesi nerede	file
+yerli mali dosyasi	file
+tesvik belgesi nerede	file
+yatirim tesvik dosyasi	file
+osb tahsis yazisi	file
+arsa tahsis belgesi	file
+tapu dosyasi nerede	file
+tapu senedi pdf	file
+kadastro belgesi nerede	file
+imar durumu belgesi	file
+yapi ruhsati nerede	file
+yapi kullanma izni	file
+iskan belgesi nerede	file
+enerji kimlik belgesi	file
+yangin raporu nerede	file
+itfaiye raporu nerede	file
+isyeri acma ruhsati	file
+ruhsat dosyasi belediye	file
+belediye yazisi nerede	file
+vergi beyanname dosyasi	file
+kdv beyanname pdf	file
+muhtasar beyanname pdf	file
+damga vergisi beyannamesi	file
+kurumlar vergisi beyannamesi	file
+gecici vergi beyannamesi	file
+yillik gelir vergisi	file
+sgk aylik bildirge pdf	file
+sgk hizmet dokumu	file
+ise giris bildirgesi	file
+isden cikis bildirgesi	file
+is kazasi bildirgesi	file
+meslek hastaligi bildirgesi	file
+analik izni dosyasi	file
+ucretsiz izin formu	file
+kismi sureli calisma	file
+uzaktan calisma sozlesmesi	file
+uzaktan calisma formu	file
+evden calisma talep formu	file
+hibrit calisma plani	file
+ofis kullanim plani	file
+toplanti odasi rezervasyon	file
+zimmet listesi ofis	file
+ofis malzeme listesi	file
+kirtasiye talep formu	file
+temizlik hizmet sozlesmesi	file
+yemekhane hizmet sozlesmesi	file
+servis hizmet sozlesmesi	file
+guvenlik hizmet sozlesmesi	file
+danismanlik sozlesmesi pdf	file
+yazilim lisans sozlesmesi	file
+bulut hizmet sozlesmesi	file
+kvkk isleyici sozlesmesi	file
+veri isleyenler listesi	file
+veri envanteri nerede	file
+veri envanteri excel	file
+veri siniflandirma politikasi	file
+veri saklama imha politikasi	file
+kisisel veri isleme envanteri	file
+acik riza metni nerede	file
+aydinlatma metni pdf	file
+cerez politikasi nerede	file
+gizlilik politikasi pdf	file
+kullanim kosullari pdf	file
+aydinlatma yukumlulugu	file
+veri ihlal bildirim formu	file
+kvkk basvuru formu	file
+veri sahibi basvuru formu	file
+kvkk kurul karari nerede	file
+veri koruma etki degerlendirmesi	file
+dpo gorev tanimi	file
+veri guvenligi politika	file
+bilgi siniflandirma dosyasi	file
+erişim kontrol listesi	file
+yetki matrisi excel	file
+kullanici yetki formu	file
+hesap yonetim proseduru	file
+parola politikasi nerede	file
+sifre yonetim dosyasi	file
+log inceleme proseduru	file
+olay bildirim formu	file
+siber olay raporu	file
+sizma testi raporu nerede	file
+pentest raporu pdf	file
+guvenlik acigi raporu	file
+yama yonetim proseduru	file
+guncelleme takvimi it	file
+sistem bakim takvimi	file
+sunucu bakim kaydi	file
+veritabani bakim raporu	file
+performans izleme raporu	file
+kapasite planlama dosyasi	file
+lisans kullanim raporu	file
+yazilim guncelleme listesi	file
+it butce dosyasi	file
+it proje listesi nerede	file
+it yol haritasi nerede	file
+it strateji dokumani	file
+dijital donusum plani	file
+otomasyon proje dosyasi	file
+rpa proje dosyasi	file
+yapay zeka proje dosyasi	file
+veri bilimi proje dosyasi	file
+makine ogrenmesi proje dosyasi	file
+model egitim dosyasi	file
+veri etiketleme dosyasi	file
+etiketleme kilavuzu	file
+veri sozlugu nerede	file
+veri sozlugu excel	file
+metrik tanimlari nerede	file
+kpi tanimlari nerede	file
+performans gostergeleri excel	file
+hedef takip tablosu	file
+okr dosyasi nerede	file
+okr takip excel	file
+stratejik plan dosyasi	file
+stratejik hedefler pdf	file
+yillik hedef dosyasi	file
+butce hedef dosyasi	file
+satis hedef dosyasi	file
+pazarlama hedef dosyasi	file
+uretim hedef dosyasi	file
+kalite hedef dosyasi	file
+ik hedef dosyasi	file
+finans hedef dosyasi	file

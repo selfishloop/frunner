@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.*" />
+    <PackageReference Include="xunit" Version="2.*" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Frunner.Core\Frunner.Core.csproj" />
+    <ProjectReference Include="..\..\src\Frunner.Protocol\Frunner.Protocol.csproj" />
+    <ProjectReference Include="..\..\src\Frunner.Launcher\Frunner.Launcher.csproj" />
+    <ProjectReference Include="..\..\src\Frunner.Plugins\Frunner.Plugins.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Content Include="$(FrunnerRustDll)" Condition="Exists('$(FrunnerRustDll)')" Link="frunner_index_capi.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(FrunnerSiftwakeDll)" Condition="Exists('$(FrunnerSiftwakeDll)')" Link="siftwake_capi.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

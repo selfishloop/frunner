@@ -1,0 +1,61 @@
+using System.Text;
+
+namespace Frunner.Extract;
+
+/// <summary>
+/// Çıkan metni toplar: boşlukları ve satır sonlarını sadeleştirir, kontrol karakterlerini atar ve
+/// UTF-8 bayt olarak <c>capBytes</c> dolunca durur (vekil çiftini bölmez).
+/// </summary>
+internal sealed class TextSink
+{
+    private readonly StringBuilder _sb = new();
+    private readonly int _cap;
+    private int _bytes;
+    private int _newlines;
+    private bool _space;
+    private bool _lastCr;
+
+    public TextSink(int capBytes) => _cap = capBytes;
+
+    /// <summary>Sınıra ulaşıldı; sonraki içerik atıldı.</summary>
+    public bool Full { get; private set; }
+
+    public void Append(ReadOnlySpan<char> s)
+    {
+        foreach (var ch in s)
+        {
+            if (Full) return;
+            Add(ch);
+        }
+    }
+
+    public void Add(char ch)
+    {
+        if (Full) return;
+        if (ch == '\r') { _lastCr = true; _newlines = Math.Min(_newlines + 1, 2); return; }
+        if (ch == '\n')
+        {
+            if (_lastCr) { _lastCr = false; return; }
+            _newlines = Math.Min(_newlines + 1, 2);
+            return;
+        }
+        _lastCr = false;
+        if (ch == ' ' || ch == '\t' || ch == ' ' || char.IsWhiteSpace(ch)) { _space = true; return; }
+        if (char.IsControl(ch) || ch == '﻿' || ch == '�') return;
+
+        int need = ch < 0x80 ? 1 : ch < 0x800 ? 2 : char.IsHighSurrogate(ch) ? 4 : char.IsLowSurrogate(ch) ? 0 : 3;
+        int sep = _sb.Length == 0 ? 0 : _newlines > 0 ? _newlines : _space ? 1 : 0;
+        if (_bytes + sep + need > _cap) { Full = true; return; }
+        if (sep > 0)
+        {
+            _sb.Append(_newlines > 0 ? '\n' : ' ', sep);
+            _bytes += sep;
+        }
+        _sb.Append(ch);
+        _bytes += need;
+        _newlines = 0;
+        _space = false;
+    }
+
+    public override string ToString() => _sb.ToString();
+}

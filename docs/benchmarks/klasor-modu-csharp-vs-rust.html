@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Klasör modu: C# ve Rust karşılaştırması</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1c2230; font-size: 11pt; line-height: 1.45; margin: 0; }
+  h1 { font-size: 21pt; margin: 0 0 2px; }
+  h2 { font-size: 14pt; margin: 22px 0 6px; border-bottom: 2px solid #e3e7ef; padding-bottom: 4px; }
+  .sub { color: #5b6577; margin-bottom: 14px; }
+  .kpis { display: flex; gap: 10px; margin: 12px 0 4px; }
+  .kpi { flex: 1; border: 1px solid #e3e7ef; border-radius: 8px; padding: 10px 12px; background: #f7f9fc; }
+  .kpi b { display: block; font-size: 20pt; color: #0b7a5b; line-height: 1.1; }
+  .kpi span { font-size: 9pt; color: #5b6577; }
+  .chart { margin: 8px 0 4px; page-break-inside: avoid; }
+  .chart h3 { font-size: 11pt; margin: 10px 0 4px; }
+  .row { display: flex; align-items: center; margin: 3px 0; font-size: 9.5pt; }
+  .row .lbl { width: 78px; color: #444; }
+  .bar { height: 15px; border-radius: 3px; }
+  .cs { background: #e07b39; } .rs { background: #2f6fe4; }
+  .val { margin-left: 6px; color: #222; white-space: nowrap; }
+  .legend { font-size: 9.5pt; margin: 6px 0; } .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin: 0 4px 0 12px; vertical-align: -1px; }
+  table { border-collapse: collapse; width: 100%; font-size: 9.5pt; margin: 8px 0; page-break-inside: avoid; }
+  th, td { border-bottom: 1px solid #e3e7ef; padding: 5px 8px; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #f0f3f9; }
+  td.win { color: #0b7a5b; font-weight: 600; }
+  .note { font-size: 9.5pt; color: #444; background: #fff8e8; border-left: 3px solid #e0a82e; padding: 7px 10px; margin: 10px 0; page-break-inside: avoid; }
+  ul { margin: 6px 0 6px 18px; padding: 0; } li { margin: 2px 0; }
+  .foot { margin-top: 18px; font-size: 8.5pt; color: #7a8497; }
+</style>
+</head>
+<body>
+<h1>Klasör modu: C# ve Rust karşılaştırması</h1>
+<div class="sub">Frunner 0.5.0-beta.1 · 7 Ekim 2026 · "Seçili klasörler" dosya indeksi: tarama, bellek, arama ve canlı izleme</div>
+
+<div class="kpis">
+  <div class="kpi"><b>~5–9×</b><span>daha hızlı tarama (507 bin girdi: 15,5–26,9 sn → 2,9–3,1 sn)</span></div>
+  <div class="kpi"><b>~10×</b><span>daha hızlı arama (medyan 8–13 ms → 0,95 ms)</span></div>
+  <div class="kpi"><b>−%33</b><span>özel bellek (+69–71 MB → +47 MB), .NET yığını 40 MB → 0</span></div>
+  <div class="kpi"><b>~3×</b><span>daha hızlı canlı izleme (418 ms → 124 ms)</span></div>
+</div>
+
+<div class="legend"><i class="cs"></i>C# (v0.4.0 LiveFolderIndex) <i class="rs"></i>Rust (frunner_index_capi.dll, ABI v3)</div>
+
+<h2>Yöntem</h2>
+<ul>
+  <li>Aynı makine, aynı klasörler, aynı 13 dışlama adı (node_modules, .git, .vs …). Her motor ayrı süreçte çalıştı.</li>
+  <li>Büyük ölçek: <b>C:\Users\Serkan</b> (~507 bin girdi). Küçük ölçek: <b>D:\Vibeprojects</b> (~53 bin girdi).</li>
+  <li>Arama: 40 sorgu × 5 tekrar = 200 ölçüm, <code>max=50</code>, ısınma sonrası. Bellek: tarama sonrası GC çalıştırıldıktan sonra özel bellek artışı.</li>
+  <li>Canlı izleme: yeni klasörde dosya oluştur → aramada görünene kadar geçen süre (10 deneme), sonra sil.</li>
+  <li>C# büyük klasörde iki kez ölçüldü (soğuk ve sıcak disk önbelleği). Rust ilk koşuda zaten sıcaktı.</li>
+</ul>
+
+<h2>1. Tarama süresi (düşük iyi)</h2>
+<div id="c-scan" class="chart"></div>
+
+<h2>2. Bellek: tarama sonrası özel bellek artışı, MB (düşük iyi)</h2>
+<div id="c-mem" class="chart"></div>
+
+<h2>3. Arama gecikmesi, ms (düşük iyi)</h2>
+<div id="c-search" class="chart"></div>
+
+<h2>4. Canlı izleme: dosya eklenince aramada görünme, ms (düşük iyi)</h2>
+<div id="c-live" class="chart"></div>
+
+<h2>Ayrıntılı tablo</h2>
+<table>
+  <tr><th>C:\Users\Serkan (~507 bin girdi)</th><th>C#</th><th>Rust</th><th>Fark</th></tr>
+  <tr><td>Tarama, soğuk önbellek</td><td>26,9 sn</td><td class="win">3,1 sn</td><td>~9×</td></tr>
+  <tr><td>Tarama, sıcak önbellek</td><td>15,5 sn</td><td class="win">2,9 sn</td><td>~5×</td></tr>
+  <tr><td>Özel bellek artışı</td><td>+69–71 MB</td><td class="win">+47 MB</td><td>−%33</td></tr>
+  <tr><td>Çalışma kümesi</td><td>95–97 MB</td><td class="win">68 MB</td><td>−%29</td></tr>
+  <tr><td>.NET yığını</td><td>40 MB</td><td class="win">0 MB</td><td>–</td></tr>
+  <tr><td>Arama medyan</td><td>8,3–13,5 ms</td><td class="win">0,95 ms</td><td>~9–14×</td></tr>
+  <tr><td>Arama p95</td><td>11,2–21,4 ms</td><td class="win">3,4 ms</td><td>~3–6×</td></tr>
+  <tr><td>Arama en yavaş</td><td>28–45 ms</td><td class="win">12 ms</td><td>~2–4×</td></tr>
+  <tr><td>Canlı ekleme (medyan)</td><td>418 ms</td><td class="win">124 ms</td><td>~3×</td></tr>
+  <tr><td>Canlı silme (medyan)</td><td>351 ms</td><td class="win">124 ms</td><td>~3×</td></tr>
+</table>
+<table>
+  <tr><th>D:\Vibeprojects (~53 bin girdi)</th><th>C#</th><th>Rust</th><th>Fark</th></tr>
+  <tr><td>Tarama (sıcak)</td><td>0,52 sn</td><td class="win">0,38 sn</td><td>~1,4×</td></tr>
+  <tr><td>Özel bellek artışı</td><td>+24 MB</td><td class="win">+6 MB</td><td>−%75</td></tr>
+  <tr><td>Arama medyan</td><td>3,8 ms</td><td class="win">0,37 ms</td><td>~10×</td></tr>
+  <tr><td>Arama p95</td><td>6,0 ms</td><td class="win">0,81 ms</td><td>~7×</td></tr>
+  <tr><td>Canlı ekleme</td><td>görünmedi (6 sn)</td><td class="win">122 ms</td><td>–</td></tr>
+</table>
+
+<div class="note"><b>Canlı izleme hatası (C#):</b> D:\Vibeprojects'te yeni açılan klasörün içindeki dosya 6 sn boyunca hiç görünmedi. Üç ayrı koşuda aynı sonuç, yani tekrarlanıyor. C:\Users\Serkan'da aynı senaryo çalıştı (418 ms). Sebebi araştırılmadı; C# indeks kodu beta ile birlikte kaldırıldı.</div>
+
+<h2>Sonuç ve notlar</h2>
+<ul>
+  <li>Rust her ölçümde önde. Fark klasör büyüdükçe açılıyor: küçük klasörde tarama zaten saniye altında, 500 bin girdide 5–9 kat.</li>
+  <li>Büyük kazanç iş bilgisayarında açılış süresi: 500 bin dosyalık profil 15–27 sn yerine ~3 sn'de hazır.</li>
+  <li>Arama iki motorda da 50 ms hedefinin çok altında, günlük kullanımda fark hissedilmez; asıl kazanç bellek ve izleme güvenilirliği.</li>
+  <li>Doğruluk: arama sonuç toplamları birebir aynı (7.465 ve 9.975). Girdi sayısı iki koşu arasında ±1.900 oynuyor, çünkü arka planda dosyalar değişiyor.</li>
+  <li>Rust'ın canlı izleme gecikmesi ~120 ms toplama penceresiyle sınırlı (tasarım gereği).</li>
+  <li>Henüz yapılmadı: Rust oturumunun 1 saatlik soak testi (yeni düzeltmeli DLL) sonuçlanmadı.</li>
+</ul>
+<div class="foot">Kaynak: Frunner v0.5.0-beta.1 (9df831d), sdb f2982e4, DLL SHA256 f8a8b3ce… · Ölçüm programları: bench-cs / bench-rs (geçici).</div>
+
+<script>
+const CS = "cs", RS = "rs";
+function chart(id, rows, unit) {
+  // rows: [[etiket, csDeğer, rsDeğer, csMetin, rsMetin]]
+  const max = Math.max(...rows.flatMap(r => [r[1], r[2]]));
+  const W = 360;
+  let h = "";
+  for (const [lbl, a, b, at, bt] of rows) {
+    h += `<div style="margin-bottom:7px"><div style="font-size:9.5pt;font-weight:600;margin-bottom:1px">${lbl}</div>`;
+    h += `<div class="row"><span class="lbl">C#</span><div class="bar cs" style="width:${Math.max(3, a / max * W)}px"></div><span class="val">${at}</span></div>`;
+    h += `<div class="row"><span class="lbl">Rust</span><div class="bar rs" style="width:${Math.max(3, b / max * W)}px"></div><span class="val">${bt}</span></div></div>`;
+  }
+  document.getElementById(id).innerHTML = h;
+}
+chart("c-scan", [
+  ["507 bin girdi · soğuk", 26.85, 3.11, "26,9 sn", "3,1 sn"],
+  ["507 bin girdi · sıcak", 15.54, 2.92, "15,5 sn", "2,9 sn"],
+  ["53 bin girdi", 0.52, 0.38, "0,52 sn", "0,38 sn"],
+]);
+chart("c-mem", [
+  ["507 bin girdi", 70, 47, "+70 MB (yığın 40 MB)", "+47 MB (yığın 0)"],
+  ["53 bin girdi", 24, 6, "+24 MB", "+6 MB"],
+]);
+chart("c-search", [
+  ["507 bin · medyan", 10.9, 0.95, "8,3–13,5 ms", "0,95 ms"],
+  ["507 bin · p95", 16.3, 3.36, "11,2–21,4 ms", "3,4 ms"],
+  ["53 bin · medyan", 3.82, 0.37, "3,8 ms", "0,37 ms"],
+  ["53 bin · p95", 5.97, 0.81, "6,0 ms", "0,81 ms"],
+]);
+chart("c-live", [
+  ["507 bin girdi · ekleme", 418, 124, "418 ms", "124 ms"],
+  ["507 bin girdi · silme", 351, 124, "351 ms", "124 ms"],
+  ["53 bin girdi · ekleme", 6000, 122, "görünmedi (&gt;6 sn)", "122 ms"],
+]);
+</script>
+</body>
+</html>

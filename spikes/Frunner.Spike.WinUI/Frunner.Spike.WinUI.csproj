@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <RootNamespace>Frunner.Spike.WinUI</RootNamespace>
+    <AssemblyName>Frunner.Spike.WinUI</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <UseWinUI>true</UseWinUI>
+    <!-- Paketsiz (MSIX'siz) çalışır; Windows App Runtime uygulamanın yanına kopyalanır -->
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <!-- Olmazsa .pri/.xbf publish çıktısına kopyalanmıyor, uygulama açılışta Microsoft.UI.Xaml.dll içinde çöküyor -->
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <!-- AOT: CsWinRT, ItemsSource'a verilen List<LaunchItem> için arayüz kodunu ancak bununla üretir;
+         yoksa sessizce atlar ve ItemsSource ataması ArgumentException fırlatır (CsWinRT1030) -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.5.1" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Frunner.Spike.Shared\Frunner.Spike.Shared.csproj" />
+  </ItemGroup>
+</Project>

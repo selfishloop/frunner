@@ -1,0 +1,69 @@
+using System.IO.Compression;
+using System.Xml;
+
+namespace Frunner.Extract;
+
+/// <summary>
+/// Bir dosyadan arama için düz metin çıkarır. Desteklenenler: metin/kod dosyaları, docx, xlsx, pptx.
+/// Hata fırlatmaz (iptal hariç): bozuk, kilitli ya da şifreli dosya <see cref="ExtractStatus.Failed"/> döner.
+/// </summary>
+public static class TextExtractor
+{
+    /// <summary>Belge başına varsayılan metin sınırı (UTF-8 bayt); içerik indeksinin giriş sınırının altında kalır.</summary>
+    public const int DefaultCapBytes = 200_000;
+
+    /// <summary>Zip tabanlı ofis dosyaları için dosya boyutu sınırı.</summary>
+    public const long MaxOfficeFileBytes = 256L * 1024 * 1024;
+
+    private static readonly HashSet<string> TextExt = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ".txt", ".md", ".markdown", ".rst", ".csv", ".tsv", ".ini", ".cfg", ".conf", ".tex", ".reg", ".srt", ".vtt",
+        ".cs", ".ts", ".tsx", ".js", ".jsx", ".mjs", ".py", ".rs", ".go", ".java", ".kt", ".swift", ".sql",
+        ".c", ".h", ".cpp", ".hpp", ".cc", ".php", ".rb", ".lua", ".pl", ".dart", ".scala", ".fs", ".vb", ".vbs",
+        ".json", ".yaml", ".yml", ".toml", ".xml", ".html", ".htm", ".css", ".scss", ".ps1", ".sh", ".bat", ".cmd",
+        ".xaml", ".csproj", ".props", ".razor", ".vue", ".svelte", ".cshtml", ".proto", ".gradle",
+    };
+
+    private static readonly HashSet<string> OfficeExt = new(StringComparer.OrdinalIgnoreCase) { ".docx", ".xlsx", ".pptx" };
+
+    public static IEnumerable<string> Extensions => TextExt.Concat(OfficeExt);
+
+    public static bool IsSupported(string path)
+    {
+        // "~$belge.docx": Word/Excel'in açık dosya için bıraktığı küçük kilit dosyası, belge değil.
+        if (Path.GetFileName(path.AsSpan()).StartsWith("~$", StringComparison.Ordinal)) return false;
+        var ext = Path.GetExtension(path);
+        return TextExt.Contains(ext) || OfficeExt.Contains(ext);
+    }
+
+    public static ExtractResult Extract(string path, int capBytes = DefaultCapBytes, CancellationToken ct = default)
+    {
+        if (!IsSupported(path)) return ExtractResult.Fail(ExtractStatus.Unsupported, "biçim");
+        var ext = Path.GetExtension(path);
+        bool office = OfficeExt.Contains(ext);
+        try
+        {
+            return office ? ExtractOffice(path, ext, capBytes, ct) : PlainTextReader.Read(path, capBytes, ct);
+        }
+        catch (OperationCanceledException) { throw; }
+        catch (FileNotFoundException) { return ExtractResult.Fail(ExtractStatus.Failed, "dosya yok"); }
+        catch (DirectoryNotFoundException) { return ExtractResult.Fail(ExtractStatus.Failed, "dosya yok"); }
+        catch (UnauthorizedAccessException) { return ExtractResult.Fail(ExtractStatus.Failed, "erişim yok"); }
+        catch (IOException) { return ExtractResult.Fail(ExtractStatus.Failed, "okunamadı (kilitli olabilir)"); }
+        catch (InvalidDataException e) { return ExtractResult.Fail(ExtractStatus.Failed, "bozuk ya da şifreli: " + e.Message); }
+        catch (XmlException) { return ExtractResult.Fail(ExtractStatus.Failed, "bozuk XML"); }
+    }
+
+    private static ExtractResult ExtractOffice(string path, string ext, int capBytes, CancellationToken ct)
+    {
+        using var fs = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete, 4096, FileOptions.RandomAccess);
+        if (fs.Length > MaxOfficeFileBytes) return ExtractResult.Fail(ExtractStatus.TooLarge, "dosya çok büyük");
+        using var zip = new ZipArchive(fs, ZipArchiveMode.Read);
+        var sink = new TextSink(capBytes);
+        if (ext.Equals(".docx", StringComparison.OrdinalIgnoreCase)) OpenXmlReader.Docx(zip, sink, ct);
+        else if (ext.Equals(".xlsx", StringComparison.OrdinalIgnoreCase)) OpenXmlReader.Xlsx(zip, sink, ct);
+        else OpenXmlReader.Pptx(zip, sink, ct);
+        var text = sink.ToString();
+        return new ExtractResult(text.Length == 0 ? ExtractStatus.Empty : ExtractStatus.Ok, text, sink.Full, null);
+    }
+}

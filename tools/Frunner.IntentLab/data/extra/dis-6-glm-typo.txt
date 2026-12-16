@@ -1,0 +1,600 @@
+mail|ahmetten gelen maili bul
+rate|dolar kaç tl
+app|excel
+mail|ayşenin gönderdiği mailler
+rate|euro kaç lira
+app|word aç
+rate|sterlin kaç tl
+mail|okunmamış maillerim
+app|hesap makinesi
+other|yarın hava nasıl olur
+other|ankarada hava durumu
+app|görev yöneticisi
+rate|frank kaç lira
+mail|dün gelen mailler
+other|istanbulda yarın yağmur var mı
+mail|konusunda fatura geçen ama henüz açmadığım mailleri bul
+rate|japon yeni kaç tl
+app|bluetooth ayarları
+mail|mehmete attığım mail
+app|denetim masası
+rate|ruble kaç lira
+other|hafta sonu deniz kenarına gideceğiz hava nasıl olacak
+rate|riyal kaç tl
+app|not defteri
+mail|mehmet ile yazışmam
+rate|dirhem kaç lira
+mail|gelen kutusu
+app|paint aç
+other|dünkü maç sonucu
+mail|ekli mailler
+app|ekran klavyesi
+rate|yuan kaç tl
+other|fenerbahçe maçı saat kaçta
+app|yazıcılar ve tarayıcılar
+mail|outlookta bayi mailleri
+rate|bugünün kurları
+app|ses ayarları
+rate|dünkü dolar kuru
+mail|mehmet bana mail attı mı
+other|pazar günü derbi var mı
+app|klavye ayarları
+mail|sipariş konulu mail var mı
+rate|euro alış satış
+other|benzin fiyatı ne kadar
+mail|zeynep hanımdan gelen mail
+app|kişiselleştirme ayarları
+rate|sterlin alış fiyatı
+rate|dolar satış kuru
+mail|buraktan gelen son mail
+app|görüntü ayarları
+rate|100 euro kaç tl
+app|ağ bağlantıları
+mail|bu hafta atakan ile yaptığım tüm yazışmaları listele
+other|motorin fiyatı
+other|yeni asgari ücret ne kadar oldu kaç tl
+rate|250 dolar kaç lira
+mail|geçen ayki maillerim
+app|vpn ayarları
+other|kdv oranı nedir
+app|başlat menüsü çalışmıyor sorun gidericiyi açmam lazım
+rate|500 sterlin kaç tl eder
+mail|gelen kutusunda okunmayanlar
+app|güvenlik duvarı ayarları
+rate|1000 riyal kaç lira
+mail|eliften gelen teklif maili
+other|e imza nedir
+app|cihaz yöneticisi
+rate|750 dirhem kaç tl
+mail|marmara lojistikten gelen mail
+mail|kargo bilgisi olan mail
+app|c diskim dolu gibi disk temizleme aracını aç
+rate|300 yuan kaç lira
+other|avans nedir
+rate|50 frank kaç tl
+app|geri dönüşüm kutusu
+mail|taslak klasöründeki mailler
+other|dönüm kaç metrekare eder
+rate|80 dolar bugün kaç tl eder bakar mısın
+mail|arşivdeki 2023 yazışmaları
+app|outlook aç
+rate|120 euro kaç lira eder
+app|teams aç
+mail|gönderilenler klasörü
+app|chrome aç
+rate|geçen çarşamba euro kuru
+mail|fatmanın gönderdiği sözleşme maili
+other|pound kaç kilodur
+other|menemen nasıl yapılır
+mail|konusu ödeme olan mailler
+rate|dün dolar kaç para idi
+app|firefox aç
+other|pratik börek tarifi
+rate|cuma günkü dolar kuru
+mail|acil konulu mail bul
+app|edge tarayıcı
+mail|dünkü toplantı maili
+rate|ay başındaki euro kuru
+app|visual studio aç
+other|kolay güveç tarifi
+app|vs code
+mail|hakan beyin gönderdiği fatura
+rate|12 mayıs dolar kuru
+rate|3 ekim euro kuru
+app|powershell aç
+mail|giden kutusunda faturalar
+other|ingilizce çeviri lazım
+mail|selinden gelen son üç mail
+rate|yıl başındaki sterlin kuru
+app|komut istemi
+other|şu metni ingilizceye çevir
+rate|dolar euro çapraz kuru
+app|ekran alıntısı aracı
+mail|ayşe ile geçen haftaki yazışma
+app|toplantıdan önce kamerayı test etmek için kamera uygulamasını aç
+mail|konusunda ihale geçen son üç ayın maillerini ara
+rate|euro dolar paritesi
+other|bu paragrafı özetle
+app|mikrofon ayarları
+rate|gün içinde dolar ne kadar değişti merak ediyorum
+mail|ekli sözleşme maili
+other|toplantı notlarımı özetle
+mail|okunmadı işaretli mailleri göster
+app|fare ayarları
+rate|dolar yükseldi mi bugün
+app|zoom aç
+rate|euro düştü mü
+mail|yıldıza attığım son mail
+mail|murattan gelen cevap var mı
+rate|2500 dolar kaç lira eder
+app|slack aç
+other|tedarikçiye sipariş gecikmesi için kibar bir özür maili hazırla
+other|müşteriye göndermek için kısa bir bilgilendirme maili yaz
+rate|480 euroyu tl karşılığına çevirip bana söyler misin
+mail|gelen kutusundaki eski mailler
+app|logo muhasebe aç
+mail|konusu satış olan giden mailler
+rate|6400 sterlin kaç tl
+app|netsis aç
+rate|15000 riyal kaç tl eder
+mail|mali müşavirden gelen mail
+app|mikro programı
+other|işe alım ilanı için metin öner
+other|sunum açılışı için etkili bir cümle öner
+app|eta programı
+rate|950 dirhem kaç lira
+mail|deniz hanıma geçen hafta gönderdiğim rapor mailini bul
+other|kdv iadesi dilekçesi taslağı hazırla
+app|bluetooth cihazları
+rate|700 yuan kaç tl
+mail|geçen perşembenin mailleri
+rate|25 frank kaç lira eder
+app|yazıcı ekle
+mail|bugün gelen okunmamış mail
+other|excelde iki tabloyu eşleştirmek için vlookup nasıl kullanılır
+rate|3000 yen kaç tl
+app|varsayılan uygulamalar
+mail|emreden gelen teklif güncellemesi
+rate|4500 rubleyi liraya çevir bakalım sonuç kaç çıkar
+mail|cansu ile mail yazışması
+app|başlangıç uygulamaları
+mail|tedarikçiden gelen son mail
+app|depolama ayarları
+rate|dolar ne kadar oldu
+other|pdf nasıl küçültülür
+other|outlook imza nasıl eklenir
+app|bilgisayar pili çabuk bitiyor pil ayarlarını açar mısın
+mail|konusu eksik evrak olan mailler
+rate|euro kaç para şu an
+mail|gelen kutusunu ara tatil
+app|uçuş modu
+rate|sterlin kuru ne durumda
+other|yeni yıl mesajı öner
+app|erişilebilirlik ayarları
+rate|riyal kuru güncel
+mail|esradan gelen dosya ekli mail
+other|motive edici alıntılar bul
+mail|volkanın gönderdiği personel listesi
+rate|euro geçen hafta kaçtı
+app|tarih ve saat ayarları
+rate|dolar bu hafta ne kadar arttı
+mail|geçen pazartesi gelen mailler
+app|dil ayarları
+app|oturum açma seçenekleri
+rate|400 lirayı avroya çevir
+mail|konusu izin talebi olan bütün mailleri bana sırala
+other|akşamki maç hangi kanalda
+other|en yakın ptt nerede
+rate|900 lirayı dolara çevir
+mail|nazlıdan gelen rezervasyon maili
+app|hesaplarım
+app|windows güncelleme
+rate|1500 tl sterlin karşılığı
+mail|pınar hanımla yazışmalarım
+other|sabah uçağı var havaalanına en hızlı nasıl giderim
+mail|onurdan gelen ödeme bildirimi
+app|microsoft store aç
+rate|riyal bugün kaç lira oldu
+other|eksik fiil nedir
+app|kalkülatör aç
+rate|dolar gece kaçtı
+mail|gönderdiklerim içinde teklif geçen mail
+rate|euro sabah kuru kaçtı
+app|takvim aç
+mail|tekno liman firmasından gelen mail
+other|evde pratik tahin helvası nasıl yapılır tarif ver
+rate|sterlin bugün kaç tl
+mail|aslıdan gelen davet maili
+app|fotoğraflar
+other|ingilizce selamlaşma kelimeleri
+mail|kerem beyin iletmiş olduğu teklif
+app|medya oynatıcı
+rate|dirhem alış kuru
+app|ses kaydedici
+mail|bugünün gönderilenler kutusu
+rate|yuan alım satım kuru
+rate|ruble alış fiyatı bugün
+app|çalıştır
+mail|konusu numune talebi olan mailler
+other|bu cümleyi daha resmi yap
+other|kısa iş başvurusu yazısı yaz
+rate|yen kaç tl bugün
+mail|dün akşam gelen acil mail
+app|uygulamalar kapanmıyor gibi güç ayarlarını kontrol etmem lazım
+other|toplantı daveti için uygun saat cümlesi öner
+mail|hüseyinden bu ay gelen ihale sonuçları maillerini bul
+rate|frank kuru güncel kaç
+app|gece ışığı ayarı
+rate|bankaların euro satış kuru
+mail|deryayla geçen ayki yazışma
+app|ekran parlaklığı
+other|işten ayrılma dilekçesi örneği bul
+app|çoklu görev ayarları
+mail|sedadan gelen uçak bileti maili
+rate|serbest piyasada dolar kaç
+app|terminal aç
+rate|merkez bankasının dünkü euro kuru ile bugünkü aynı mı
+mail|gelen kutusunda avans
+other|tatil için ucuz otel ara
+app|wordpad
+mail|konusunda güncel fiyat listesi geçen tüm mailleri bul
+rate|geçen ay euro ortalaması kaçtı
+other|zeytinyağı fiyatları
+mail|sinandan gelen tedarikçi bilgileri
+rate|son üç günün dolar kuru
+app|büyüteç
+mail|leylaya attığım toplantı hatırlatması
+app|ekran okuyucusu
+rate|pazartesi euro kaç lira idi
+rate|salı günü sterlin kuru
+mail|ekli fatura olan dünkü mailler
+app|disk birleştirici
+other|yarın resmi tatil mi
+other|bugün istanbulda hava nasl
+rate|15 haziran tarihli dolar kuru ne kadar idi bak
+app|işlemci modelini öğrenmem gerek sistem bilgisi penceresini aç
+mail|konusu sözleşme yenileme olan mail
+other|izmirde hava durmu
+rate|31 aralık euro kuru
+mail|tarıktan gelen ödeme planı
+app|olay görüntüleyicisi
+mail|giden kutumda sözleşme arıyorum
+rate|geçen cumartesinin dolar kuru
+app|görev zamanlayıcı
+other|bursa yrain yağmur yağar mı
+app|hizmetler penceresi
+rate|2019 yıl sonu euro kuru
+mail|geçen cuma günü gelen okunmamış mailleri gösterir misin
+other|hafta sonu antalyada hava kac derece
+app|windows defender
+rate|fatura için bugünün dolar kuru lazım
+mail|okunmamış mail sayısı
+rate|muhasebe kapanışı için bugünün gün sonu kurlarını getir
+app|kayıt defteri düzenleyicisi
+mail|gamzeden gelen memnuniyet anketi
+other|geçen haftanın maç sonuçlrı
+rate|dolr kaç tl bugun
+mail|ahmeten gelen son maili bul
+app|execl aç
+rate|doalr kac lira
+app|exell aç
+mail|nurgülden gonderilen davetiye
+app|wrod belgesi aç
+rate|dolarr kaç tl göster
+mail|okunmamş maillerimi göster
+other|galatasaray maacı ne zaman
+other|kupa macları bu hafta
+mail|sabah gelen meilleri göster
+rate|dolar kaçtl şu an
+app|hesapmakinesi aç
+other|akaryakıt fiyatları buğün
+rate|eurokaçtl
+mail|ödeme bildirimi konulu maillerri
+app|görev çubuuğu ayarları
+mail|belkize attığım mailii
+rate|ruble kac lira simdi
+app|görev yöneticissini aç
+other|istanbul kart ücreti ne kadar olmus
+app|dosay gezgini
+mail|hakan ille yazışmam
+rate|eurro kaç tl bugün
+rate|eoru kaç lira eder
+app|blutooth ayarlarını aç
+mail|gelen kutusunuu filtrele
+other|vergi dilimleri bu yıl nasl
+mail|eklii olan mailleri aç
+rate|frang kaç para eder
+app|ekran yansıtırma
+other|konut kdv oranı kaaç
+rate|avro kaçt l
+app|denetim massasını aç
+mail|burak bana mai attı mı
+app|ekran çzünürlüğü
+mail|outlokta tedarikçi mailleri
+rate|sterln kaç tl acaba
+other|e fatua nedir nasıl alınır
+app|not dfteri aç
+rate|riyalın tl karsılığı
+mail|iade konulu maiil var mı
+other|kıdem tazminatı nasıl hesaplanırr
+mail|aslı hanımdan gelen maik
+app|karanlk mod
+rate|isvicre frangı kaç tl
+app|pain programı
+rate|ruybal kaç lira eder
+mail|leventten gelen sonn mail
+mail|bu haftakı giden yazışmalar
+rate|dolara gore euro kaç
+app|ekrn klavyesini aç
+other|hektar kaç dönümdr
+other|ons kaç gramdırr
+file|rapor.xlsx bul
+rate|riyall kaç para eder
+mail|geçen ayın ilk haftasnın mailleri
+calc|1450 çarpı 12
+app|yazıcılar ve trayıcılar ayarı
+file|2023 bütçesi nerede
+mail|gelen kutusnda bugün okunmayanlar var mı
+app|görev görünümu
+rate|dirhem kaç lıra eder
+other|pogaça tarifi evde
+rate|900 kron kaç liraa
+file|masaüstündeki sunum
+mail|gamzeden gelen tekllif maili
+app|ses ayarlaarını aç
+calc|3450 artı 789
+app|ses karışırcı
+file|indirilenler klasörü
+rate|yuan kaç tl şuan
+mail|ege plastkten gelen mail
+other|kabak tatlısı tarfi
+file|dün akşam üzerinde açtığım excel dosyası hangisiydi bul
+app|klavye ayaarlarını göster
+rate|yuam kaç lira
+mail|kargo takip bilgisi olan meill
+file|ekiple paylaşılan klasör
+calc|950 eksi 125
+app|kişiselleştirme
+mail|taslakta kalan maillerii bul
+rate|bugun hangi kurlar açıklndı
+other|kuru fasulye tarfi
+rate|dunku euro kuru neydi
+mail|arşivdei geçen yılın yazışmaları
+file|sözleşme pdf nerede
+app|goruntu ayarlarını aç
+rate|cuma gunu euro kacı
+calc|1200 bölü 15
+file|ege plastik teklif dosyası
+other|almanca çevri lazım sözleşme için
+mail|gönderilenlr kutusunda ara
+app|ağ bağlantılaarını göster
+mail|serkanın gönderdiğii bütçe maili
+file|jpg dosyaları
+rate|ay bası euro kuru
+calc|2300 yüzde 18
+app|vpn ayarlaı nerede
+mail|konuu acil ödeme olan mailler
+file|indirdiğim setup dosyası
+app|güncelleştirmelri şimdi denetle
+rate|175 euru kaç tl
+other|bu sunumu türkçeye cevir
+rate|325 doalr kaç lira
+app|güvenlik duvarı ayarlrını göster
+file|belgeler klasöründe geçen ay hazırladığım kdv raporu nerede
+mail|tatil konulu maik bul
+app|cihaz yönetiicisini aç
+calc|4200 kdv hesapla
+file|geçen ayın bordro dosyası
+rate|575 strlin kaç tl eder
+mail|dünkü brifing mailii
+other|şu uzun metni özzetle
+file|sunum klasörünü aç
+mail|kemal beyin gönderdği cari hesap özeti
+app|disk temızleme çalıştır
+rate|1300 riyal kac lira
+file|yeni güncellediğim stok listesi hangi klasörde duruyor bak
+calc|karekök 144
+app|geri dönüşüm kutusuu aç
+rate|875 dolar kaç lirra
+mail|giden kutusnda geçen ayki teklifleri ara
+other|raporu maddeler halinde öztle
+app|outlok programı
+rate|350 yuna kaç lira
+file|logo yedek klasörü
+mail|damladan gelen son uc mail
+rate|65 frnak kaç tl
+calc|850 yüzde 10 indirim
+file|imzalı sözleşme taraması nerede
+other|yanlış fatura için özzür mesajı hazırla
+app|tems uygulaması
+mail|dilara ile geçen haftakı yazışma
+mail|konusunda ihale gecen eski mailler
+rate|95 dolaar kaç tl eder
+file|yarınki toplantı notu dosyası
+app|crome tarayıcı
+mail|ekli rapor maiili bul
+calc|6 çarpı 7 çarpı 8
+file|müşteri şikayetleri klasörü
+rate|gecen carsamba dolar kacı
+app|oprera tarayıcı
+other|bayilere kampanya duyurusuu yaz
+rate|dun euro kaç para idi
+file|geçen hafta düzenlediğim fiyat listesi excel dosyası nerede
+app|firefoxx
+mail|okunmadı işaretli giden mailleri goster
+calc|aylık 5600 tl kirayı 14 kişi bölüşürsek kaç eder
+app|edgge aç
+file|masaüstündeki yeni klasör
+mail|yıldıza attığım hatırlatma mailli
+rate|ay ortası dolar kuruu
+other|kargo takip numrası nereden öğrenilir
+file|rapro.xlsx nerede
+app|pychram aç
+mail|mertten gelen ceap var mı
+rate|14 nisan dolar kuruu
+file|2024 bütcesi nerede
+calc|1850 carpı 45
+app|vs coed aç
+rate|3 aralık eurro kuru
+mail|gelen kutusundaki eskı yılbaşı mailleri
+other|müşteri kaybını azaltmak için fkiir ver
+rate|eylül ayı başındak dolar kuru
+mail|konu pazarlama olan gıden mailler
+file|belgelerdek sunum dosyası
+app|powrshell çalıştır
+calc|4250 artii 812
+mail|yeminli mali müşavirdn gelen beyanname maili
+file|indirilenlre klasörünü aç
+rate|euro sterln çapraz kuru
+app|komut istemmini aç
+other|zam talebi için yazı taslağı hazırlaa
+file|sabah açtığım dosyaa
+rate|euro dolar paritesi buugn
+app|ekrn alıntısı aracını aç
+mail|aylin hanıma gönderdiğim rapo maili
+file|en son açtığım exel
+calc|1350 eksı 275
+mail|geçen perşembnenin okunmamışları
+app|kamra uygulaması
+rate|bugün kurlar nasıl
+other|excelde eğer formülü nasıl yazılırr
+app|mikrfon izinleri
+file|kiralama sözleşmesi pdg nerede
+rate|sterlin yukseldi mı
+mail|bugün gelen okunmamş bildirimler
+app|fare ayarlari ve dokunmatik
+calc|2400 bölü 16
+file|aksu gıda teklf dosyası
+rate|dolar düştümu bugun
+mail|oktaydan gelen revize güncellemesii
+other|resmi pdf oalrak kaydetme
+mail|gizem ile mail yazışmasıı
+app|zoöm indir
+file|png dosyalaarı
+rate|2600 sterlin kaç liraa eder
+calc|5400 yuzde 35
+file|dün indirdiğim sürücü dosyassı
+app|slak uygulaması
+mail|taşıyıcı firmadan gelen son maill
+rate|530 euru tl karşılığı
+other|outlook takvim paylaşımı nasıl yaplır
+rate|6750 dolr kaç tl eder
+file|belgelerde stok raporuu
+mail|konusu evrak tamamlama olan meiller
+app|logo muhasee programı
+file|geçen yılın maaş bordrrosu
+calc|6300 kdv hsapla
+app|nestis girişi
+rate|16000 yuan kaç tl ederr
+mail|tüm klasörlerde semınerr ara
+other|ramazan bayramı mesajı önerr
+file|teklifler klasörünü aaç
+mail|sultandan gelen sunum ekli mail
+rate|1050 frank kaç lıra eder
+app|mkiro muhasebe
+file|müşteri litesi hangi klasörde
+calc|karekok 225
+rate|720 yuen kaç tl
+app|eta paket programı
+mail|doruğun gönderdiği izin listeesi
+other|stresle başa çıkm yolları
+app|bluetooth cihazzlarını göster
+rate|45 frnk kaç lira
+file|nisandaki yedek klasroü
+mail|geçen çarşamba gelen ekli maillerim
+calc|1200 yüzde 30 indirimm
+file|imzalı dilekçe tarması nerede
+mail|konusu mesai talebii olan mailler
+app|yeni yazıcı eklee
+rate|3500 yeen kaç tl
+other|şampiyonlar ligi bu hafta hangı kanalda
+rate|4800 ruble kaç lra
+app|varsayılan uyugulamaları değiştir
+file|geçen haftanın günlük not dosyssı
+mail|tülaydan gelen otel rezervasyonu maik
+file|personel evraklrı klasörü
+calc|4 çarpı 9 carppı 12
+app|başlangıçta açılan uyulamalar
+mail|sema hanımla yazışmalaırım
+rate|sterlin ne kadar oldu
+other|ofise en yakın eczanne nerede
+file|geçen hafta düzenledğim teklif sunumu
+rate|dolar kaç para şuan
+mail|onurdan gelen dekont bildirmi
+app|depolma durumunu göster
+calc|günde 90 dakka 22 gün toplam kaç saat ederr
+file|masüstündeki yedek klasöru
+rate|riyal kuru ne durumda
+app|pil tasarrufu ayarlrı
+mail|gönderdiklerim içinde sözleşme geçen maiil
+other|otogara nasıl gidliir
+rate|dirhem bugun ne kadardr
+mail|yıldız gıda firmasından gelen meil
+app|uçuş moduu aç
+other|bağlaç nediir
+mail|berrinden gelen davet maill
+app|erişilebilitlik menüsü
+rate|dolar geçen hfta kaçtı
+app|tarih ve saayt değiştir
+rate|euro bu hfta ne kadar arttı
+mail|yusuf beyin iletmiş olduğu revize teklfi
+app|dil ve bölge ayarlarıı
+mail|dünün gönderilenlr kutusu
+other|un helvası nasıl yapliyor
+rate|250 lirayı avroya cevir
+mail|konusu numnue gönderimi olan mailler
+app|oturum açma seçeneklerri nerede
+rate|1250 lirayı dolara cevirr
+app|hesap bilglerim
+rate|2000 tl kaç eurro eder
+mail|dün gece gelen basın bületeni maili
+other|ingilizce iş görüşmesi kelimlerı
+rate|yuan bugun kaç lira oldu
+app|etkinleştirme ayarlarıı
+mail|tunçtan gelen denetim tekliflerii
+other|şu cümleyi kurumsal dille yazz
+app|micosoft stor
+mail|eceyle geçen ayki yazışmaa
+rate|euro gce kaçtı
+app|kalkulatör bilimsel mod
+mail|sedadan gelen konferans meili
+rate|sterlin sabah kuru kactı
+mail|arşivde avan konulu mailler
+rate|rubl bugun kaç t l
+other|ekran kayıt prgramı önerir misin
+app|takvım uygulaması
+mail|konusu indirim listesi olan mailler
+rate|yen alış kuruu
+app|fotoraflar uygulaması
+rate|frank alım satım kru
+mail|yavuzdan gelen bayi bilgilerii
+app|medya oynatııcıyı aç
+other|toplantı hatırltma mesajı öner
+rate|dolar alış fıyatı bugun
+mail|duyguya attığım hatırlatmasıı
+app|ses kaydediiciyi aç
+mail|ekli fatura olan geçen haftaki meiller
+app|çalıştır pencressi
+rate|kron kaç tl bugünn
+other|şikayet dilekçesi örneği bbul
+app|güüç ve uyku ayarları
+mail|konusu abonelik yenileme olan maik
+rate|sterln kuru guncel kaç
+other|koprulu kanyon tatil yerlerii
+rate|bankanın dolar satış kuru
+app|gece ışıgı modu
+mail|ilkerden gelen sevk planii
+mail|giden kutmda raporu arıyorum
+app|ekran parlaklğını arttır
+rate|serbest piyasaada euro kaç
+app|çoklu görev ayardarı nerede
+mail|okunmamş giden mail sayısı
+rate|merkez bankası dolr kuru
+other|fındık fıyatları
+rate|geçen ayın dolar ortalaması neydi
+app|terminall penceresi
+mail|geçen cuma günü giden maill
+mail|burçinden gelen egitim anketti
+app|git bahs aç
+rate|avro bugun kaç para
+other|bugün bayarm mı

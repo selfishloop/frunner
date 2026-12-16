@@ -1,0 +1,224 @@
+using System.IO.Compression;
+using System.Text;
+using Frunner.Extract;
+
+namespace Frunner.Tests;
+
+public sealed class ExtractTests : IDisposable
+{
+    private const string WNs = "http://schemas.openxmlformats.org/wordprocessingml/2006/main";
+    private const string SNs = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
+    private const string ANs = "http://schemas.openxmlformats.org/drawingml/2006/main";
+
+    private readonly string _dir = Path.Combine(Path.GetTempPath(), "frunner-extract-" + Guid.NewGuid().ToString("N"));
+
+    public ExtractTests() => Directory.CreateDirectory(_dir);
+
+    public void Dispose()
+    {
+        try { Directory.Delete(_dir, true); } catch (IOException) { }
+    }
+
+    private string Write(string name, byte[] bytes)
+    {
+        var p = Path.Combine(_dir, name);
+        File.WriteAllBytes(p, bytes);
+        return p;
+    }
+
+    private string WriteText(string name, string text, Encoding? enc = null) => Write(name, (enc ?? new UTF8Encoding(false)).GetBytes(text));
+
+    private string Zip(string name, params (string Entry, string Xml)[] parts)
+    {
+        var p = Path.Combine(_dir, name);
+        using var fs = File.Create(p);
+        using var zip = new ZipArchive(fs, ZipArchiveMode.Create);
+        foreach (var (entry, xml) in parts)
+        {
+            using var w = new StreamWriter(zip.CreateEntry(entry).Open(), new UTF8Encoding(false));
+            w.Write(xml);
+        }
+        return p;
+    }
+
+    [Fact]
+    public void Utf8Text_KeepsTurkishLetters()
+    {
+        var r = TextExtractor.Extract(WriteText("a.txt", "İstanbul'da çalışma ğüşıö\nikinci satır"));
+        Assert.Equal(ExtractStatus.Ok, r.Status);
+        Assert.Equal("İstanbul'da çalışma ğüşıö\nikinci satır", r.Text);
+        Assert.False(r.Truncated);
+    }
+
+    [Fact]
+    public void Windows1254Text_IsDecoded()
+    {
+        Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
+        var r = TextExtractor.Extract(WriteText("old.txt", "çalışma şğıİ", Encoding.GetEncoding(1254)));
+        Assert.Equal("çalışma şğıİ", r.Text);
+    }
+
+    [Fact]
+    public void Utf16WithBom_IsDecoded()
+    {
+        var enc = new UnicodeEncoding(false, true);
+        var r = TextExtractor.Extract(Write("u16.txt", [.. enc.GetPreamble(), .. enc.GetBytes("merhaba dünya")]));
+        Assert.Equal("merhaba dünya", r.Text);
+    }
+
+    [Fact]
+    public void BinaryWithTextExtension_IsUnsupported()
+    {
+        var r = TextExtractor.Extract(Write("x.txt", [0x4D, 0x5A, 0x00, 0x00, 0x03, 0x00, 0x01, 0x02]));
+        Assert.Equal(ExtractStatus.Unsupported, r.Status);
+    }
+
+    [Fact]
+    public void UnknownExtension_IsUnsupported()
+    {
+        Assert.False(TextExtractor.IsSupported("a.exe"));
+        Assert.Equal(ExtractStatus.Unsupported, TextExtractor.Extract(WriteText("a.exe", "MZ")).Status);
+    }
+
+    [Fact]
+    public void OfficeLockFiles_AreNotDocuments()
+    {
+        Assert.False(TextExtractor.IsSupported(@"C:\Belgeler\~$Teklif.docx"));
+        Assert.True(TextExtractor.IsSupported(@"C:\Belgeler\Teklif.docx"));
+    }
+
+    [Fact]
+    public void WhitespaceAndBlankLines_AreCollapsed()
+    {
+        var r = TextExtractor.Extract(WriteText("w.txt", "  a \t\t b  \r\n\r\n\r\n\r\n c  d  \n"));
+        Assert.Equal("a b\n\nc d", r.Text);
+    }
+
+    [Fact]
+    public void Cap_CutsAtByteLimit_WithoutSplittingSurrogatePairs()
+    {
+        // Her "😀" 4 bayt: 10 bayt sınırında en çok 2 tanesi (8 bayt) sığar.
+        var r = TextExtractor.Extract(WriteText("cap.txt", string.Concat(Enumerable.Repeat("😀", 20))), capBytes: 10);
+        Assert.True(r.Truncated);
+        Assert.Equal("😀😀", r.Text);
+        Assert.True(Encoding.UTF8.GetByteCount(r.Text) <= 10);
+    }
+
+    [Fact]
+    public void Cap_CountsMultiByteTurkishLetters()
+    {
+        // "ş" 2 bayt: 5 bayt sınırında "şş" (4 bayt) sığar, üçüncüsü sığmaz.
+        var r = TextExtractor.Extract(WriteText("cap2.txt", "şşşşş"), capBytes: 5);
+        Assert.Equal("şş", r.Text);
+        Assert.True(r.Truncated);
+    }
+
+    [Fact]
+    public void LargeTextFile_IsReadOnlyUpToTheCap()
+    {
+        var r = TextExtractor.Extract(WriteText("big.txt", string.Concat(Enumerable.Repeat("kelime ", 400_000))), capBytes: 1000);
+        Assert.True(r.Truncated);
+        Assert.True(Encoding.UTF8.GetByteCount(r.Text) <= 1000);
+        Assert.StartsWith("kelime kelime", r.Text);
+    }
+
+    [Fact]
+    public void EmptyTextFile_IsEmpty()
+    {
+        Assert.Equal(ExtractStatus.Empty, TextExtractor.Extract(WriteText("e.txt", "  \n \t")).Status);
+    }
+
+    [Fact]
+    public void Docx_ExtractsParagraphsRunsAndTabs_SkipsFieldCodesAndDeletedText()
+    {
+        var doc = $"""
+            <w:document xmlns:w="{WNs}"><w:body>
+              <w:p><w:r><w:t>Satınalma </w:t></w:r><w:r><w:t>şartnamesi</w:t></w:r></w:p>
+              <w:p><w:r><w:t>Kalem</w:t></w:r><w:r><w:tab/></w:r><w:r><w:t>Tutar</w:t></w:r></w:p>
+              <w:p><w:r><w:instrText>HYPERLINK "gizli"</w:instrText></w:r><w:del><w:r><w:delText>silinmiş</w:delText></w:r></w:del></w:p>
+              <w:p/>
+              <w:p><w:r><w:t>Son</w:t></w:r></w:p>
+            </w:body></w:document>
+            """;
+        var r = TextExtractor.Extract(Zip("a.docx", ("word/document.xml", doc)));
+        Assert.Equal(ExtractStatus.Ok, r.Status);
+        Assert.Equal("Satınalma şartnamesi\nKalem Tutar\n\nSon", r.Text);
+    }
+
+    [Fact]
+    public void Xlsx_ExtractsSharedInlineAndNumericCells_RowsAndSheetNames()
+    {
+        var shared = $"""
+            <sst xmlns="{SNs}"><si><t>Tedarikçi</t></si><si><r><t>Acme </t></r><r><t>Ltd</t></r></si>
+            <si><t>Yazılış</t><rPh><t>gizli-fonetik</t></rPh></si></sst>
+            """;
+        var sheet = $"""
+            <worksheet xmlns="{SNs}"><sheetData>
+              <row r="1"><c r="A1" t="s"><v>0</v></c><c r="B1" t="s"><v>1</v></c></row>
+              <row r="2"><c r="A2" t="inlineStr"><is><t>satır içi</t></is></c><c r="B2"><v>1250.75</v></c><c r="C2" t="b"><v>1</v></c><c r="D2" t="s"><v>2</v></c></row>
+            </sheetData></worksheet>
+            """;
+        var book = $"""<workbook xmlns="{SNs}"><sheets><sheet name="Teklifler" sheetId="1"/></sheets></workbook>""";
+        var r = TextExtractor.Extract(Zip("a.xlsx", ("xl/workbook.xml", book), ("xl/sharedStrings.xml", shared), ("xl/worksheets/sheet1.xml", sheet)));
+        Assert.Equal(ExtractStatus.Ok, r.Status);
+        Assert.Equal("Teklifler\nTedarikçi Acme Ltd\nsatır içi 1250.75 Yazılış", r.Text);
+        Assert.DoesNotContain("gizli-fonetik", r.Text);
+    }
+
+    [Fact]
+    public void Pptx_ReadsSlidesInNumericOrder_ThenNotes()
+    {
+        string Slide(string text) => $"""<p:sld xmlns:p="urn:p" xmlns:a="{ANs}"><a:p><a:r><a:t>{text}</a:t></a:r></a:p></p:sld>""";
+        var r = TextExtractor.Extract(Zip("a.pptx",
+            ("ppt/slides/slide10.xml", Slide("onuncu")),
+            ("ppt/slides/slide2.xml", Slide("ikinci")),
+            ("ppt/slides/slide1.xml", Slide("birinci")),
+            ("ppt/notesSlides/notesSlide1.xml", Slide("not"))));
+        Assert.Equal("birinci\n\nikinci\n\nonuncu\n\nnot", r.Text);
+    }
+
+    [Fact]
+    public void Docx_StopsAtCap()
+    {
+        var body = string.Concat(Enumerable.Repeat("<w:p><w:r><w:t>sözcük sözcük sözcük</w:t></w:r></w:p>", 5000));
+        var r = TextExtractor.Extract(Zip("big.docx", ("word/document.xml", $"""<w:document xmlns:w="{WNs}"><w:body>{body}</w:body></w:document>""")), capBytes: 500);
+        Assert.True(r.Truncated);
+        Assert.True(Encoding.UTF8.GetByteCount(r.Text) <= 500);
+    }
+
+    [Fact]
+    public void CorruptOrEncryptedZip_FailsWithoutThrowing()
+    {
+        var r = TextExtractor.Extract(Write("bad.docx", [0xD0, 0xCF, 0x11, 0xE0, 0xA1, 0xB1, 0x1A, 0xE1, 1, 2, 3])); // OLE (şifreli docx gibi)
+        Assert.Equal(ExtractStatus.Failed, r.Status);
+        Assert.NotNull(r.Reason);
+    }
+
+    [Fact]
+    public void DocxWithoutDocumentPart_Fails()
+    {
+        Assert.Equal(ExtractStatus.Failed, TextExtractor.Extract(Zip("noparts.docx", ("foo.xml", "<a/>"))).Status);
+    }
+
+    [Fact]
+    public void DocxWithDtd_IsRejectedNotExpanded()
+    {
+        var xml = $"""<?xml version="1.0"?><!DOCTYPE d [<!ENTITY x "bomba">]><w:document xmlns:w="{WNs}"><w:body><w:p><w:r><w:t>&x;</w:t></w:r></w:p></w:body></w:document>""";
+        var r = TextExtractor.Extract(Zip("dtd.docx", ("word/document.xml", xml)));
+        Assert.Equal(ExtractStatus.Failed, r.Status);
+    }
+
+    [Fact]
+    public void MissingFile_FailsWithoutThrowing()
+    {
+        Assert.Equal(ExtractStatus.Failed, TextExtractor.Extract(Path.Combine(_dir, "yok.txt")).Status);
+    }
+
+    [Fact]
+    public void Cancellation_IsPropagated()
+    {
+        using var cts = new CancellationTokenSource();
+        cts.Cancel();
+        Assert.Throws<OperationCanceledException>(() => TextExtractor.Extract(WriteText("c.txt", "abc"), ct: cts.Token));
+    }
+}

@@ -1,0 +1,998 @@
+rate|500 dolar kac tl yapiyor
+mail|ebru hanimdan gelen son teklif e-postasi
+file|2026 ilk çeyrek satış sunumu pptx
+calc|18500 * 1.20 kdv dahil hesapla
+app|exceli ac
+web|kadıköy hava durumu bugün yağmur var mı
+chat|müşteriye teslimat gecikmesi için kurumsal özür mesajı yaz
+file|indirilenlerdeki sözleşme pdf nerede
+mail|volkandan gelen ödeme dekontu
+rate|euro satış kuru şu an ne kadar
+calc|84000 bölü 12
+app|görev yöneticisini çalıştır
+web|beşiktaş maçı saat kaçta ve hangi kanalda
+chat|bu teknik sözleşme maddesini özetle
+rate|2500 sterlin kaç Türk lirası
+mail|okunmamış müşteri e-postaları
+file|insan kaynakları yönetmeliği docx
+calc|12500 + 4300 - 1200
+app|hesap makinesi
+web|en yakın nöbetçi eczane levent
+chat|işe alım mülakat davet mesajı örneği
+file|d sürücüsündeki 2024 yedek klasörü
+mail|muhasebe departmanından gelen e-posta
+rate|güncel dolar tl alis satis
+calc|125000 %18 kdv hesaplama
+app|denetim masasını aç
+web|dolar neden yükseldi son haberler
+chat|bu metni ingilizceye çevirirmisin
+file|son açtığım bütçe tablosu xlsx
+mail|tarık beye gönderdiğim son e-posta
+rate|150 kanada doları kaç tl
+calc|450000 / 30
+app|word
+web|getir saat kaça kadar açık
+chat|ürün lansmanı için pazarlama sloganı öner
+file|tarama klasörünün içindeki son fatura
+mail|operasyon ekibinden gelen onay yazısı
+rate|ingiliz sterlini bugün kaç para
+calc|18000 x 0.15 stopaj kesintisi
+app|ayarlar
+web|ev yapımı hamburger tarifi
+chat|bu e-postadaki yazım ve imla hatalarını düzelt
+file|maliyet analizi tablosu final v3
+mail|ekinde onaylı fatura olan mailler
+rate|güncel euro kuru vakıfbank
+calc|12500 * 1.10
+app|notepad
+web|2027 resmi tatiller takvimi
+chat|tedarikçiye indirim talebi için nazik bir e-posta yaz
+file|masaüstündeki yeni klasör 5
+mail|konusu acil toplantı olan e-postalar
+rate|2000 isviçre frangı kaç tl
+calc|850 / 4
+app|ekran alıntısı aracı aç
+web|en iyi fiyat performans cep telefonları
+chat|bu raporu üç ana maddede özetle
+file|fason sözleşme taslağı scan pdf
+mail|finanstan gelen son masraf dekontu
+rate|sterlin alis satis fiyati
+calc|350000 - 65000 + 18000
+app|paint
+web|antalya hava durumu 5 günlük
+chat|staj başvurusu için tebrik mesajı örneği
+file|proje sunumu 2026 son hali pptx
+mail|spam kutusundaki e-postalar
+rate|dolar ne kadar oldu canlı
+calc|8400 * 0.20
+app|cmd
+web|1 euro kaç japon yeni
+chat|ürün tanıtımı için etkileyici giriş paragrafı
+file|gelir_gider_2026_ocak.xlsx nerede
+mail|seda hanım teklifi onayladı mı mail attı mı
+rate|merkez bankası güncel döviz kurları
+calc|18 * 1250
+app|spotify
+web|en yakın aras kargo şubesi
+chat|python kodundaki bu hatayı açıkla
+file|şirket logosu vektörel svg
+mail|duyuru başlığı geçen tüm e-postalar
+rate|500 arabistan riyali kaç tl
+calc|144000 / 12
+app|chrome
+web|sabit kıymet amortismanı nedir
+chat|genel müdüre haftalık özet rapor yaz
+file|tüm excel dosyaları bilgisayardaki
+mail|tedarikçi şikayet e-postaları
+rate|chf tl çevir canlı
+calc|85000 %10 iskonto
+app|bluetooth ayarları
+web|borsa istanbul neden düştü bugün
+chat|yazılım mülakatı için 5 teknik soru hazırlar mısın
+file|arşivdeki 2025 teklif sözleşmeleri
+mail|ik@sirket.com adresinden gelen mailler
+rate|100 japon yeni kaç tl yapiyor
+calc|220000 * 0.08
+app|orion erp
+web|swift kodu nedir nasıl öğrenilir
+chat|bu maili daha resmi ve kurumsal bir dille yaz
+file|tüm pdf belgeleri
+mail|sipariş iptali ile ilgili e-postalar
+rate|dolar alış satış fiyatı güncel
+calc|4250 + 1950 + 1100
+app|vs code
+web|ankara istanbul hızlı tren saatleri 2026
+chat|excelde düşeyara formülünün kullanımı nasıl
+file|personel maaş listesi xlsx
+mail|gelen kutusundaki okunmamış faturalar
+rate|250 AUD kaç TL ediyor
+calc|28000 / 1.20
+app|teams
+web|big chefs telefon numarası
+chat|istifa dilekçesi örneği hazırla
+file|şirket bütçesi xlsm
+mail|selim beyin gönderdiği ekli dosya
+rate|euro bugün kaç lira oldu
+calc|1200 * 35
+app|slack
+web|son dakika deprem haberleri
+chat|müşteri şikayetine verilecek nazik yanıt mesajı
+file|son iki günde değiştirilen dosyalar
+mail|kargo takip numarası olan mailler
+rate|5000 yen kaç tl yapar
+calc|45000 - 3200
+app|outlook
+web|sözleşmede imza yetkisi maddesi nedir
+chat|şirket içi yılbaşı çekilişi duyuru metni
+file|teklif_formu_v5.docx nerede kaydoldu
+mail|şirket içi siber güvenlik eğitimi maili
+rate|kanada doları canlı satış kuru
+calc|7500 * 12
+app|düzenleyici
+web|en yakın opet benzinlik nerede
+chat|ekibe yeni katılan senior yazılımcı için karşılama mesajı
+file|proje belgeleri D sürücüsü
+mail|satınalma departmanından gelen mail
+rate|250000 krw kaç tl
+calc|18000 / 0.80
+app|powerpoint
+web|pasaport yenileme harcı ne kadar 2026
+chat|zaman yönetimi hakkında kısa bir özet metin
+file|tarama20260415.pdf
+mail|yazılım revizyonu konulu mailler
+rate|dolar euro çapraz kuru bugün
+calc|1250 * 1.18
+app|bilgisayarım
+web|2026 kıdem tazminatı tavanı ne kadar
+chat|bu ingilizce makaleyi türkçeye çevir
+file|indirilenler klasörünü aç
+mail|canan hanımdan mail geldi mi
+rate|güncel döviz kurları garanti bbva
+calc|85000 %20 kdv
+app|sistem bilgisi
+web|en yakın iş bankası atm
+chat|müşteriye proje teslimatında gecikme bildirimi yaz
+file|ekran görüntüleri klasörü nerede
+mail|haftalık satış raporu e-postaları
+rate|250 İsveç Kronu kaç TL
+calc|36000 / 6
+app|hesap makinesini aç
+web|firinda sutlac tarifi oktay usta
+chat|yazılım stajyeri mülakat değerlendirme formu yaz
+file|satınalma_talep_2026.xlsx
+mail|fatura eki olan tüm mailler
+rate|2500 AED kaç TL yapıyor
+calc|14500 + 6300
+app|aygıt yöneticisi
+web|milli takım maçı hangi kanalda
+chat|müşteri geri bildirim anketi için 5 soru üret
+file|sözleşme taslağı v4.docx
+mail|yönetim kurulundan gelen son mail
+rate|dolar tl kuru serbest piyasa
+calc|120000 * 0.18
+app|not defterini aç
+web|şok bu hafta aktüel ürünler
+chat|haftalık ik toplantısı için gündem maddeleri
+file|eski sertifikalar klasörü d sürücüsü
+mail|lojistik müdürünün gönderdiği mail
+rate|1 euro kaç tl şu an canlı
+calc|240000 / 12
+app|hesap makinesi
+web|izmir hava durumu haftalık
+chat|tedarikçi seçim kriterleri listesi hazırlar mısın
+file|ürün katoloğu 2026 pdf
+mail|müşteri teklif e-postaları
+rate|2500 dolar kaç tl eder
+calc|65000 + 2300
+app|terminal
+web|e-devlet ceza puanı sorgulama
+chat|bu ingilizce e-postayı çevir
+file|fatura şablonu xlsx
+mail|gönderdiğim maillerde mehmet
+rate|5000 ruble kaç tl eder
+calc|48000 * 1.20
+app|word aç
+web|türk telekom müşteri hizmetleri numarası
+chat|projeyi yetiştiremediğimiz için mazeret metni yaz
+file|stok_durumu_son.xlsx
+mail|ik dan gelen okunmamış mail
+rate|sterlin tl çeviri canlı
+calc|8000 / 4
+app|excel
+web|ucuz uçak bileti pegasus
+chat|yıl sonu özdeğerlendirme formu metni
+file|bütçe_2026_revize.xlsx nerede
+mail|hakan beye attığım son e-posta
+rate|dolar kaç lira şu an
+calc|14500 * 0.18
+app|görev yöneticisini aç
+web|esenboğa havalimanı nerede
+chat|müşteri şikayet cevabını yumuşat
+file|yedek klasörü c sürücüsü
+mail|teknik ekipten gelen yanıt mailleri
+rate|euro alis satis fiyatı
+calc|18500 * 1.18
+app|hesap makinesi
+web|yurtiçi kargo kargom nerede
+chat|şirket misyon cümlesi önerileri
+file|bölge satış verileri 2026 csv
+mail|toplantı davetleri outlook
+rate|500 isviçre frangı kaç tl
+calc|96000 / 24
+app|denetim masası
+web|yarın okullar tatil mi istanbul
+chat|yeni ürün lansmanı için sosyal medya metni
+file|kurumsal marka rehberi pdf
+mail|fatura@firma.com gelenler
+rate|1 dolar kaç tl oldu
+calc|2500 + 4200 + 1100
+app|paint aç
+web|resmi gazete bugünkü kararlar
+chat|yıllık izin talep dilekçesi örneği
+file|son kaydettiğim word dosyası
+mail|gelen e-posta kutusu arama irsaliye
+rate|dolar bugün ne kadar oldu
+calc|89000 %15
+app|chrome aç
+web|ehliyet sınavı ne zaman 2026
+chat|sosyal medya paylaşım metni hazırlat
+file|sözleşmeler klasörü nerede
+mail|yöneticiden gelen e-postalar
+rate|euro tl canlı grafik
+calc|12500 / 5
+app|powerpoint aç
+web|süper loto sonuçları bugün
+chat|tedarikçiye sözleşme yenileme maili
+file|proje_teknik_sartname.pdf
+mail|bilgi güvenliği maili
+rate|250 sterlin kaç tl
+calc|36000 * 0.20
+app|ayarlar aç
+web|dünyanın en kalabalık şehri
+chat|ekibe teşekkür e-postası yaz
+file|muhasebe evrakları zip
+mail|giden kutusu zeynep
+rate|dolar satış fiyatı canlı
+calc|24000 + 6500
+app|notepad aç
+web|kuru fasulye kaç kalori
+chat|toplantı notlarını mail formatına getir
+file|logo_png_yuksek_cozunurluk.png
+mail|cv içeren e-postalar
+rate|250 euro kaç tl yapıyor
+calc|180000 * 0.18
+app|cmd aç
+web|pdf birleştirme ücretsiz
+chat|ingilizce özgeçmiş için özet paragrafı
+file|2026 şubat ayı harcamaları xlsx
+mail|ik duyuru e-postaları
+rate|sterlin kaç tl bugün canlı
+calc|72000 / 12
+app|aygıt yöneticisini aç
+web|londra saat kaç
+chat|satış ekibine motivasyon mesajı
+file|mimari proje autocad dwg
+mail|musteri@sirket.com son mail
+rate|dolar euro paritesi canlı
+calc|4500 + 11200
+app|ekran alıntısı
+web|29 ekim resmi tatil mi
+chat|yönetim kurulu sunumu ana hatları
+file|tarama_002.pdf
+mail|teklif revizesi mailleri
+rate|2000 yen kaç tl eder
+calc|95000 * 1.20
+app|vs code aç
+web|en yakın halkbank atm nerede
+chat|tedarikçi gecikmesi bilgilendirme maili
+file|satis_raporu_2026_final.xlsx
+mail|fatura iptal e-postaları
+rate|dolar alis satis serbest piyasa
+calc|18000 - 6500
+app|outlook aç
+web|türkiye nüfusu kaç kişi 2026
+chat|ekip arkadaşına tebrik mesajı
+file|indirilenlerdeki rar dosyası
+mail|finans@firma.com mail attı mı
+rate|15000 euro kaç tl eder
+calc|1200 * 12
+app|slack aç
+web|google görsel arama nasıl yapılır
+chat|yeni proje kapak yazısı hazırlat
+file|tedarikçi listesi_2026.xlsx
+mail|gelen tüm mailler ahmet
+rate|güncel dolar kuru akbank
+calc|125000 / 3
+app|teams aç
+web|pasaport için gerekli belgeler
+chat|müşteriden geri bildirim isteme maili
+file|son düzenlediğim excel dosyası
+mail|ik@firma.com gelen son mail
+rate|1 cad kaç tl yapıyor
+calc|65000 * 0.08
+app|orion erp aç
+web|en yakın petrol ofisi nerede
+chat|işe alım mülakat davet e-postası
+file|musteri_db_backup.sql
+mail|sevkiyat mailleri
+rate|sterlin ne kadar oldu bugün
+calc|4400 + 5500 + 6600
+app|denetim masasını aç
+web|izban sefer saatleri
+chat|vefat taziye mesajı kurumsal
+file|ekran görüntüleri klasörü d sürücüsü
+mail|ödenmemiş faturalar e-posta
+rate|1500 dolar kaç lira
+calc|185000 * 0.18
+app|ayarlarım
+web|istanbul izmir arası kaç km
+chat|python kod refactoring tavsiyeleri
+file|masraf_formu_zeynep.xlsx
+mail|konusu acil e-postalar
+rate|euro kuru bugün kaç tl oldu
+calc|24000 / 12
+app|hesap makinesini aç
+web|çeyrek altın fiyatı canlı
+chat|yeni ürün özelliklerini özetleyen mail
+file|stok_sayim_final.xlsx
+mail|ik departmanı e-postaları
+rate|2 sterlin kaç tl
+calc|8400 * 1.20
+app|cmd.exe
+web|pdf word çevirme online
+chat|müşteri şikayetine özür maili
+file|2026_stratejik_plan.docx
+mail|giden kutusu volkan
+rate|dolar kaç tl şu an canlı
+calc|120000 %20
+app|notepad.exe
+web|haftasonu istanbul hava durumu
+chat|ekip toplantısı davet metni yaz
+file|sözleşmeler klasörü c sürücüsü
+mail|okunmamış mail sayısı
+rate|2 euro kaç tl
+calc|18000 - 4500
+app|word.exe
+web|en yakın devlet hastanesi acil
+chat|tedarikçiye fiyat teklifi sorma e-postası
+file|şirket tanıtım sunumu pptx
+mail|fatura onay e-postaları
+rate|dolar banka gişe satış kuru
+calc|8500 * 8
+app|excel.exe
+web|bugün kimin maçı var
+chat|iş başvuru reddi e-postası
+file|personel_ozluk_2026.zip
+mail|kargo teslimat e-postaları
+rate|sterlin kuru canlı grafik
+calc|112000 / 4
+app|powerpnt.exe
+web|asgari ücret brüt ne kadar
+chat|yeni iş ortaklığı teklif mektubu
+file|gelir_gider_2026.xlsx
+mail|şirket içi duyuru mailleri
+rate|2000 kron kaç tl
+calc|22000 * 1.18
+app|calc.exe
+web|taksi durağı telefon numarası
+chat|sözleşme fesih dilekçesi örneği
+file|indirilenlerdeki en son pdf
+mail|sipariş numarası geçen e-postalar
+rate|dolar alis satis bugun
+calc|8500 + 24000
+app|explorer.exe
+web|2026 kpss ortaöğretim ne zaman
+chat|müşteriye indirim yapılamayacağını kibarca söyle
+file|mizan_raporu_2026.pdf
+mail|yöneticinin attığı en son mail
+rate|200 dolar kaç lira eder
+calc|350000 %10
+app|taskmgr.exe
+web|ankara otobüs bileti pamukkale
+chat|şirket içi duyuru metni
+file|musteri_listesi_2026.csv
+mail|gelen kutusu hakan
+rate|euro satış fiyatı canlı
+calc|48000 / 12
+app|control.exe
+web|eskişehirde gezilecek yerler
+chat|müşteriden ödeme hatırlatma mesajı
+file|proje_dokumani_v2.pdf nerede
+mail|son 5 günde gelen mailler
+rate|2000 euro kaç tl eder
+calc|12500 * 1.18
+app|settings
+web|dolar bugün ne kadar
+chat|yıl sonu raporu için giriş yazısı
+file|eski_fatura_arşivi_2024.zip
+mail|müşteriden gelen onay e-postaları
+rate|dolar alis satis fiyatı güncel
+calc|65000 * 0.18
+app|hesap makinesi uygulaması
+web|yarın ankarada hava durumu
+chat|bu karmaşık metni sadeleştir
+file|teknik_sartname_v4.docx
+mail|teknik destek ekibinden e-posta
+rate|2 sterlin kaç tl eder
+calc|18000 / 3
+app|excel uygulamasını aç
+web|migros çalışma saatleri pazar
+chat|performans değerlendirmesi geri bildirim mesajı
+file|masaüstü klasöründeki rapor
+mail|ik biriminden gelen e-postalar
+rate|250 frank kaç tl yapıyor
+calc|9500 + 4200 + 1800
+app|word uygulamasını aç
+web|nöbetçi noter kadıköy
+chat|müşteriye ürün teslimat gecikmesi bilgilendirmesi
+file|stok_listesi_2026_guncel.xlsx
+mail|konusu acil olan mailler
+rate|2000 riyal kaç tl
+calc|112000 * 0.20
+app|powerpoint uygulamasını aç
+web|pratik yemek tarifleri akşama
+chat|yeni proje lansmanı iç iletişim duyurusu
+file|personel_sozlesmesi_seda.pdf
+mail|gelen kutusundaki en son mail
+rate|dolar euro çeviri canlı
+calc|180000 / 12
+app|görev yöneticisi aç
+web|2026 resmi tatiller kaç gün
+chat|tedarikçiye teslimat süresi sorma maili
+file|c sürücüsündeki raporlar
+mail|muhasebeye gönderdiğim son mail
+rate|2000 kron kaç lira
+calc|6500 * 1.18
+app|denetim masasını çalıştır
+web|istanbul havalimanı metrosu durakları
+chat|müşteri şikayeti çözüm metni
+file|tar taranan_belge_002.pdf
+mail|spama düşmüş mailler
+rate|sterlin alis fiyati
+calc|45000 - 6500
+app|chrome uygulamasını aç
+web|mevduat faiz oranları 2026
+chat|yıllık hedef belirleme cümleleri
+file|2026_yılı_bilançosu.xlsx
+mail|yönetimden gelen duyuru maili
+rate|dolar tl canlı grafik incele
+calc|14500 * 0.15
+app|slack uygulamasını aç
+web|marmaray durakları haritası
+chat|ekibe yeni katılan arkadaş için karşılama mesajı
+file|kurumsal_logo_v2.eps
+mail|ödenmiş fatura dekontları
+rate|2000 japon yeni kaç tl
+calc|80000 / 5
+app|teams uygulamasını aç
+web|ankara izmir kaç saat sürüyor
+chat|müşteri randevu onay e-postası
+file|stok_kodlari_2026.xlsx
+mail|gelen kutusu serkan bey
+rate|200 kanada doları kaç lira
+calc|18500 + 9400
+app|outlook uygulamasını aç
+web|tureng ingilizce sözlük
+chat|yöneticiden izin istemek için mesaj
+file|bölge_satış_2026.csv
+mail|firmadan gelen teklif maili
+rate|dolar banka satış fiyatı canlı
+calc|64000 * 0.18
+app|vs code uygulamasını aç
+web|en yakın ziraat atm
+chat|tedarikçiden ek süre talep e-postası
+file|sözleşme_örneği_v2.docx nerede
+mail|e-fatura bildirimleri
+rate|euro satış canlı kur
+calc|24000 / 4
+app|spotify aç
+web|2026 kpss kılavuzu yayınlandı mı
+chat|yeni iş ilanı metni oluştur
+file|2026_mizan_taslak.xlsx nerede
+mail|müşteri temsilcisi e-posta
+rate|2000 arabistan riyali kaç lira
+calc|120000 * 1.20
+app|not defterini aç
+web|eskişehir gezilecek yerler
+chat|şikayetçi müşteri için e-posta taslağı
+file|indirilenlerdeki en son excel dosyası
+mail|ik@firma.com onay maili
+rate|dolar kaç lira bugün canlı
+calc|9800 + 5200
+app|ayarları aç
+web|migros sanal market indir
+chat|toplantı iptal bilgilendirme e-postası
+file|proje_teklif_v5.pdf
+mail|gelen kutusu canan hanım
+rate|1 sterlin kaç tl canlı bugün
+calc|36000 / 12
+app|cmd çalıştır
+web|en yakın eczane beşiktaş
+chat|performans düşüklüğü uyarı metni
+file|üretim_planı_2026_son.xlsx
+mail|kargo takip mailleri
+rate|1 euro kaç tl güncel kur
+calc|180000 * 0.18
+app|terminal aç
+web|milli piyango bilet sorgulama 2026
+chat|şirket içi etkinlik daveti
+file|şirket_bilançosu_2026.pdf
+mail|konusunda acil yazan e-postalar
+rate|dolar satıs fiyatı canlı bugün
+calc|12500 * 1.20
+app|hesap makinesini çalıştır
+web|izmir hava durumu haftalık
+chat|yeni ürün açıklama metni
+file|personel_harcama_2026.xlsx
+mail|giden kutusundaki teklif mailleri
+rate|200 isviçre frangı kaç lira
+calc|4800 * 12
+app|excel başlat
+web|ev interneti paketleri fiyatları
+chat|müşteriden referans isteme maili
+file|d sürücüsündeki eski fotoğraflar
+mail|muhasebe departmanı maili
+rate|2000 sterlin kaç tl
+calc|120000 / 6
+app|word başlat
+web|en yakın özel hastane
+chat|tedarikçiye hatalı ürün bildirimi
+file|sözleşme_revize_v3.docx
+mail|yöneticinin giden e-postaları
+rate|dolar tl güncel döviz kuru
+calc|18500 * 0.08
+app|powerpoint başlat
+web|thy bilet degisikligi nasıl yapılır
+chat|ekip üyelerine tebrik mesajı
+file|son bir ayda eklenen excel ler
+mail|müşteriden gelen onay mesajları
+rate|2000 yen kaç lira eder
+calc|65000 + 18000 - 4000
+app|chrome başlat
+web|resmi tatil günleri 2027
+chat|müşteriye fiyat artışı maili
+file|2026_bütçe_final.xlsx
+mail|bilgi güvenliği hatırlatma maili
+rate|1 euro kaç lira bugün canlı
+calc|85000 * 0.18
+app|outlook başlat
+web|en yakın vakıfbank atm nerede
+chat|yeni yazılım sürüm notları
+file|musteri_feedback_2026.docx
+mail|gönderdiğim teklif e-postaları
+rate|200 dolar kaç tl canlı
+calc|240000 / 12
+app|teams başlat
+web|ehliyet randevu alma e-devlet
+chat|müşteri temsilcisi konuşma senaryosu
+file|arşivdeki 2025 faturaları
+mail|ik@firma.com gelen mailler
+rate|sterlin ne kadar oldu canlı
+calc|12500 + 14000
+app|slack başlat
+web|istanbul hava durumu bugün
+chat|yöneticime izin uzatma maili
+file|tarama_fatura_456.pdf
+mail|ödenmemiş fatura e-postaları
+rate|dolar bugün kaç tl canlı
+calc|48000 * 1.18
+app|vs code başlat
+web|ankara hava durumu bugün
+chat|yeni tedarikçi karşılama metni
+file|ürün_görselleri_hd.zip
+mail|gelen kutusu hakan bey
+rate|2000 ruble kaç lira
+calc|12000 / 4
+app|spotify başlat
+web|online pdf dönüştürücü ücretsiz
+chat|müşteri şikayetini üst yönetime iletme
+file|mizan_2026_ocak.xlsx
+mail|teknik destek e-postaları
+rate|1 euro kac tl canlı
+calc|185000 %15
+app|denetim masasını aç
+web|türkiyenin en kalabalık ilçeleri
+chat|ürün iade politikası metni
+file|masaüstündeki pdf dosyaları
+mail|yönetim kurulu kararları e-posta
+rate|200 isviçre frangı kaç tl eder
+calc|6500 * 0.20
+app|ayarları aç
+web|en yakın shell benzinlik
+chat|yeni proje başlangıç duyurusu
+file|proje_raporu_v3.docx
+mail|gelen kutusundaki okunmamış e-postalar
+rate|dolar alis fiyati canlı
+calc|96000 / 12
+app|cmd aç
+web|e-devlet ikametgah sorgulama
+chat|ekip üyesine performans geri bildirimi
+file|stok_durum_2026_final.xlsx
+mail|fatura eki olan mailler
+rate|200 sterlin kaç lira
+calc|12500 + 6500 + 1800
+app|not defterini çalıştır
+web|istanbul izmir otoyol ücreti 2026 ne kadar
+chat|müşteriye geç teslimat özür dilekçesi
+file|c sürücüsündeki temp klasörünü aç
+mail|yöneticiden gelen onay e-postası
+rate|2000 yen kac lira
+calc|45000 * 0.18
+app|hesap makinesini aç
+web|altın ons fiyatı canlı grafik
+chat|yıl sonu değerlendirme sunum metni
+file|satış_analizi_2026.xlsx
+mail|gönderilmiş fatura e-postaları
+rate|dolar tl kuru banka satış
+calc|220000 %20
+app|word çalıştır
+web|en yakın mng kargo şubesi
+chat|yeni çalışan oryantasyon programı
+file|sözleşme_taslağı_v4.pdf
+mail|ik duyuru e-postası
+rate|2000 kron kaç tl eder
+calc|12500 / 2
+app|excel çalıştır
+web|2026 kurban bayramı ne zaman
+chat|tedarikçiye fiyat teklifi sorma maili
+file|indirilenlerdeki pdf ler nerede
+mail|müşteriden gelen sipariş iptal maili
+rate|1 euro kac lira canlı
+calc|65000 * 1.18
+app|powerpoint çalıştır
+web|resmi gazete son kararlar
+chat|iş ortaklığı sonlandırma e-postası
+file|personel_veritabanı_2026.xlsx
+mail|konusu toplantı olan e-postalar
+rate|dolar alış canlı kur
+calc|18000 + 9500
+app|chrome çalıştır
+web|ehliyet ceza puanı öğrenme
+chat|ekibe teşekkür mesajı
+file|kurumsal_kimlik_2026.pdf
+mail|yönetimden gelen izin onayı
+rate|1 sterlin kac tl canlı
+calc|120000 / 12
+app|outlook çalıştır
+web|en yakın yapıkredi atm
+chat|müşteriye özel indirim e-postası
+file|masaüstündeki rar dosyası
+mail|gelen kutusunda selim
+rate|2000 ruble kac tl
+calc|32000 * 0.08
+app|teams çalıştır
+web|kolay tavuk sote tarifi
+chat|yeni proje bütçe onayı maili
+file|satis_verileri_2026_q1.csv
+mail|giden kutusu e-fatura
+rate|dolar euro paritesi canlı grafik
+calc|4500 + 18000
+app|slack çalıştır
+web|ankara istanbul arası kaç km
+chat|müşteri geri bildirim anketi
+file|tarama_dokuman_2026_01.pdf
+mail|teknik destek cevap e-postaları
+rate|2000 yen kaç tl yapar
+calc|85000 %10
+app|vs code çalıştır
+web|online kelime sayacı
+chat|yeni ürün lansman daveti
+file|bütçe_planlama_2026_v2.xlsx
+mail|ik dan gelen duyuru e-postaları
+rate|dolar alis satis bugun canlı
+calc|24000 / 6
+app|spotify çalıştır
+web|istanbul saat kac su an
+chat|iş başvurusu kabul mesajı
+file|musteri_listesi_2026_guncel.xlsx
+mail|fatura takip mailleri
+rate|200 frank kac lira
+calc|125000 * 0.18
+app|denetim masası çalıştır
+web|en yakın devlet hastanesi
+chat|yöneticime haftalık özet rapor
+file|sözleşmeler_arşiv_2025.zip
+mail|gelen kutusu ik birimi
+rate|2000 euro kac tl
+calc|180000 / 4
+app|ayarları çalıştır
+web|marmaray son sefer saatleri
+chat|tedarikçiye ödeme yapıldığına dair mail
+file|ekran_goruntusu_2026_01.png
+mail|ödenmeyen faturalar maili
+rate|dolar kaç tl bugün canlı kur
+calc|6500 + 12500
+app|görev yöneticisini çalıştır
+web|e-devlet askerlik belgesi alma
+chat|müşteri şikayetine profesyonel cevap
+file|d sürücüsündeki yedek klasörü
+mail|yöneticiden gelen son e-posta
+rate|1 sterlin kaç lira eder canlı
+calc|45000 * 1.18
+app|hesap makinesi çalıştır
+web|milli takım maçı ne zaman
+chat|yıl sonu prim sistemi duyurusu
+file|2026_stok_sayim_final.xlsx
+mail|giden kutusu müşteri teklifleri
+rate|1 euro kaç tl canlı kur
+calc|120000 / 24
+app|notepad çalıştır
+web|en yakın ptt kargo
+chat|proje gecikmesi uyarı mesajı
+file|personel_ozluk_2026.pdf
+mail|gelen kutusundaki teklifler
+rate|dolar satış kuru canlı bugün
+calc|22000 * 0.20
+app|cmd başlat
+web|ankara istanbul otobüs bileti
+chat|yeni çalışan oryantasyon kılavuzu metni
+file|sözleşme_metni_final_v2.docx
+mail|ik dan gelen izin onayları
+rate|200 kanada doları kaç tl
+calc|9500 + 14500
+app|terminal çalıştır
+web|22 ayar bilezik gram fiyatı
+chat|müşteriden memnuniyet anketi doldurmasını isteme
+file|2026_satis_hedefleri_v2.xlsx
+mail|fatura onay mesajları
+rate|dolar euro paritesi bugün canlı
+calc|180000 %18
+app|orion erp başlat
+web|en yakın vakıfbank atm nerede
+chat|tedarikçi sözleşme uzatma yazısı
+file|masraf_beyani_2026_ocak.xlsx
+mail|gelen kutusu hakan bey
+rate|2000 arabistan riyali kac tl
+calc|65000 / 3
+app|explorer başlat
+web|resmi tatiller 2026 takvimi
+chat|yeni özellik tanıtım e-postası
+file|musteri_database_backup_2026.sql
+mail|giden kutusu onay mailleri
+rate|dolar alış satış fiyatları canlı bugün
+calc|12500 * 1.18
+app|taskmgr başlat
+web|ehliyet sınav sonuçları açıklandı mı 2026
+chat|ekip toplantısı erteleme duyurusu
+file|indirilenlerdeki pdf dosyası
+mail|yöneticinin attığı acil e-posta
+rate|1 sterlin kaç tl bugün canlı kur
+calc|45000 + 65000
+app|control başlat
+web|istanbul izmir uçak bileti thy
+chat|müşteri şikayetine resmi e-posta
+file|tarama_doc_2026_02.pdf
+mail|ik@firma.com gelen bildirimler
+rate|1 euro kaç tl banka gişe
+calc|125000 * 0.08
+app|excel çalıştır
+web|en yakın sürat kargo şubesi
+chat|yazılım hatası bildirim raporu
+file|2026_finansal_rapor.pdf
+mail|musteriden gelen teklif e-postaları
+rate|dolar bugün kac tl oldu
+calc|24000 / 12
+app|word çalıştır
+web|türkiyenin nüfusu kaç oldu 2026
+chat|ekip içi görev dağılımı metni
+file|sözleşme_v4_final.docx
+mail|gelen kutusunda e-fatura
+rate|200 frank kaç tl bugün
+calc|85000 * 1.20
+app|powerpoint çalıştır
+web|a101 aktüel ürünler bu hafta
+chat|müşteriden ödeme teyidi isteme
+file|stok_sayım_2026_şubat.xlsx
+mail|giden kutusu hakan bey
+rate|2000 kron kaç lira eder
+calc|18500 + 4200
+app|chrome çalıştır
+web|izmir hava durumu bugün
+chat|yeni ürün lansman davet mesajı
+file|c sürücüsündeki sistem logları
+mail|yönetimden gelen genelge
+rate|dolar tl gişe alış fiyatı
+calc|65000 %15
+app|outlook çalıştır
+web|marmaray kalkış saatleri
+chat|tedarikçiye eksik ürün bildirimi
+file|indirilenler klasöründeki rar
+mail|ik dan gelen performans değerlendirme mesajı
+rate|1 sterlin kaç lira canlı kur
+calc|112000 / 6
+app|teams çalıştır
+web|fotoğraf boyutu küçültme online
+chat|müşteriye fiyat teklifi iletme
+file|2026_pazarlama_sunumu.pptx
+mail|fatura kesim e-postaları
+rate|1 euro kac tl bugün canlı
+calc|22000 * 1.18
+app|slack çalıştır
+web|en yakın halkbank atm nerede
+chat|yöneticime aylık özet rapor e-postası
+file|musteri_listesi_2026_son.xlsx
+mail|gelen kutusu canan
+rate|dolar euro paritesi bugün kaç
+calc|45000 - 18000
+app|vs code çalıştır
+web|ehliyet yenileme ücreti 2026 ne kadar
+chat|müşteri şikayeti çözüm e-postası yaz
+file|d sürücüsündeki arşiv klasörünü aç
+mail|giden kutusundaki e-postalar
+rate|2000 yen kac tl bugün
+calc|125000 * 0.18
+app|spotify çalıştır
+web|bursa hava durumu bugün
+chat|ekibe motivasyon e-postası
+file|proje_sartname_final_v2.pdf
+mail|ik@firma.com dan gelen mailler
+rate|dolar alis satis bugun canlı kur
+calc|12500 + 14500
+app|denetim masası aç
+web|kolay yemek tarifleri nefis yemek tarifleri
+chat|yeni stajyer karşılama mesajı
+file|ekran_goruntuleri klasörünü aç
+mail|gelen kutusundaki teklif e-postaları
+rate|200 frank kaç lira eder
+calc|180000 / 12
+app|ayarları aç
+web|istanbul ankara otoban ücreti 2026
+chat|tedarikçiye sözleşme yenileme e-postası
+file|satış_raporu_2026_final.xlsx
+mail|yöneticiden gelen e-postalar
+rate|2000 euro kaç lira canlı
+calc|65000 * 0.20
+app|görev yöneticisi çalıştır
+web|en yakın ptt şubesi nerede
+chat|müşteriye teslimat erteleme mesajı
+file|personel_liste_2026_guncel.csv
+mail|giden kutusu hakan
+rate|dolar kaç tl bankalarda bugün
+calc|12500 + 18000
+app|hesap makinesini çalıştır
+web|asgari ücret net kaç tl 2026
+chat|iş başvurusuna olumlu dönüş mesajı
+file|sözleşme_taslak_v2.docx
+mail|fatura onay e-postaları
+rate|1 sterlin kaç tl merkez bankası kuru
+calc|48000 %18
+app|notepad aç
+web|e-devlet sabıka kaydı belgesi
+chat|yeni proje lansman duyuru metni
+file|indirilenlerdeki pdf ler
+mail|ik departmanından gelen son mail
+rate|1 euro kaç tl merkez bankası kuru
+calc|120000 / 12
+app|cmd.exe çalıştır
+web|en yakın nöbetçi eczane üsküdar
+chat|müşteriden geri bildirim talebi e-postası
+file|stok_durumu_2026_mart.xlsx
+mail|gelen kutusu fatura bildirimleri
+rate|dolar alis satis merkez bankası
+calc|220000 * 0.18
+app|terminal çalıştır
+web|2026 kpss sınav tarihi
+chat|tedarikçiye ödeme hatırlatma mesajı
+file|c sürücüsündeki evraklar
+mail|giden kutusu müşteri teklifi
+rate|2000 kron kaç tl canlı
+calc|65000 - 22000
+app|orion erp çalıştır
+web|istanbul ankara arası kaç km
+chat|ekip toplantı tutanağı özeti
+file|proje_sunum_2026_final.pptx
+mail|yöneticiden gelen onay mesajı
+rate|dolar kaç lira canlı kur
+calc|12500 * 12
+app|explorer çalıştır
+web|a101 bu hafta indirimler
+chat|müşteri özür e-postası
+file|musteri_verileri_2026.xlsx
+mail|ik dan gelen izin duyuru maili
+rate|2000 yen kaç lira canlı
+calc|48000 / 4
+app|taskmgr çalıştır
+web|yarın hava durumu istanbul
+chat|yeni yazılım sürümü duyurusu
+file|tarama_dokuman_003.pdf
+mail|gelen kutusu seda
+rate|dolar euro paritesi güncel kur
+calc|125000 * 1.18
+app|control çalıştır
+web|en yakın ziraat bankası atm
+chat|tedarikçi sözleşme fesih e-postası
+file|bütçe_planı_2026_v3.xlsx
+mail|giden kutusu faturalar
+rate|1 sterlin kaç lira güncel kur
+calc|18000 + 65000
+app|hesap makinesi başlat
+web|milli takım maçı saat kaçta
+chat|müşteriye teklif iletim mesajı
+file|sözleşme_dokumani_v2.pdf nerede
+mail|ik@firma.com dan gelen onay
+rate|1 euro kaç lira güncel kur
+calc|96000 %20
+app|word başlat
+web|resmi gazete bugünkü yayınlar
+chat|ekibe performans tebrik mesajı
+file|d sürücüsündeki yedekler
+mail|yöneticinin giden e-postaları
+rate|dolar tl kuru bankalararası canlı kur
+calc|220000 / 24
+app|excel başlat
+web|en yakın yurtiçi kargo şubesi
+chat|müşteri şikayeti resmi yanıt metni
+file|personel_maas_2026_final.xlsx
+mail|gelen kutusunda teklifler
+rate|200 frank kaç tl güncel
+calc|65000 * 0.08
+app|powerpoint başlat
+web|ehliyet harcı 2026 ne kadar
+chat|yeni stajyer karşılama e-postası
+file|indirilenlerdeki rar dosyaları
+mail|giden kutusu canan hanım
+rate|2000 ruble kaç lira güncel
+calc|12500 / 12
+app|chrome başlat
+web|izmir hava durumu 7 günlük
+chat|tedarikçiden ek süre isteme e-postası
+file|2026_satış_analizi_final.xlsx
+mail|ik departmanı duyuru mesajı
+rate|dolar alis satis güncel kur
+calc|48000 * 1.20
+app|outlook başlat
+web|marmaray saatleri 2026
+chat|müşteriye teslimat bilgilendirme mesajı
+file|musteri_listesi_2026_v2.xlsx
+mail|gelen kutusu serkan
+rate|1 sterlin kaç tl bugün canlı kur
+calc|125000 + 18000
+app|teams başlat
+web|online pdf sıkıştırma ücretsiz
+chat|yöneticime aylık özet rapor
+file|c sürücüsündeki log dosyaları
+mail|giden kutusu fatura onayları
+rate|1 euro kaç tl bugün canlı kur
+calc|240000 / 6
+app|slack başlat
+web|en yakın yapıkredi atm nerede
+chat|ekip toplantısı erteleme mesajı
+file|proje_sartnamesi_v3.pdf
+mail|ik dan gelen eğitim e-postası
+rate|dolar kaç lira bugün canlı kur
+calc|65000 * 1.18
+app|vs code başlat
+web|bursa gezilecek yerler listesi
+chat|müşteri memnuniyet anketi metni
+file|stok_durum_raporu_2026_v2.xlsx
+mail|yöneticiden gelen acil e-posta
+rate|2000 yen kaç tl bugün canlı
+calc|12500 + 48000
+app|spotify başlat
+web|pratik tavuk yemekleri tarifleri
+chat|yeni ürün lansman e-postası
+file|sözleşme_metni_2026_v2.docx
+mail|gelen kutusu muhasebe departmanı
+rate|dolar euro paritesi canlı bugün
+calc|125000 %15
+app|denetim masası çalıştır
+web|istanbul saat kaç
+chat|tedarikçi fiyat teklifi talebi e-postası
+file|d sürücüsündeki belgeler klasörü
+mail|giden kutusu seda hanım
+rate|1 sterlin kaç lira bugün canlı kur
+calc|180000 / 12
+app|ayarları çalıştır
+web|en yakın acil servis nerede
+chat|müşteriye gecikme özür e-postası
+file|personel_ozluk_dosyasi_2026.pdf
+mail|ik@firma.com onay e-postası
+rate|1 euro kaç lira bugün canlı kur
+calc|48000 * 0.18
+app|görev yöneticisini aç
+web|e-devlet mhrs randevu alma
+chat|ekip motivasyon mesajı yaz
+file|indirilenlerdeki en son dosya nerede kaydoldu
+mail|yöneticinin gönderdiği e-posta
+rate|dolar alis satis canlı bugün kur
+calc|22000 * 1.20

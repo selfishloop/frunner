@@ -1,0 +1,439 @@
+# Claude tarafından yazılmış çeşitli eğitim cümleleri (etiket|cümle). Gerçek kullanıcı yazımına yakın: kısa/uzun, hatalı, Türkçe karaktersiz.
+file|geçen ay hazırladığım bütçe sunumu
+file|kontrat_son.docx
+file|şirket logosu svg
+file|yeni tedarikçi formu
+file|ocak ayı satış raporu xlsx
+file|downloads klasöründeki zip
+file|masaüstünde ne var
+file|proforma fatura pdf
+file|ahmet bey in gönderdiği tablo
+file|sözleşme ekleri klasörü
+file|ihale evrakları 2025
+file|tarama_0042.pdf
+file|müşteri listesi güncel excel
+file|toplantı kaydı mp4
+file|dün indirdiğim pdf
+file|fiyat analizi dosyası
+file|d:\arşiv\2024 faturalar
+file|sunum taslağı ppt
+file|bilgisayarımdaki tüm xlsx dosyaları
+file|teklif mektubu word
+file|stok sayım tablosu
+file|pasaport fotokopisi jpg
+file|iş planı pdf nerede
+file|vergi levhası taranmış
+file|geçen haftaki rapor
+file|isim listesi csv
+file|şartname ekleri zip
+file|sunucu yedeği rar
+file|proje takvimi excel dosyası
+file|imzalı sözleşme pdf
+file|eski bütçe dosyaları
+file|gider pusulası
+file|katalog 2026 pdf
+file|dosya adı içinde fatura geçen
+file|belgeler klasöründeki word dosyaları
+file|ekran görüntüsü png
+file|kdv beyannamesi pdf
+file|muhasebe klasörü
+file|şirket kimlik belgeleri taranmış
+file|rapor son hali v5
+file|sevk irsaliyesi taramaları
+file|tedarikçi değerlendirme formu xls
+file|csv dosyası bulamıyorum
+file|fatura klasörü 2023
+file|kaydettiğim excel nerede
+file|iç denetim raporu pdf
+file|yeni oluşturduğum klasör
+file|sözlesme taslagi docx
+file|butce 2026 xlsx
+file|ihale sartnamesi pdf
+file|sunum ppt son
+file|dosyalarım içinde fiyat teklifi
+file|toplantı notu txt
+file|kurumsal kimlik rehberi pdf
+file|geçen yılın faturaları klasörü
+file|müşteri sözleşmeleri arşivi
+file|dwg çizim dosyası
+file|iade formu pdf
+file|alt klasör içinde rapor ara
+file|şablon docx
+file|telefon rehberi xlsx
+file|dün kaydettiğim belge
+file|logo dosyaları
+file|fiyat listesi pdf 2026
+file|ödeme planı tablosu
+file|resimler klasöründeki ürün fotoğrafları
+file|sipariş listesi csv
+file|teknik şartname word
+mail|ahmetten gelen mailler
+mail|dünkü toplantı daveti
+mail|fatura gönderen tedarikçi maili
+mail|müşteriye attığım teklif e-postası
+mail|zeynepten gelen cevap
+mail|okumadığım mailler
+mail|outlook gelen kutusu fatura
+mail|sevkiyat bilgisi mail
+mail|geçen hafta yazıştığımız konu
+mail|ödeme hatırlatma e-postası
+mail|mehmet bey mail attı mı
+mail|şikayet maili kimden
+mail|gönderilmiş öğelerde teklif
+mail|ekte pdf olan e-postalar
+mail|ihale hakkında gelen yazışmalar
+mail|kargo takip numarası maili
+mail|bu aydan siparis onayi
+mail|toplantı iptal maili
+mail|mailime gelen faturalar
+mail|ayşe hanımla yazışmam
+mail|yönetimden gelen duyuru maili
+mail|iade talebi e-postası
+mail|dünden beri gelen e-postalar
+mail|tedarikçi cevap verdi mi
+mail|teklif isteyen müşteri maili
+mail|cc de olduğum yazışmalar
+mail|bildirim e-postası ödeme
+mail|son gelen mail kimden
+mail|fatura bilgilendirme postası
+mail|sipariş onay mailini bul
+mail|davet maili outlook
+mail|geçen ay attığım e-postalar
+mail|eğitim daveti maili
+mail|firmadan gelen mail
+mail|e posta kutumda sözleşme
+mail|yanıt vermediğim mailler
+mail|toplantı özeti gönderilen mail
+mail|ödeme yapıldı maili
+mail|cevap bekleyen mailler
+mail|müşteri yazışması son
+mail|banka bildirim maili
+mail|tedarikçi faturası e-posta
+mail|ahmet ile olan yazışmalar
+mail|dün gelen sipariş maili
+mail|kimden geldi bu teklif maili
+mail|mailde ekli şartname
+mail|gelen kutusu okunmamış fatura
+mail|elif hanım mail gönderdi mi
+mail|posta kutusunda ihale
+mail|geçen haftaki toplantı maili
+mail|ürün iade yazışması
+mail|e-postayla gelen fiyat listesi
+mail|müdürden gelen mail
+mail|spam klasöründe fatura mı var
+mail|dün attığım mail gitti mi
+mail|stok bilgisi gelen e-posta
+mail|haftalık rapor maili
+mail|teklif revizyonu yazışması
+mail|mail atan kişi ali miydi
+mail|davetiye maili
+mail|bilgi talebi e posta
+mail|sozlesme yazismasi
+mail|onay bekleyen mailler
+mail|faturayı kim yolladı mail
+rate|dolar bugün kaç
+rate|euro satış kuru
+rate|500 euro kaç tl yapar
+rate|gbp try
+rate|sterlin ne kadar bugün
+rate|dolar alış kuru
+rate|1000 usd kaç lira
+rate|isviçre frangı kuru
+rate|euro dolar paritesi kaç
+rate|merkez bankası kuru euro
+rate|dolar kuru dün kaçtı
+rate|100 sterlin tl
+rate|eur try bugün
+rate|kaç tl bu 250 dolar
+rate|dolar ne kadar olmuş
+rate|döviz kurları
+rate|euroyu tl ye çevir
+rate|ruble kaç lira
+rate|yen kuru
+rate|tüm kurlar
+rate|dolar satış fiyatı
+rate|2000 euro kaç tl
+rate|kanada doları kuru
+rate|sterlin bozdursam ne kadar
+rate|usd tl kuru bugün
+rate|200 dolar kaç türk lirası
+rate|gbp kaç tl
+rate|euro ne kadar
+rate|bugünkü döviz kuru
+rate|riyal kaç lira
+rate|dolar tl çevir
+rate|1 euro kaç lira
+rate|euro alış satış
+rate|tcmb euro
+rate|15 haziran dolar kuru
+rate|dolarla euro farkı
+rate|10000 tl kaç dolar
+rate|iki bin euro tl
+rate|eur kuru dün
+rate|dolar kuru ne
+rate|yüz dolar kaç tl
+rate|sterlin satış
+rate|döviz çevirici
+rate|dolar kaç para
+rate|avustralya doları ne kadar
+rate|euro bugün kaç tl
+rate|dirhem kuru
+rate|1500 usd to try
+rate|dun dolar kac tl idi
+rate|euro kuru kac
+rate|dolar kuru tcmb
+rate|isveç kronu kaç tl
+rate|kur sorgula euro
+rate|dolar mı euro mu daha pahalı
+rate|3 bin dolar kaç lira eder
+rate|swiss frank try
+rate|1 gbp kaç eur
+rate|çin yuanı kuru
+rate|dolar kuru şimdi
+calc|15*12
+calc|2400 / 12
+calc|1500 + 250 - 80
+calc|18 yüzde 20 si
+calc|kdv hariç 5000 tl
+calc|(45+55)/4
+calc|150 nin yüzde 12 si
+calc|300 çarpı 4
+calc|1000 - 17,5
+calc|9 çarpı 9
+calc|750 yi 3 e böl
+calc|2 üzeri 10
+calc|12,5 * 8
+calc|karekök 81
+calc|6 ile 7 çarpımı
+calc|100 + 100 + 100
+calc|kdv 20 yüzde 1500
+calc|45 bölü 9
+calc|1.200 * 1,18
+calc|3000 den yüzde 15 indirim
+calc|123 + 456
+calc|8*8*8
+calc|2500 yüzde 8 kdv ekle
+calc|10000 / 3
+calc|88 eksi 29
+calc|0,18 * 650
+calc|16 nın karesi
+calc|400 e yüzde 25 zam
+calc|7 faktöriyel
+calc|1/4 + 1/2
+calc|550 + %18
+calc|12 x 12
+calc|2 3 5 çarpımı
+calc|ortalama 80 90 100
+calc|3,14 * 5 * 5
+calc|1000 nin yüzde kaçı 250
+calc|99 artı 1
+calc|60 * 60 * 24
+calc|kdv dahil 2360 hariç
+calc|17 + 33 * 2
+calc|5000 / 12 ay
+calc|sin 30
+calc|15 yüzde 4
+calc|100 üzeri 2
+calc|27 bölü 3 çarpı 2
+calc|%5 faiz 20000
+calc|1200 * 0,2
+calc|42 - 17 + 8
+calc|bölme 144 12
+calc|toplam 12 15 18 20
+calc|20 yüzde 50
+calc|900 kdv hariç fiyat
+calc|(100*3)+50
+calc|2 + 2 * 2
+app|chrome u aç
+app|excel
+app|calculator
+app|notepad aç
+app|word
+app|hesap makinesini aç
+app|task manager
+app|ayarlar uygulaması
+app|powerpoint
+app|firefox
+app|outlook aç
+app|cmd
+app|terminal
+app|spotify aç
+app|vscode
+app|windows ayarları
+app|paint aç
+app|zoom başlat
+app|teams aç
+app|görev yöneticisini aç
+app|snipping tool
+app|ekran alıntısı aracı
+app|denetim masası
+app|bluetooth ayarları
+app|wifi ayarları
+app|ses ayarları
+app|ekran klavyesi
+app|dosya gezgini
+app|explorer
+app|whatsapp aç
+app|photoshop
+app|docker desktop
+app|visual studio
+app|steam
+app|discord
+app|vlc medya oynatıcı
+app|7zip
+app|ses kaydedici
+app|takvim
+app|saat
+app|haritalar
+app|mağaza
+app|güvenlik duvarı
+app|cihaz yöneticisi
+app|disk yönetimi
+app|regedit
+app|kayıt defteri düzenleyicisi
+app|bilgisayar yönetimi
+app|windows güncelleme
+app|ekran kaydedici
+app|onenote
+app|access
+app|edge aç
+app|brave
+app|git bash
+app|postman
+app|anydesk
+app|teamviewer
+app|notlar
+app|hesap makinası
+app|yazıcı ayarları
+app|başlat menüsü ayarları
+app|uygulamalar ve özellikler
+app|programlar
+app|bluetooth
+app|ekran parlaklığı
+web|bugün hava nasıl
+web|dolar neden yükseldi
+web|iphone 16 fiyatı ne kadar
+web|menemen soğanlı mı soğansız mı
+web|ankara istanbul uçak bileti
+web|en iyi laptop 2026
+web|kdv iade nasıl alınır
+web|galatasaray maçı kaçta
+web|nöbetçi eczane ankara
+web|istanbul trafik
+web|bitcoin fiyatı
+web|haftasonu hava durumu
+web|türkiye nüfusu kaç
+web|python nedir
+web|çorba tarifi
+web|ayasofya ziyaret saatleri
+web|iş ilanları satınalma uzmanı
+web|euro 2024 şampiyonu kim
+web|beşiktaş maç skoru
+web|e-fatura nedir
+web|araba kiralama fiyatları
+web|en yakın benzinlik
+web|netflix fiyatları
+web|vize başvurusu nasıl yapılır
+web|enflasyon rakamları açıklandı mı
+web|tesla hisse fiyatı
+web|bursa hava durumu 5 günlük
+web|ps5 oyun önerileri
+web|ingilizce kelime anlamı
+web|sağlıklı kahvaltı önerileri
+web|trendyol kampanya
+web|hepsiburada indirim
+web|google haritalar kadıköy
+web|film önerisi
+web|sinema vizyondaki filmler
+web|ulaşım kartı bakiye sorgulama
+web|bayram tatili kaç gün
+web|resmi tatiller 2026
+web|borsa istanbul bugün
+web|altın fiyatları
+web|gram altın ne kadar
+web|yarın yağmur yağacak mı
+web|izmir otel önerileri
+web|şirket kurma şartları
+web|vergi dairesi çalışma saatleri
+web|mhrs randevu
+web|sgk hizmet dökümü
+web|sürücü belgesi yenileme
+web|hangi telefon alınır
+web|rtx 4070 fiyatı
+web|en ucuz akaryakıt
+web|avrupa kupası fikstür
+web|iphone mu samsung mu
+web|youtube
+web|wikipedia istanbul tarihi
+web|dünya kupası ne zaman
+web|ürün yorumları kitap
+web|çocuk için hediye önerisi
+web|ev kredisi faiz oranları
+web|cumhuriyet bayramı ne zaman
+web|ankara hava kalitesi
+web|bu tarif nasıl yapılır kek
+web|mantar nasıl pişirilir
+web|sınav sonuçları açıklandı mı
+web|konut fiyatları artış
+web|ingiltere vize ücreti
+chat|bana bir özür maili yaz
+chat|bu raporu özetle
+chat|toplantı için kısa bir konuşma metni hazırla
+chat|ingilizce bir e-posta taslağı yaz
+chat|şunu daha profesyonel hale getir
+chat|ihale için teklif mektubu örneği yaz
+chat|bu metni türkçeye çevir
+chat|tedarikçiye hatırlatma maili yaz
+chat|iş ilanı metni hazırla
+chat|bana motivasyon konuşması yaz
+chat|sence bu fiyat mantıklı mı
+chat|açıkla bana kdv nasıl hesaplanır
+chat|yeni ürünü anlatan kısa bir tanıtım yaz
+chat|bu cümleyi ingilizceye çevirir misin
+chat|fikir ver slogan için
+chat|şu paragrafı sadeleştir
+chat|toplantı notlarını özetle
+chat|müşteriye teşekkür yazısı
+chat|e-postayı kısalt
+chat|resmi bir dilekçe yaz
+chat|bana bir hikaye anlat
+chat|python ile örnek kod yaz
+chat|excel formülü öner
+chat|bu soruyu cevapla
+chat|karşılaştırma tablosu çıkar
+chat|iki seçeneğin artı eksilerini yaz
+chat|metni düzelt yazım hataları
+chat|bunu almanca yaz
+chat|özgeçmişimi iyileştir
+chat|bir mesaj taslağı hazırla müşteriye
+chat|şu e-postaya cevap yaz
+chat|kısa bir şiir yazar mısın
+chat|başlık önerileri ver
+chat|bu konuda ne düşünüyorsun
+chat|bir sunum taslağı çıkar
+chat|bunu madde madde yaz
+chat|gündem maddeleri öner
+chat|fatura itiraz yazısı hazırla
+chat|daha samimi bir dille yaz
+chat|bana ders programı yap
+chat|bu kodu açıkla
+chat|yorumla bu rakamları
+chat|ürün açıklaması yaz
+chat|tedarikçi görüşmesi için sorular listesi
+chat|sözleşme maddesini basit anlat
+chat|çeviri yap fransızca
+chat|bu e-postadaki tonu yumuşat
+chat|özet çıkar toplantıdan
+chat|hatırlatma mesajı yaz nazik
+chat|bunun alternatifleri neler
+chat|kısa ve etkili bir cümle kur
+chat|anlat bana bu süreci
+chat|bunu yaratıcı bir şekilde söyle
+chat|bir tebrik kartı metni
+chat|ne önerirsin
+chat|teklif sunumu için giriş paragrafı yaz
+chat|sunumun sonuna kapanış cümlesi
+chat|duyuru metni hazırla
+chat|açıklama yaz bu ürün için
+chat|yönetim kuruluna rapor taslağı
+chat|bunu 3 cümlede özetle

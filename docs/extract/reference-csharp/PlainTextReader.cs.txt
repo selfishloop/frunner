@@ -1,0 +1,72 @@
+using System.Text;
+
+namespace Frunner.Extract;
+
+/// <summary>Düz metin ve kod dosyaları: BOM / UTF-8 / eski Türkçe Windows (1254) algılar, ikili dosyayı reddeder.</summary>
+internal static class PlainTextReader
+{
+    static PlainTextReader() => Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
+
+    public static ExtractResult Read(string path, int capBytes, CancellationToken ct)
+    {
+        using var fs = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete, 4096, FileOptions.SequentialScan);
+        long length = fs.Length;
+        // Boşluk ağırlıklı dosyalarda da sınır dolsun diye sınırın birkaç katı okunur; gerisi atılır.
+        int want = (int)Math.Min(length, (long)capBytes * 4 + 16);
+        var buf = new byte[want];
+        int n = 0;
+        while (n < want)
+        {
+            int r = fs.Read(buf, n, want - n);
+            if (r == 0) break;
+            n += r;
+        }
+        ct.ThrowIfCancellationRequested();
+        bool moreFile = length > n;
+
+        Encoding enc;
+        int start = 0;
+        bool strictUtf8 = false;
+        if (n >= 3 && buf[0] == 0xEF && buf[1] == 0xBB && buf[2] == 0xBF) { enc = new UTF8Encoding(false, true); start = 3; strictUtf8 = true; }
+        else if (n >= 2 && buf[0] == 0xFF && buf[1] == 0xFE) { enc = Encoding.Unicode; start = 2; }
+        else if (n >= 2 && buf[0] == 0xFE && buf[1] == 0xFF) { enc = Encoding.BigEndianUnicode; start = 2; }
+        else
+        {
+            if (Array.IndexOf(buf, (byte)0, 0, Math.Min(n, 8192)) >= 0)
+                return ExtractResult.Fail(ExtractStatus.Unsupported, "ikili");
+            enc = new UTF8Encoding(false, true);
+            strictUtf8 = true;
+        }
+
+        char[] chars;
+        int count;
+        try { chars = Decode(enc, buf, start, n - start, !moreFile, out count); }
+        catch (DecoderFallbackException) when (strictUtf8)
+        {
+            // UTF-8 değil: eski Türkçe metinler (txt, csv, ini, kaynak kod) 1254'tür.
+            chars = Decode(Encoding.GetEncoding(1254), buf, start, n - start, !moreFile, out count);
+        }
+
+        int control = 0;
+        for (int i = 0; i < count; i++)
+        {
+            char c = chars[i];
+            if (c < ' ' && c != '\t' && c != '\n' && c != '\r' && c != '\f') control++;
+        }
+        if (count > 0 && control * 50 > count) return ExtractResult.Fail(ExtractStatus.Unsupported, "ikili");
+
+        var sink = new TextSink(capBytes);
+        sink.Append(chars.AsSpan(0, count));
+        string text = sink.ToString();
+        bool truncated = sink.Full || moreFile;
+        return new ExtractResult(text.Length == 0 ? ExtractStatus.Empty : ExtractStatus.Ok, text, truncated, null);
+    }
+
+    private static char[] Decode(Encoding enc, byte[] bytes, int offset, int count, bool flush, out int chars)
+    {
+        var decoder = enc.GetDecoder();
+        var arr = new char[enc.GetMaxCharCount(count)];
+        chars = decoder.GetChars(bytes, offset, count, arr, 0, flush);
+        return arr;
+    }
+}

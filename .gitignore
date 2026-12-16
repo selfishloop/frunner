@@ -1,0 +1,12 @@
+bin/
+obj/
+artifacts/
+.vs/
+.vscode/
+*.user
+*.suo
+.superdesign/tmp/
+
+# EVDS anahtarı (exe'ye gömülür, depoya girmez)
+src/Frunner.Plugins/evds-key.txt
+fractor/

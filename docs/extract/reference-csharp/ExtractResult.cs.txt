@@ -1,0 +1,20 @@
+namespace Frunner.Extract;
+
+public enum ExtractStatus
+{
+    /// <summary>Metin çıkarıldı.</summary>
+    Ok,
+    /// <summary>Dosya geçerli ama içinde aranacak metin yok.</summary>
+    Empty,
+    /// <summary>Biçim desteklenmiyor ya da dosya ikili.</summary>
+    Unsupported,
+    /// <summary>Dosya güvenli sınırdan büyük.</summary>
+    TooLarge,
+    /// <summary>Bozuk, kilitli ya da şifreli; neden <see cref="ExtractResult.Reason"/> içinde.</summary>
+    Failed,
+}
+
+public readonly record struct ExtractResult(ExtractStatus Status, string Text, bool Truncated, string? Reason)
+{
+    internal static ExtractResult Fail(ExtractStatus status, string reason) => new(status, "", false, reason);
+}

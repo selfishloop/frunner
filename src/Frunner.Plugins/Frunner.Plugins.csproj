@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Frunner.Core\Frunner.Core.csproj" />
+    <ProjectReference Include="..\Frunner.Launcher\Frunner.Launcher.csproj" />
+    <InternalsVisibleTo Include="Frunner.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- TCMB EVDS anahtarı: depoda yok (.gitignore); dosya varsa exe'ye gömülür (bkz. EvdsKey) -->
+    <EmbeddedResource Include="evds-key.txt" Condition="Exists('evds-key.txt')" LogicalName="Frunner.Plugins.evds-key.txt" />
+    <!-- Niyet sınıflandırıcı modeli (tools/Frunner.IntentLab üretir): IntentRouter gömülü kaynaktan yükler -->
+    <EmbeddedResource Include="..\..\assets\intent\intent-model.bin" Condition="Exists('..\..\assets\intent\intent-model.bin')" LogicalName="Frunner.Plugins.intent-model.bin" />
+  </ItemGroup>
+</Project>
