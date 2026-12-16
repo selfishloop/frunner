@@ -10,6 +10,16 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/selfishloop/frunner/releases/latest"><img src="https://img.shields.io/badge/version-0.5.0-0ea5e9?style=flat-square" alt="Version 0.5.0" /></a>
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1e293b?style=flat-square&logo=windows11&logoColor=38bdf8" alt="Windows x64" />
+  <img src="https://img.shields.io/badge/.NET-10%20%C2%B7%20WinUI%203%20%C2%B7%20Native%20AOT-512bd4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10, WinUI 3, Native AOT" />
+  <img src="https://img.shields.io/badge/search%20engine-Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust search engine" />
+  <img src="https://img.shields.io/badge/NTFS-MFT%20Fast%20Mode-10b981?style=flat-square" alt="NTFS MFT Fast Mode" />
+  <img src="https://img.shields.io/badge/UI-T%C3%BCrk%C3%A7e%20%C2%B7%20English-6366f1?style=flat-square" alt="Turkish and English UI" />
+  <img src="https://img.shields.io/badge/license-all%20rights%20reserved-64748b?style=flat-square" alt="All rights reserved" />
+</p>
+
+<p align="center">
   <a href="#install">Install</a> ·
   <a href="#features">Features</a> ·
   <a href="#fast-mode-optional">Fast Mode</a> ·
