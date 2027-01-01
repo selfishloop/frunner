@@ -5,11 +5,11 @@ namespace Frunner.Tests;
 public class PathDisplayTests
 {
     [Theory]
-    [InlineData(@"C:\Users\Serkan\Downloads", 40, @"C:\Users\Serkan\Downloads")]
-    [InlineData(@"C:\Users\Serkan\Belgeler\Satınalma\2026", 30, @"C:\…\Belgeler\Satınalma\2026")]
-    [InlineData(@"C:\Users\Serkan\Belgeler\Satınalma\2026", 12, @"C:\…\2026")]
+    [InlineData(@"C:\Users\Deneme\Downloads", 40, @"C:\Users\Deneme\Downloads")]
+    [InlineData(@"C:\Users\Deneme\Belgeler\Satınalma\2026", 30, @"C:\…\Belgeler\Satınalma\2026")]
+    [InlineData(@"C:\Users\Deneme\Belgeler\Satınalma\2026", 12, @"C:\…\2026")]
     [InlineData(@"\\sunucu\pay\Satınalma\Arşiv\2026\Q4", 28, @"\\sunucu\pay\…\Arşiv\2026\Q4")]
-    [InlineData(@"C:\Users\Serkan\Çok_uzun_bir_klasör_adı_burada", 20, @"C:\…lasör_adı_burada")] // son parça sığmaz: son 16 karakter
+    [InlineData(@"C:\Users\Deneme\Çok_uzun_bir_klasör_adı_burada", 20, @"C:\…lasör_adı_burada")] // son parça sığmaz: son 16 karakter
     public void Shorten(string path, int max, string expected) =>
         Assert.Equal(expected, PathDisplay.Shorten(path, max));
 

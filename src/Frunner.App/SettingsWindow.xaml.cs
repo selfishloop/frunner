@@ -1,6 +1,7 @@
 using Frunner.Core;
 using Frunner.Launcher.Platform;
 using Frunner.Launcher.Providers;
+using Frunner.Launcher.Updates;
 using Microsoft.UI.Input;
 using Microsoft.UI.Windowing;
 using Microsoft.UI.Xaml;
@@ -60,6 +61,10 @@ public sealed partial class SettingsWindow : Window
         _initialFolders = !services.Files.UseService;
         if (!_serviceInstalled) DisableServiceChoice();
         SetMode(_initialFolders);
+        AutoUpdateSwitch.IsOn = services.Settings.AutoUpdate;
+        Action onUpdate = () => DispatcherQueue.TryEnqueue(RefreshUpdate);
+        services.Updates.Changed += onUpdate;
+        RefreshUpdate();
         FillAbout(); // servis kurulu bilgisi hazır olduktan sonra
         foreach (var folder in services.Settings.ExtraFolders) ExtraList.Items.Add(folder);
         foreach (var name in services.Settings.ExcludedFolderNames) ExcludeList.Items.Add(name);
@@ -74,6 +79,7 @@ public sealed partial class SettingsWindow : Window
         Closed += (_, _) =>
         {
             services.Files.StatusChanged -= onStatus;
+            services.Updates.Changed -= onUpdate;
             Loc.Changed -= onLanguage;
             Loc.Set(services.Settings.Language); // kaydedilmediyse önizlenen dil eski haline döner
             // Kaydedilmediyse önizlemeler geri alınır; kaydedildiyse zaten aynı değerler.
@@ -150,6 +156,8 @@ public sealed partial class SettingsWindow : Window
         settings.OutlookSearch = OutlookSwitch.IsOn;
         settings.ContentSearch = ContentSwitch.IsOn;
         settings.ContentSearchCode = ContentCodeSwitch.IsOn;
+        var autoUpdate = AutoUpdateSwitch.IsOn;
+        settings.AutoUpdate = autoUpdate;
         bool written = true;
         try
         {
@@ -165,6 +173,7 @@ public sealed partial class SettingsWindow : Window
                 s.OutlookSearch = OutlookSwitch.IsOn;
                 s.ContentSearch = ContentSwitch.IsOn;
                 s.ContentSearchCode = ContentCodeSwitch.IsOn;
+                s.AutoUpdate = autoUpdate;
             });
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { written = false; } // dosya kilitli: bu oturumda uygulanmış kalır
@@ -272,31 +281,49 @@ public sealed partial class SettingsWindow : Window
 
     string _language = "auto";
 
-    static string NormalizeLanguage(string? value) => value?.ToLowerInvariant() is "tr" or "en" ? value.ToLowerInvariant() : "auto";
+    static string NormalizeLanguage(string? value) => Loc.Languages.Any(l => l.Code == value?.ToLowerInvariant()) ? value!.ToLowerInvariant() : "auto";
+
+    bool _selectingLanguage;
 
     /// <summary>Dil seçimi; hemen uygulanır (hem bu pencere hem arkadaki Frunner), Kaydet'e basılmazsa pencere kapanınca eski dile dönülür.</summary>
     void SetLanguage(string language, bool preview)
     {
         _language = language;
-        LangAutoCheck.Visibility = language == "auto" ? Visibility.Visible : Visibility.Collapsed;
-        LangTrCheck.Visibility = language == "tr" ? Visibility.Visible : Visibility.Collapsed;
-        LangEnCheck.Visibility = language == "en" ? Visibility.Visible : Visibility.Collapsed;
-        var selected = new SolidColorBrush(Windows.UI.Color.FromArgb(0x30, 0x4C, 0xC2, 0xFF));
-        var none = new SolidColorBrush(Windows.UI.Color.FromArgb(0, 0, 0, 0));
-        LangAuto.Background = language == "auto" ? selected : none;
-        LangTr.Background = language == "tr" ? selected : none;
-        LangEn.Background = language == "en" ? selected : none;
+        if (LanguageBox.Items.Count == 0)
+        {
+            LanguageBox.Items.Add(new ComboBoxItem { Content = Loc.T("Otomatik"), Tag = "auto" });
+            foreach (var (code, name, _) in Loc.Languages) LanguageBox.Items.Add(new ComboBoxItem { Content = name, Tag = code });
+        }
+        SelectLanguage();
         if (preview) Loc.Set(language);
     }
 
-    void Language_Tapped(object sender, TappedRoutedEventArgs e)
+    void SelectLanguage()
     {
-        if (sender is FrameworkElement { Tag: string language }) SetLanguage(NormalizeLanguage(language), preview: true);
+        _selectingLanguage = true;
+        LanguageBox.SelectedItem = LanguageBox.Items.Cast<ComboBoxItem>().First(i => (string)i.Tag == _language);
+        _selectingLanguage = false;
+    }
+
+    /// <summary>"Otomatik" çevrilir; kapalı kutu eski metni göstermesin diye seçim yeniden yapılır.</summary>
+    void RefreshLanguageBox()
+    {
+        ((ComboBoxItem)LanguageBox.Items[0]).Content = Loc.T("Otomatik");
+        _selectingLanguage = true;
+        LanguageBox.SelectedItem = null;
+        SelectLanguage();
+    }
+
+    void LanguageBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (!_selectingLanguage && LanguageBox.SelectedItem is ComboBoxItem { Tag: string language }) SetLanguage(language, preview: true);
     }
 
     /// <summary>Dil değişti: sabit metinler ve kodla üretilen yazılar bu pencerede yeni dilde (alanlardaki seçimler korunur).</summary>
     void ApplyLanguage()
     {
+        RefreshLanguageBox();
+        RefreshUpdate();
         Title = Loc.T("Frunner Ayarları");
         LocUi.Apply(Root);
         UpdateSliderLabels();
@@ -351,6 +378,31 @@ public sealed partial class SettingsWindow : Window
             : files.StatusText;
     }
 
+    // ---- güncelleme
+
+    void RefreshUpdate()
+    {
+        var status = _services.Updates.Status;
+        UpdateText.Text = status.State switch
+        {
+            UpdateState.Unsupported => Loc.T("Bu kopya kurulum paketiyle kurulmadı; yeni sürümü GitHub'dan indirmen gerekir."),
+            UpdateState.Checking => Loc.T("Denetleniyor…"),
+            UpdateState.Downloading => Loc.F("{0} indiriliyor…", status.Version),
+            UpdateState.Ready => Loc.F("{0} indirildi, kurulmayı bekliyor.", status.Version),
+            UpdateState.UpToDate => Loc.T("En yeni sürümü kullanıyorsun."),
+            UpdateState.Failed => Loc.T("Denetlenemedi. İnternet bağlantısını kontrol edip yeniden dene."),
+            _ => Loc.T("Yeni sürümler GitHub'dan alınır."),
+        };
+        UpdateCheckButton.IsEnabled = status.State is UpdateState.Idle or UpdateState.UpToDate or UpdateState.Failed;
+        var ready = status.State == UpdateState.Ready; // tek düğme: ya denetle ya kur
+        UpdateApplyButton.Visibility = ready ? Visibility.Visible : Visibility.Collapsed;
+        UpdateCheckButton.Visibility = ready || status.State == UpdateState.Unsupported ? Visibility.Collapsed : Visibility.Visible;
+    }
+
+    async void UpdateCheckButton_Click(object sender, RoutedEventArgs e) => await _services.Updates.CheckAsync();
+
+    void UpdateApplyButton_Click(object sender, RoutedEventArgs e) => _main.RequestUpdate();
+
     // ---- hakkında
 
     string _aboutText = "";
@@ -361,14 +413,13 @@ public sealed partial class SettingsWindow : Window
         var dataFolder = Path.GetDirectoryName(Frunner.Launcher.Settings.SettingsStore.DefaultPath) ?? "";
         string Or(string s, string fallback = "—") => s.Length > 0 ? s : fallback;
 
-        AboutVersion.Text = info.Version;
+        AboutVersion.Text = Loc.F("Sürüm {0} · {1}", info.Version, Or(info.Developer, "Selfishloop"));
         AboutBuild.Text = info.BuildNumber.Length > 0 && info.BuildNumber != "0"
             ? (info.Revision.Length > 0 ? $"{info.BuildNumber} · {info.Revision}" : info.BuildNumber)
             : Or(info.Revision);
         AboutDate.Text = DateTime.TryParseExact(info.BuildDateUtc, "yyyy-MM-dd HH:mm", System.Globalization.CultureInfo.InvariantCulture,
             System.Globalization.DateTimeStyles.AssumeUniversal | System.Globalization.DateTimeStyles.AdjustToUniversal, out var built)
             ? Loc.DateTimeText(built.ToLocalTime()) : "—"; // derleme zamanı UTC saklanır, yerel saatle gösterilir
-        AboutDeveloper.Text = Or(info.Developer);
         AboutRuntime.Text = $"{System.Runtime.InteropServices.RuntimeInformation.FrameworkDescription} · {System.Runtime.InteropServices.RuntimeInformation.ProcessArchitecture} · Native AOT";
         AboutOs.Text = System.Runtime.InteropServices.RuntimeInformation.OSDescription;
         AboutDataFolder.Text = dataFolder;
@@ -381,6 +432,9 @@ public sealed partial class SettingsWindow : Window
             Loc.F("Çalışma zamanı: {0}", AboutRuntime.Text),
             Loc.F("İşletim sistemi: {0}", AboutOs.Text));
     }
+
+    void AboutDetails_Click(object sender, RoutedEventArgs e) =>
+        AboutDetails.Visibility = AboutDetails.Visibility == Visibility.Visible ? Visibility.Collapsed : Visibility.Visible;
 
     void AboutCopyButton_Click(object sender, RoutedEventArgs e)
     {

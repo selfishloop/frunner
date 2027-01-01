@@ -5,6 +5,10 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
+    <!-- İçerik araması motoru; paketi tools\build-siftwake.ps1 üretir (nuget.config) -->
+    <PackageReference Include="Siftwake" Version="0.4.1" />
+  </ItemGroup>
+  <ItemGroup>
     <InternalsVisibleTo Include="Frunner.Tests" />
   </ItemGroup>
 </Project>

@@ -7,11 +7,11 @@
     <RootNamespace>Frunner.App</RootNamespace>
     <AssemblyName>Frunner</AssemblyName>
     <!-- Sürüm bilgisi (Ayarlar → Hakkında ve exe dosya özellikleri). Derleme numarası = commit sayısı, hash/tarih derlemede git'ten alınır (aşağıdaki hedef). -->
-    <Version>0.5.0</Version>
+    <Version>0.5.1</Version>
     <Product>Frunner</Product>
-    <Authors>Serkan</Authors>
-    <Company>Serkan</Company>
-    <Copyright>© 2026 Serkan</Copyright>
+    <Authors>Selfishloop</Authors>
+    <Company>Selfishloop</Company>
+    <Copyright>© 2026 Selfishloop</Copyright>
     <Description>Windows için anında dosya arama ve uygulama başlatıcı</Description>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <!-- Logo: tools/brand/make-icons.cs üretir (kaynak assets/brand/frunner-logo-kaynak.png) -->
@@ -29,8 +29,12 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <CsWinRTAotWarningLevel>2</CsWinRTAotWarningLevel>
     <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Main bizde (Program.cs): Velopack kurulum kancaları XAML'den önce çalışmalı -->
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
+    <!-- Sürüm, vpk aracıyla aynı olmalı (tools/package-release.ps1) -->
+    <PackageReference Include="Velopack" Version="1.2.161" />
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.5.1" />
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
   </ItemGroup>
@@ -45,7 +49,6 @@
     <!-- İçerik çıkarıcı işçisi + PDF okuyucu: pdfium.dll işçinin yanında olmalı (yoksa PDF'ler atlanır) -->
     <Content Include="$(FrunnerExtractExe)" Condition="Exists('$(FrunnerExtractExe)')" Link="frunner-extract.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="$(FrunnerPdfiumDll)" Condition="Exists('$(FrunnerPdfiumDll)')" Link="pdfium.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-    <Content Include="$(FrunnerSiftwakeDll)" Condition="Exists('$(FrunnerSiftwakeDll)')" Link="siftwake_capi.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
   <!-- git'ten commit kısa hash'i + sayısı: InformationalVersion "0.2.0+abc1234" olur, derleme numarası ve tarihi AssemblyMetadata'ya yazılır.
        git yoksa/depo yoksa sessizce atlanır (numara "0", hash boş). -->

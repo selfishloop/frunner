@@ -4,7 +4,7 @@
   <p><strong>Instant file search and app launcher for Windows</strong><br />Native AOT · Rust search engine · NTFS Fast Mode · File contents and Outlook mail search</p>
 
   <p>
-    <a href="https://github.com/selfishloop/frunner/releases/latest"><img src="https://img.shields.io/badge/version-0.5.0-0ea5e9?style=flat-square" alt="Version 0.5.0" /></a>
+    <a href="https://github.com/selfishloop/frunner/releases/latest"><img src="https://img.shields.io/badge/version-0.5.1-0ea5e9?style=flat-square" alt="Version 0.5.1" /></a>
     <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1e293b?style=flat-square&logo=windows11&logoColor=38bdf8" alt="Windows x64" />
     <img src="https://img.shields.io/badge/built%20with-.NET%2010%20%C2%B7%20WinUI%203-512bd4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10, WinUI 3" />
     <img src="https://img.shields.io/badge/engine-Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust engine" />
@@ -12,10 +12,15 @@
     <img src="https://img.shields.io/badge/license-all%20rights%20reserved-6366f1?style=flat-square" alt="All rights reserved" />
   </p>
 
-  <p><strong>English</strong> · <a href="#turkce">Türkçe</a> · <a href="#install">Install</a> · <a href="#features">Features</a> · <a href="#fast-mode-optional">Fast Mode</a> · <a href="https://github.com/selfishloop/frunner/releases">Releases</a></p>
+  <p><strong>English</strong> · <a href="#türkçe">Türkçe</a> · <a href="#install">Install</a> · <a href="#features">Features</a> · <a href="#fast-mode-optional">Fast Mode</a> · <a href="https://github.com/selfishloop/frunner/releases">Releases</a></p>
 </div>
 
 <br />
+
+<div align="center">
+  <img src="docs/screenshots/demo.webp" alt="Typing in Frunner: files, text inside files, system tools, calculator and exchange rates" width="806" />
+  <p><sub>Real app, recorded as typed: files by name and by content, Windows tools, calculator, exchange rate.</sub></p>
+</div>
 
 <div align="center">
   <img src="docs/screenshots/gallery.png" alt="Files, file contents, mail, system tools, exchange rates and calculator" width="920" />
@@ -31,20 +36,22 @@ your computer unless you ask for a web search.
 ## Features
 
 - **Apps** – Start menu, Store apps, Control Panel applets, admin consoles and Settings pages, found by
-  name, keyword or even a typo (`network adaptors`).
+  name, keyword or even a typo (`network adaptors`), with the icons Windows itself shows.
 - **Files and folders** – every file on every local NTFS drive in well under a millisecond with optional
   [Fast Mode](#fast-mode-optional), or the folders you choose (with live change tracking) without it. Network
   folders work in folder mode.
 - **File contents** (opt-in) – search inside `txt`, `md`, `docx`, `xlsx`, `pptx`, `pdf` and more
   (prefix a query with `content `). Index is built and stored locally.
-- **Outlook mail** (opt-in) – `mail invoice` searches subject, sender and body start of classic Outlook mail.
+- **Outlook mail** – `mail invoice` searches subject, sender and body start of classic Outlook mail (on when classic Outlook is there; can be turned off).
 - **Calculator** – type `120*1.2` or words (`50 çarpı 3`); a VAT (KDV) helper is included.
 - **Exchange rates** – Turkish Central Bank (TCMB) rates: `usd`, `100 usd eur`, `29 september usd`.
 - **Smart search** – no prefixes needed. A small on-device classifier routes a sentence to rates, calculator,
   mail or apps. Turkish-trained; English app and file search work as usual.
 - **Frecency** – what you open often rises. Recent items when the box is empty.
 - **Shift+Enter** – run the selected program as administrator.
-- **Themes** – glass (translucent), dark, light. UI language: Türkçe or English, switchable live.
+- **Themes** – glass (translucent), dark, light. UI in Türkçe, English, Deutsch, Français, Español, Italiano, Português or Русский, switchable live.
+- **Updates itself** – the installed version fetches new releases in the background and installs them when you
+  say so.
 - **Light on memory** – idle window trims itself; the optional index service uses ~3 MB private memory.
 
 ## Built for speed
@@ -91,6 +98,10 @@ Download from the [Releases](https://github.com/selfishloop/frunner/releases) pa
 
 Requirements: Windows 10 1809+ or Windows 11, x64. Frunner is self-contained; no .NET install is needed.
 
+Updates: the installed version checks the releases here once a day, downloads a new one (usually only the
+difference) and installs it when you say so, from the tray menu or *Settings → About*. The portable zip does not
+update itself. Coming from 0.5.0, run the new installer once by hand.
+
 First start: the default hotkey is <kbd>Ctrl</kbd>+<kbd>Space</kbd> (change it in Settings, <kbd>Ctrl</kbd>+<kbd>,</kbd>).
 Frunner lives in the tray and can start with Windows.
 
@@ -101,7 +112,8 @@ Fast Mode is a small Windows service that reads the NTFS master file table and U
 administrator rights **once**, to install; the Frunner window itself always runs as a normal user.
 
 ```powershell
-# from the folder that contains Frunner.exe (portable zip), as Administrator
+# from the folder that contains Frunner.exe (portable: where you unzipped it;
+# installer: %LOCALAPPDATA%\FrunnerApp\current), as Administrator
 powershell -ExecutionPolicy Bypass -File .\install-fast-mode.ps1
 # to remove it again
 powershell -ExecutionPolicy Bypass -File .\uninstall-fast-mode.ps1
@@ -115,14 +127,16 @@ Measured on a laptop with 1.2 M files: full scan 0.25 ms (warm), search 0.1–0.
 
 - No telemetry. Settings live in `%LOCALAPPDATA%\Frunner`.
 - File index, content index and mail index never leave the machine.
-- Network use is limited to: TCMB exchange-rate lookups (EVDS) and the web page you explicitly open (`gpt …`, web search).
-- Outlook mail search is read-only (classic Outlook, COM) and off by default.
+- Network use is limited to: TCMB exchange-rate lookups (EVDS), the daily update check on GitHub (can be turned off)
+  and the web page you explicitly open (`gpt …`, web search).
+- Outlook mail search is read-only (classic Outlook, COM) and can be turned off.
 
 ## Build from source
 
-Source is published for reading. The app needs two native Rust components (the file-index engine and the
-content engine) that are built from separate repositories and are not part of this one, so a plain
-`dotnet build` cannot reproduce the release by itself. The release is produced with
+Source is published for reading. The app needs two native Rust components that are built from separate
+repositories: the file-index engine and [Siftwake](https://github.com/selfishloop/siftwake) for content search
+(`tools/build-siftwake.ps1` packages it). So a plain `dotnet build` cannot reproduce the release by itself.
+The release is produced with
 `tools/package-release.ps1` (.NET 10 SDK, Visual Studio Build Tools with C++, `vpk`).
 
 ## License
@@ -138,14 +152,18 @@ Frunner, Windows için anında dosya arama ve uygulama başlatıcıdır. <kbd>Ct
 yazarsınız, <kbd>Enter</kbd> ile çalışır.
 
 - Uygulama, klasör ve dosya adı arama (isteğe bağlı **Hızlı servis** ile tüm NTFS disklerde ~0,1 ms)
-- Dosya **içeriğinde** arama (docx, xlsx, pptx, pdf, txt…) ve Outlook **mail** araması (ikisi de isteğe bağlı)
+- Dosya **içeriğinde** arama (docx, xlsx, pptx, pdf, txt…) ve Outlook **mail** araması (içerik araması isteğe bağlı, mail araması kapatılabilir)
 - Hesap makinesi, **TCMB döviz kuru** (`usd`, `100 usd eur`, `29 eylül usd`)
 - Önek istemeyen **akıllı arama**, sık kullanılana öncelik, Shift+Enter ile yönetici olarak aç
-- Cam / koyu / açık tema, Türkçe ve İngilizce arayüz
+- Cam / koyu / açık tema, 8 dilde arayüz (Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Rusça)
 
 **Kurulum:** [Releases](https://github.com/selfishloop/frunner/releases) sayfasından `FrunnerApp-win-Setup.exe`
 (yönetici gerekmez) ya da taşınabilir zip. Hızlı servis için zip içindeki `install-fast-mode.ps1` dosyasını
 yönetici olarak çalıştırın; işyeri bilgisayarında (yönetici yoksa) kapalı bırakın, Frunner seçili klasörleri arar.
 
-Hiçbir veri bilgisayarınızdan çıkmaz: indeksler yereldir, ağa yalnızca TCMB kur sorgusu ve sizin açtığınız web
-sayfaları için çıkılır.
+**Güncelleme:** kurulum paketiyle kurulan sürüm yeni sürümü kendisi indirir, siz onaylayınca kurar (Ayarlar →
+Hakkında ya da tepsi menüsü). 0.5.0'dan geçerken yeni Setup'ı bir kez elle çalıştırın. Taşınabilir zip kendini
+güncellemez.
+
+Hiçbir veri bilgisayarınızdan çıkmaz: indeksler yereldir, ağa yalnızca TCMB kur sorgusu, günlük güncelleme denetimi
+(kapatılabilir) ve sizin açtığınız web sayfaları için çıkılır.

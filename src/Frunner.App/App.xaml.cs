@@ -3,6 +3,7 @@ using Frunner.Launcher.Content;
 using Frunner.Launcher.Platform;
 using Frunner.Launcher.Providers;
 using Frunner.Launcher.Settings;
+using Frunner.Launcher.Updates;
 using Frunner.Launcher.Usage;
 using Frunner.Plugins.Assistant;
 using Frunner.Plugins.Exchange;
@@ -57,8 +58,19 @@ public partial class App : Application
         bool startHidden = Environment.GetCommandLineArgs().Contains(Autostart.Flag, StringComparer.OrdinalIgnoreCase);
 
         var icons = new IconService(new ShellIconLoader());
-        var window = _window = new MainWindow(new AppServices(coordinator, files, store, settings, usage, autostart, exe, icons, mail, content), startHidden);
-        _tray = new TrayIcon(window.OnTrayCommand, () => autostart.IsEnabledFor(exe), $"Frunner ({settings.Hotkey})");
+        var updates = new UpdateCoordinator(new VelopackEngine(), () => settings.AutoUpdate);
+        var window = _window = new MainWindow(new AppServices(coordinator, files, store, settings, usage, autostart, exe, icons, mail, content, updates), startHidden);
+        _tray = new TrayIcon(window.OnTrayCommand, () => autostart.IsEnabledFor(exe), $"Frunner ({settings.Hotkey})",
+            () => updates.Status is { State: UpdateState.Ready, Version: { } v } ? v : null);
+        string? announced = null;
+        void AnnounceUpdate()
+        {
+            if (updates.Status is not { State: UpdateState.Ready, Version: { } v } || v == announced) return;
+            announced = v;
+            _tray?.ShowBalloon("Frunner", Frunner.Core.Loc.F("Frunner {0} hazır. Kurmak için simgeye sağ tıkla.", v));
+        }
+        updates.Changed += () => window.DispatcherQueue.TryEnqueue(AnnounceUpdate);
+        window.UpdateRequested += () => { if (updates.ApplyAfterExit()) window.Quit(); };
         window.HotkeyChanged += text => _tray?.SetTooltip($"Frunner ({text})");
         window.QuitRequested += async () =>
         {
@@ -69,13 +81,16 @@ public partial class App : Application
             try { await content.DisposeAsync().AsTask().WaitAsync(TimeSpan.FromSeconds(2)); } catch (TimeoutException) { } // commit atomik: yarım yazma kalmaz
             icons.Dispose();
             usage.Dispose();
-            Exit();
+            updates.Dispose();
+            Exit(); // güncelleme istendiyse kurucu bu sürecin kapanmasını bekliyor
         };
         if (!startHidden) window.Activate();
         mail.Start();
         content.Start();
         _ = apps.WarmUpAsync();
         _ = rates.WarmUpAsync();
+        updates.Start();
+        AnnounceUpdate(); // önceki açılışta indirilmiş sürüm
         await files.StartAsync();
     }
 }

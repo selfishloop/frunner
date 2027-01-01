@@ -368,7 +368,7 @@ file|ege plastik teklif dosyası
 other|almanca çevri lazım sözleşme için
 mail|gönderilenlr kutusunda ara
 app|ağ bağlantılaarını göster
-mail|serkanın gönderdiğii bütçe maili
+mail|mehmetın gönderdiğii bütçe maili
 file|jpg dosyaları
 rate|ay bası euro kuru
 calc|2300 yüzde 18

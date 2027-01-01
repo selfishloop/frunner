@@ -17,6 +17,5 @@
   <ItemGroup>
     <Using Include="Xunit" />
     <Content Include="$(FrunnerRustDll)" Condition="Exists('$(FrunnerRustDll)')" Link="frunner_index_capi.dll" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(FrunnerSiftwakeDll)" Condition="Exists('$(FrunnerSiftwakeDll)')" Link="siftwake_capi.dll" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

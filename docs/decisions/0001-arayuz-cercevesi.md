@@ -2,7 +2,7 @@
 
 - Durum: **Kabul edildi** (2026-09-28): WinUI 3 + Native AOT
 - Tarih: 2026-09-27
-- Karar veren: Serkan
+- Karar veren: Selfishloop
 
 ## Bağlam
 
@@ -103,7 +103,7 @@ sürecinin Native AOT ile derlenebilmesi isteniyor. WPF .NET 10'da AOT (ve trimm
 
 ## Karar
 
-**WinUI 3 + Native AOT** (2026-09-28, Serkan).
+**WinUI 3 + Native AOT** (2026-09-28, Selfishloop).
 
 Sonuçları:
 - TextBox'larda `IsSpellCheckEnabled` / `IsTextPredictionEnabled` kapalı olacak.

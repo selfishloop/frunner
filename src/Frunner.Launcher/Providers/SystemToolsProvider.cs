@@ -21,6 +21,34 @@ public sealed class SystemToolsProvider : IResultProvider
     }
 
     static readonly IReadOnlyList<LaunchResult> None = [];
+
+    // Denetim Masası öğelerinin kendi ikonları (kabuk adresi). .cpl dosyasının kendisi yalnızca genel "dişli kâğıt" ikonunu verir.
+    const string ControlPanel = @"shell:::{26EE0668-A00A-44D7-9371-BEB064C98683}\0\::";
+    const string SettingsApp = @"shell:AppsFolder\windows.immersivecontrolpanel_cw5n1h2txyewy!microsoft.windows.immersivecontrolpanel";
+
+    static readonly Dictionary<string, string> CplIcons = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["ncpa.cpl"] = "shell:::{7007ACC7-3202-11D1-AAD2-00805FC1270E}",
+        ["appwiz.cpl"] = ControlPanel + "{7b81be6a-ce2b-4676-a29e-eb907a5126c5}",
+        ["sysdm.cpl"] = ControlPanel + "{BB06C0E4-D293-4f75-8A90-CB05B6477EEE}",
+        ["powercfg.cpl"] = ControlPanel + "{025A5937-A6BE-4686-A844-36FE4BEC8B6D}",
+        ["inetcpl.cpl"] = ControlPanel + "{A3DD4F92-658A-410F-84FD-6FBBBEF2FFFE}",
+        ["firewall.cpl"] = ControlPanel + "{4026492F-2F69-46B8-B9BF-5654FC07E423}",
+        ["mmsys.cpl"] = ControlPanel + "{F2DDFC82-8F12-4CDD-B7DC-D4FE1425AA4D}",
+        ["main.cpl"] = ControlPanel + "{6C8EEC18-8D75-41B2-A177-8831D59D2D50}",
+        ["timedate.cpl"] = ControlPanel + "{E2E7934B-DCE5-43C4-9576-7FE4F75E7480}",
+        ["intl.cpl"] = ControlPanel + "{62D8ED13-C9D0-4CE8-A914-47DD628FB1B0}",
+        ["nusrmgr.cpl"] = ControlPanel + "{60632754-c523-4b62-b45c-4172da012619}",
+    };
+
+    /// <summary>Hedefin kendi ikonu yoksa (ya da genel ikonsa) Windows'un o araç için gösterdiği ikonun kabuk adresi; yoksa null.
+    /// Hedefe göre bakılır, böylece "son açılanlar"daki kayıtlar da aynı ikonu alır.</summary>
+    public static string? ShellIconFor(string target)
+    {
+        if (target.StartsWith("ms-settings:", StringComparison.OrdinalIgnoreCase)) return SettingsApp;
+        if (target.Equals("exec:rundll32.exe sysdm.cpl,EditEnvironmentVariables", StringComparison.OrdinalIgnoreCase)) return CplIcons["sysdm.cpl"];
+        return target.EndsWith(".cpl", StringComparison.OrdinalIgnoreCase) && CplIcons.TryGetValue(Path.GetFileName(target), out var icon) ? icon : null;
+    }
     const int ScorePenalty = 120; // aynı adla bir uygulama kısayolu varsa o önde kalsın
 
     static string Sys(string file) => Path.Combine(Environment.SystemDirectory, file);
@@ -116,9 +144,10 @@ public sealed class SystemToolsProvider : IResultProvider
             var tool = Tools[i];
             var score = Match(Names[i], FuzzyPools[i], foldedQuery);
             if (score < 0) continue;
-            // Başlık şimdiki dilde, altyazıda öbür dil (aramada ikisi de bulunur)
-            var (title, other) = Loc.IsTurkish ? (tool.Title, tool.English) : (tool.English, tool.Title);
-            results.Add(new LaunchResult(ResultKind.App, title, Loc.T("Sistem") + " · " + other, tool.Target, score - ScorePenalty));
+            // Araç adları yalnız Türkçe ve İngilizce: Türkçe ve English'te altyazı öbür adı da gösterir, diğer dillerde İngilizce ad yeter.
+            var (title, other) = Loc.IsTurkish ? (tool.Title, tool.English) : (tool.English, Loc.Code == "en" ? tool.Title : null);
+            var subtitle = other is null ? Loc.T("Sistem") : Loc.T("Sistem") + " · " + other;
+            results.Add(new LaunchResult(ResultKind.App, title, subtitle, tool.Target, score - ScorePenalty));
         }
         return Task.FromResult<IReadOnlyList<LaunchResult>>(results);
     }

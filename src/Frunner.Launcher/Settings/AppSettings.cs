@@ -14,7 +14,7 @@ public sealed class AppSettings
 
     /// <summary>Görünüm teması: "glass" (yarı saydam cam, varsayılan), "dark" (düz koyu), "light" (düz açık).</summary>
     public string Theme { get; set; } = "glass";
-    /// <summary>Arayüz dili: "auto" (Windows dili), "tr", "en". Dosyada hiç yoksa (eski sürümden gelen ayar) "tr": davranış değişmez; ayar dosyası hiç yoksa (yeni kurulum) SettingsStore "auto" verir.</summary>
+    /// <summary>Arayüz dili: "auto" (Windows dili) ya da Loc.Languages kodu. Dosyada hiç yoksa (eski sürümden gelen ayar) "tr": davranış değişmez; ayar dosyası hiç yoksa (yeni kurulum) SettingsStore "auto" verir.</summary>
     public string Language { get; set; } = "tr";
 
     /// <summary>"chatgpt <soru>" sonrası tarayıcıda Enter'ı Frunner göndersin (ChatGPT adresi soruyu yalnızca kutuya yazıyor).</summary>
@@ -40,6 +40,9 @@ public sealed class AppSettings
 
     /// <summary>"Seçili klasörler" modunda içi taranmayan klasör adları (her derinlikte; klasörün kendisi bulunur). Eski ayar dosyalarında yoksa varsayılan liste gelir.</summary>
     public List<string> ExcludedFolderNames { get; set; } = [.. Frunner.Launcher.Native.FolderDefaults.ExcludedNames];
+
+    /// <summary>Yeni sürümü GitHub'dan kendiliğinden denetle ve indir (yalnız kurulum paketiyle kurulanlar). Kurulum yine onay ister.</summary>
+    public bool AutoUpdate { get; set; } = true;
 
     /// <summary>Oturum açılınca Frunner tepside başlasın (HKCU Run). Tepsi menüsünden değiştirilir.</summary>
     public bool StartWithWindows { get; set; } = true;

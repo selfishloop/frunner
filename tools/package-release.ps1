@@ -8,7 +8,7 @@
   3. writes Frunner-<version>-portable-win-x64.zip
   4. runs vpk (Velopack) to produce Frunner-win-Setup.exe + update packages
 
-  Needs: VS Build Tools (C++) for AOT, the Rust binaries from the sdb repo (frunner-service.exe), and `vpk`
+  Needs: tools\build-siftwake.ps1 run once, VS Build Tools (C++) for AOT, the Rust binaries from the sdb repo (frunner-service.exe), and `vpk`
   (dotnet tool install -g vpk).
 
 .EXAMPLE
@@ -16,8 +16,6 @@
 #>
 param(
     [string]$ServiceExe = 'D:\Vibeprojects\sdb\target\release\frunner-service.exe',
-    # Siftwake C ABI v2 DLL (tag v0.3.1). The siftwake repo HEAD is a newer ABI, so build the DLL from the tag.
-    [string]$SiftwakeDll = '',
     [switch]$SkipPublish,
     [switch]$SkipInstaller
 )
@@ -35,8 +33,7 @@ if (-not $SkipPublish) {
     $vs = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer"
     if (Test-Path $vs) { $env:PATH += ";$vs" }
     if (Test-Path $app) { Remove-Item $app -Recurse -Force }
-    if (-not $SiftwakeDll -or -not (Test-Path $SiftwakeDll)) { throw 'Pass -SiftwakeDll <path to siftwake_capi.dll built from tag v0.3.1>' }
-    dotnet publish $csproj -c Release -r win-x64 -o $app "-p:FrunnerSiftwakeDll=$SiftwakeDll"
+    dotnet publish $csproj -c Release -r win-x64 -o $app
     if ($LASTEXITCODE -ne 0) { throw 'dotnet publish failed' }
     # Outlook mail sync helper (not AOT: classic Outlook COM), single-file self-contained, goes next to Frunner.exe.
     $mail = Join-Path $out 'mailsync'
@@ -84,9 +81,10 @@ if (-not $SkipInstaller) {
     $vpkOut = Join-Path $out 'installer'
     if (Test-Path $vpkOut) { Remove-Item $vpkOut -Recurse -Force }
     # packId is not "Frunner": Velopack owns %LOCALAPPDATA%\<packId> and would share it with the user's settings folder.
-    vpk pack --packId FrunnerApp --packTitle Frunner --packAuthors Serkan --packVersion $version `
+    vpk pack --packId FrunnerApp --packTitle Frunner --packAuthors Selfishloop --packVersion $version `
         --packDir $stage --mainExe Frunner.exe --icon (Join-Path $root 'src\Frunner.App\Assets\app.ico') --outputDir $vpkOut
     if ($LASTEXITCODE -ne 0) { throw 'vpk pack failed' }
+    Write-Host '== GitHub release icin: Setup.exe, portable zip, releases.win.json ve *-full.nupkg (son ikisi otomatik guncelleme icin sart)'
     Get-ChildItem $vpkOut | Select-Object Name, @{n = 'MB'; e = { [math]::Round($_.Length / 1MB, 1) } } | Format-Table -AutoSize
 }
 Write-Host '== Done'

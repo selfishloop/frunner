@@ -183,7 +183,7 @@ app|whatsapp desktop
 other|tedarik zinciri yonetimi nedir
 file|sözleşmeler klasörü nerede
 rate|dolar kuru bugün
-mail|serkan beyin attigi teklif maili
+mail|mehmet beyin attigi teklif maili
 app|exceli ac
 other|rakip analizi nasil yapilir
 file|yıllık_rapor.pdf
@@ -433,7 +433,7 @@ app|git bash aç
 other|sosyal medya yönetimi
 file|sunum_taslagi.pptx
 rate|bugünkü euro kuru
-mail|serkan bey e-postaları
+mail|mehmet bey e-postaları
 app|terminal aç
 other|içerik pazarlaması
 file|sozlesme_imzali.pdf nerede

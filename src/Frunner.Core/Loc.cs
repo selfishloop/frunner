@@ -5,57 +5,83 @@ using System.Text;
 namespace Frunner.Core;
 
 /// <summary>
-/// Arayüz dili (Türkçe / English), canlı değişir. Anahtar = Türkçe metnin kendisi: <c>Loc.T("Aç")</c> Türkçede aynen döner, İngilizcede sözlükten
-/// ("Open"). Sözlükte olmayan metin Türkçe kalır (testler her çağrının sözlükte karşılığı olduğunu doğrular). Biçimli metin: <c>Loc.F("{0} sonuç", n)</c>.
-/// Native AOT uyumlu: yansıma/kaynak çözümleyici yok, düz sözlük.
-/// Dil ayarı: "auto" (Windows arayüz dili; Türkçe ise Türkçe, değilse English), "tr", "en".
+/// Arayüz dili, canlı değişir. Anahtar = Türkçe metnin kendisi: <c>Loc.T("Aç")</c> Türkçede aynen döner, diğer dillerde o dilin sözlüğünden
+/// gelir; orada yoksa English, o da yoksa Türkçe kalır (testler her çağrının her sözlükte karşılığı olduğunu doğrular). Biçimli metin:
+/// <c>Loc.F("{0} sonuç", n)</c>. Native AOT uyumlu: yansıma/kaynak çözümleyici yok, düz sözlük (yalnız kullanılan dil kurulur).
+/// Dil ayarı: "auto" (Windows arayüz dili; desteklenmiyorsa English) ya da <see cref="Languages"/> kodlarından biri.
 /// </summary>
 public static partial class Loc
 {
-    static volatile bool _turkish = true;
+    static volatile string _code = "tr";
     static readonly Lock Gate = new();
 
-    public static bool IsTurkish => _turkish;
-    public static string Code => _turkish ? "tr" : "en";
+    /// <summary>Seçilebilen diller, kendi adlarıyla; LangId = Windows birincil dil kimliği.</summary>
+    public static readonly IReadOnlyList<(string Code, string Name, int LangId)> Languages =
+    [
+        ("tr", "Türkçe", 0x1F), ("en", "English", 0x09), ("de", "Deutsch", 0x07), ("fr", "Français", 0x0C),
+        ("es", "Español", 0x0A), ("it", "Italiano", 0x10), ("pt", "Português", 0x16), ("ru", "Русский", 0x19),
+    ];
+
+    public static bool IsTurkish => _code == "tr";
+    public static string Code => _code;
 
     /// <summary>Dil değişince (canlı güncelleme için).</summary>
     public static event Action? Changed;
 
-    /// <summary>Ayar değerini ("auto"/"tr"/"en") çözer ve etkinleştirir; değiştiyse <see cref="Changed"/> tetiklenir.</summary>
+    /// <summary>Ayar değerini ("auto" ya da dil kodu) çözer ve etkinleştirir; değiştiyse <see cref="Changed"/> tetiklenir.</summary>
     public static void Set(string? setting)
     {
-        bool turkish = Resolve(setting) == "tr";
+        var code = Resolve(setting);
         lock (Gate)
         {
-            if (turkish == _turkish) return;
-            _turkish = turkish;
+            if (code == _code) return;
+            _code = code;
         }
         Changed?.Invoke();
     }
 
-    public static string Resolve(string? setting) => setting?.ToLowerInvariant() switch
+    public static string Resolve(string? setting)
     {
-        "tr" => "tr",
-        "en" => "en",
-        _ => SystemUiIsTurkish() ? "tr" : "en",
-    };
+        var wanted = setting?.ToLowerInvariant();
+        foreach (var l in Languages)
+            if (l.Code == wanted) return l.Code;
+        return SystemUiLanguage();
+    }
 
     [DllImport("kernel32.dll")]
     private static extern ushort GetUserDefaultUILanguage();
 
-    static bool SystemUiIsTurkish()
+    static string SystemUiLanguage()
     {
-        try { return (GetUserDefaultUILanguage() & 0x3FF) == 0x1F; } // birincil dil kimliği 0x1F = Türkçe
-        catch (Exception e) when (e is DllNotFoundException or EntryPointNotFoundException) { return false; }
+        try
+        {
+            int primary = GetUserDefaultUILanguage() & 0x3FF;
+            foreach (var l in Languages)
+                if (l.LangId == primary) return l.Code;
+        }
+        catch (Exception e) when (e is DllNotFoundException or EntryPointNotFoundException) { }
+        return "en";
     }
+
+    static Dictionary<string, string> TableFor(string code) => code switch
+    {
+        "de" => German,
+        "fr" => French,
+        "es" => Spanish,
+        "it" => Italian,
+        "pt" => Portuguese,
+        "ru" => Russian,
+        _ => English,
+    };
 
     // ---- metin
 
     public static string T(string turkish)
     {
-        if (_turkish) return turkish;
-        if (English.TryGetValue(turkish, out var en)) return en;
-        lock (Gate) return Extra.TryGetValue(turkish, out en) ? en : turkish;
+        var code = _code;
+        if (code == "tr") return turkish;
+        if (TableFor(code).TryGetValue(turkish, out var text) || English.TryGetValue(turkish, out text)) return text;
+        lock (Gate) return Extra.TryGetValue(turkish, out text) ? text : turkish;
     }
 
     // Çalışma zamanında kaydedilen çiftler (veri tablolarındaki adlar: sistem araçları gibi); Retranslate saklı başlıkları çevirebilsin diye.
@@ -95,17 +121,22 @@ public static partial class Loc
     static readonly Lazy<Dictionary<string, string>> Reverse = new(() =>
     {
         var map = new Dictionary<string, string>(StringComparer.Ordinal);
-        foreach (var (tr, en) in English) map.TryAdd(en, tr);
+        foreach (var language in Languages) // saklı metin herhangi bir dilde yazılmış olabilir
+            if (language.Code != "tr")
+                foreach (var (tr, text) in TableFor(language.Code)) map.TryAdd(text, tr);
         return map;
     });
 
-    // ---- sayı ve tarih biçimleri (Türkçe: 1.234,56 · English: 1,234.56)
+    // ---- sayı ve tarih biçimleri (Türkçe: 1.234,56 · English: 1,234.56 · Français/Русский: 1 234,56)
 
-    /// <summary>Testler için: sözlüğün tamamı.</summary>
+    /// <summary>Testler için: bir dilin sözlüğünün tamamı.</summary>
+    internal static IReadOnlyDictionary<string, string> Table(string code) => TableFor(code);
     internal static IReadOnlyDictionary<string, string> EnglishTable => English;
 
-    static char GroupSeparator => _turkish ? '.' : ',';
-    static char DecimalSeparator => _turkish ? ',' : '.';
+    static char GroupSeparator => _code switch { "en" => ',', "fr" or "ru" => '\u00A0', _ => '.' };
+    static char DecimalSeparator => _code == "en" ? '.' : ',';
+    static string DayMonthPattern => _code is "fr" or "es" or "it" or "pt" ? "dd'/'MM" : "dd.MM";
+    static string FullDatePattern => _code == "en" ? "yyyy-MM-dd" : DayMonthPattern + (_code is "fr" or "es" or "it" or "pt" ? "'/'yyyy" : ".yyyy");
 
     public static string Integer(long value)
     {
@@ -146,18 +177,13 @@ public static partial class Loc
         return sb.ToString();
     }
 
-    /// <summary>Türkçe: 24.09 / 24.09.2026 · English: Sep 24 / Sep 24, 2026 (belirsiz ay-gün sırası yok).</summary>
-    public static string ShortDate(DateOnly date, bool withYear) => _turkish
-        ? date.ToString(withYear ? "dd.MM.yyyy" : "dd.MM", CultureInfo.InvariantCulture)
-        : date.ToString(withYear ? "MMM d, yyyy" : "MMM d", CultureInfo.InvariantCulture);
+    /// <summary>Türkçe: 24.09 / 24.09.2026 · English: Sep 24 / Sep 24, 2026 (belirsiz ay-gün sırası yok) · Français: 24/09.</summary>
+    public static string ShortDate(DateOnly date, bool withYear) =>
+        date.ToString(_code == "en" ? (withYear ? "MMM d, yyyy" : "MMM d") : (withYear ? FullDatePattern : DayMonthPattern), CultureInfo.InvariantCulture);
 
     /// <summary>Türkçe: 24.09.2026 14:05 · English: 2026-09-24 14:05.</summary>
-    public static string DateTimeText(DateTime value) => _turkish
-        ? value.ToString("dd.MM.yyyy HH:mm", CultureInfo.InvariantCulture)
-        : value.ToString("yyyy-MM-dd HH:mm", CultureInfo.InvariantCulture);
+    public static string DateTimeText(DateTime value) => value.ToString(FullDatePattern + " HH:mm", CultureInfo.InvariantCulture);
 
     /// <summary>Türkçe: 24.09.2026 · English: 2026-09-24.</summary>
-    public static string DateText(DateTime value) => _turkish
-        ? value.ToString("dd.MM.yyyy", CultureInfo.InvariantCulture)
-        : value.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    public static string DateText(DateTime value) => value.ToString(FullDatePattern, CultureInfo.InvariantCulture);
 }

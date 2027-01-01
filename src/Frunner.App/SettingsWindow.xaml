@@ -48,36 +48,8 @@
                     <StackPanel Spacing="8">
                         <TextBlock Text="Dil" FontWeight="SemiBold" />
                         <TextBlock Text="Arayüz dili hemen değişir; Kaydet'e basmazsan eski dile dönülür." TextWrapping="Wrap" Opacity="0.7" />
-                        <Border CornerRadius="10" BorderThickness="1" BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}">
-                            <StackPanel>
-                                <Border x:Name="LangAuto" Padding="14,11" Background="Transparent" Tapped="Language_Tapped" Tag="auto" AutomationProperties.Name="Otomatik">
-                                    <Grid ColumnSpacing="12">
-                                        <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
-                                        <StackPanel>
-                                            <TextBlock Text="Otomatik" />
-                                            <TextBlock Text="Windows'un arayüz dilini kullanır (Türkçe ya da English)." FontSize="12" Opacity="0.65" />
-                                        </StackPanel>
-                                        <FontIcon x:Name="LangAutoCheck" Grid.Column="1" Glyph="&#xE73E;" FontSize="16" VerticalAlignment="Center" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
-                                    </Grid>
-                                </Border>
-                                <Border Height="1" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
-                                <Border x:Name="LangTr" Padding="14,11" Background="Transparent" Tapped="Language_Tapped" Tag="tr" AutomationProperties.Name="Türkçe">
-                                    <Grid ColumnSpacing="12">
-                                        <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
-                                        <TextBlock Text="Türkçe" />
-                                        <FontIcon x:Name="LangTrCheck" Grid.Column="1" Glyph="&#xE73E;" FontSize="16" VerticalAlignment="Center" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
-                                    </Grid>
-                                </Border>
-                                <Border Height="1" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
-                                <Border x:Name="LangEn" Padding="14,11" Background="Transparent" Tapped="Language_Tapped" Tag="en" AutomationProperties.Name="English">
-                                    <Grid ColumnSpacing="12">
-                                        <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
-                                        <TextBlock Text="English" />
-                                        <FontIcon x:Name="LangEnCheck" Grid.Column="1" Glyph="&#xE73E;" FontSize="16" VerticalAlignment="Center" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
-                                    </Grid>
-                                </Border>
-                            </StackPanel>
-                        </Border>
+                        <ComboBox x:Name="LanguageBox" MinWidth="220" SelectionChanged="LanguageBox_SelectionChanged" AutomationProperties.Name="Dil" />
+                        <TextBlock Text="Windows'un arayüz dilini kullanır; desteklenmiyorsa English." TextWrapping="Wrap" Opacity="0.65" FontSize="12" />
                     </StackPanel>
 
                     <StackPanel Spacing="8">
@@ -348,40 +320,58 @@
                 <StackPanel x:Name="PageAbout" Spacing="18" Visibility="Collapsed">
                     <StackPanel Orientation="Horizontal" Spacing="16">
                         <Image Source="ms-appx:///Assets/logo.png" Width="64" Height="64" />
-                        <StackPanel VerticalAlignment="Center">
+                        <StackPanel VerticalAlignment="Center" Spacing="2">
                             <TextBlock Text="Frunner" FontSize="24" FontWeight="SemiBold" />
-                            <TextBlock x:Name="AboutTagline" Text="Windows için anında dosya arama ve uygulama başlatıcı" Opacity="0.7" TextWrapping="Wrap" />
+                            <TextBlock x:Name="AboutVersion" Opacity="0.7" IsTextSelectionEnabled="True" />
                         </StackPanel>
                     </StackPanel>
 
-                    <Grid ColumnSpacing="16" RowSpacing="8">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="130" />
-                            <ColumnDefinition Width="*" />
-                        </Grid.ColumnDefinitions>
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" />
-                        </Grid.RowDefinitions>
-                        <TextBlock Text="Sürüm" Opacity="0.7" />
-                        <TextBlock x:Name="AboutVersion" Grid.Column="1" IsTextSelectionEnabled="True" />
-                        <TextBlock Grid.Row="1" Text="Derleme numarası" Opacity="0.7" />
-                        <TextBlock x:Name="AboutBuild" Grid.Row="1" Grid.Column="1" IsTextSelectionEnabled="True" />
-                        <TextBlock Grid.Row="2" Text="Derleme tarihi" Opacity="0.7" />
-                        <TextBlock x:Name="AboutDate" Grid.Row="2" Grid.Column="1" IsTextSelectionEnabled="True" />
-                        <TextBlock Grid.Row="3" Text="Geliştirici" Opacity="0.7" />
-                        <TextBlock x:Name="AboutDeveloper" Grid.Row="3" Grid.Column="1" IsTextSelectionEnabled="True" />
-                        <TextBlock Grid.Row="4" Text="Çalışma zamanı" Opacity="0.7" />
-                        <TextBlock x:Name="AboutRuntime" Grid.Row="4" Grid.Column="1" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
-                        <TextBlock Grid.Row="5" Text="İşletim sistemi" Opacity="0.7" />
-                        <TextBlock x:Name="AboutOs" Grid.Row="5" Grid.Column="1" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
-                        <TextBlock Grid.Row="6" Text="Ayar klasörü" Opacity="0.7" />
-                        <TextBlock x:Name="AboutDataFolder" Grid.Row="6" Grid.Column="1" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
-                    </Grid>
+                    <TextBlock x:Name="AboutTagline" Text="Windows için anında dosya arama ve uygulama başlatıcı" Opacity="0.8" TextWrapping="Wrap" />
 
-                    <StackPanel Orientation="Horizontal" Spacing="12">
-                        <Button x:Name="AboutCopyButton" Content="Bilgileri kopyala" Click="AboutCopyButton_Click" />
-                        <TextBlock x:Name="AboutNote" VerticalAlignment="Center" />
+                    <Border CornerRadius="8" Padding="14" BorderThickness="1"
+                            Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
+                        <StackPanel Spacing="10">
+                            <TextBlock Text="Güncelleme" FontWeight="SemiBold" />
+                            <TextBlock x:Name="UpdateText" TextWrapping="Wrap" Opacity="0.8" />
+                            <Button x:Name="UpdateCheckButton" Content="Şimdi denetle" Click="UpdateCheckButton_Click" />
+                            <Button x:Name="UpdateApplyButton" Content="Kur ve yeniden başlat" Click="UpdateApplyButton_Click" Visibility="Collapsed" Style="{StaticResource AccentButtonStyle}" />
+                            <ToggleSwitch x:Name="AutoUpdateSwitch" Header="Güncellemeleri otomatik denetle" OnContent="Açık" OffContent="Kapalı" />
+                        </StackPanel>
+                    </Border>
+
+                    <StackPanel Spacing="8">
+                        <StackPanel Orientation="Horizontal" Spacing="16">
+                            <HyperlinkButton Content="GitHub" NavigateUri="https://github.com/selfishloop/frunner" Padding="0" />
+                            <HyperlinkButton Content="Teknik ayrıntılar" Click="AboutDetails_Click" Padding="0" />
+                        </StackPanel>
+
+                        <StackPanel x:Name="AboutDetails" Spacing="12" Visibility="Collapsed">
+                            <Grid ColumnSpacing="16" RowSpacing="6">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="130" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" /><RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <TextBlock Text="Derleme numarası" Opacity="0.7" FontSize="12" />
+                                <TextBlock x:Name="AboutBuild" Grid.Column="1" FontSize="12" IsTextSelectionEnabled="True" />
+                                <TextBlock Grid.Row="1" Text="Derleme tarihi" Opacity="0.7" FontSize="12" />
+                                <TextBlock x:Name="AboutDate" Grid.Row="1" Grid.Column="1" FontSize="12" IsTextSelectionEnabled="True" />
+                                <TextBlock Grid.Row="2" Text="Çalışma zamanı" Opacity="0.7" FontSize="12" />
+                                <TextBlock x:Name="AboutRuntime" Grid.Row="2" Grid.Column="1" FontSize="12" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
+                                <TextBlock Grid.Row="3" Text="İşletim sistemi" Opacity="0.7" FontSize="12" />
+                                <TextBlock x:Name="AboutOs" Grid.Row="3" Grid.Column="1" FontSize="12" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
+                                <TextBlock Grid.Row="4" Text="Ayar klasörü" Opacity="0.7" FontSize="12" />
+                                <TextBlock x:Name="AboutDataFolder" Grid.Row="4" Grid.Column="1" FontSize="12" IsTextSelectionEnabled="True" TextWrapping="Wrap" />
+                            </Grid>
+                            <StackPanel Orientation="Horizontal" Spacing="12">
+                                <Button x:Name="AboutCopyButton" Content="Bilgileri kopyala" Click="AboutCopyButton_Click" />
+                                <TextBlock x:Name="AboutNote" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </StackPanel>
                     </StackPanel>
 
                     <TextBlock x:Name="AboutCopyright" Opacity="0.6" FontSize="12" TextWrapping="Wrap" />

@@ -19,6 +19,8 @@ public static class IconKey
 
     public static IconRequest? For(LaunchResult r)
     {
+        if (r.Kind == ResultKind.App && Providers.SystemToolsProvider.ShellIconFor(r.Target) is { } shell)
+            return new IconRequest("path:" + shell.ToUpperInvariant(), IconSource.ShellItem, shell);
         switch (r.Kind)
         {
             case ResultKind.Calculation or ResultKind.WebSearch or ResultKind.Web or ResultKind.Mail:

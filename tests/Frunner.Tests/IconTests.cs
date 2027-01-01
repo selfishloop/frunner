@@ -68,4 +68,15 @@ public class IconTests
         Assert.False(cache.TryGet("b", out _));
         Assert.True(cache.TryGet("c", out _));
     }
+
+    [Theory]
+    [InlineData(@"C:\Windows\System32\appwiz.cpl", "{7b81be6a-ce2b-4676-a29e-eb907a5126c5}")]
+    [InlineData("ms-settings:display", "immersivecontrolpanel")]
+    [InlineData("exec:rundll32.exe sysdm.cpl,EditEnvironmentVariables", "{BB06C0E4-D293-4f75-8A90-CB05B6477EEE}")]
+    public void SystemToolsUseTheirOwnShellIcon(string target, string expected)
+    {
+        var request = IconKey.For(R(ResultKind.App, target))!;
+        Assert.Equal(IconSource.ShellItem, request.Source);
+        Assert.Contains(expected, request.Path, StringComparison.OrdinalIgnoreCase);
+    }
 }

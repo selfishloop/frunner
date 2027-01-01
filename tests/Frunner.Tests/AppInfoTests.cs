@@ -15,7 +15,7 @@ public sealed class AppInfoTests
     [Fact]
     public void Summary_SkipsEmptyParts()
     {
-        Assert.Equal("0.2.0 · derleme 187 · abc1234", new AppInfo("Frunner", "0.2.0", "abc1234", "187", "2026-10-03 10:00", "Serkan").Summary);
+        Assert.Equal("0.2.0 · derleme 187 · abc1234", new AppInfo("Frunner", "0.2.0", "abc1234", "187", "2026-10-03 10:00", "Selfishloop").Summary);
         Assert.Equal("0.2.0", new AppInfo("Frunner", "0.2.0", "", "0", "", "").Summary);
     }
 

@@ -144,7 +144,7 @@ public static class Calculator
 
         static decimal ParseNumber(string token)
         {
-            if (!Frunner.Core.Loc.IsTurkish) return ParseEnglishNumber(token); // English arayüz: 1,234.56 (virgül binlik, nokta ondalık)
+            if (Frunner.Core.Loc.Code == "en") return ParseEnglishNumber(token); // English arayüz: 1,234.56 (virgül binlik, nokta ondalık)
             string normalized;
             if (token.Contains(','))
             {

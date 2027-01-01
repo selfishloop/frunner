@@ -431,7 +431,7 @@ rate|çek krounu liraya çevirmek istiyorm
 app|karakter eşlem
 app|windows ses karıştrıcı
 rate|32 singapur doları euro olarak ne eder
-mail|dün attığım mailde serkan kime kısmında mıydı
+mail|dün attığım mailde mehmet kime kısmında mıydı
 other|stok hatasına dair müşterye göndereceğim bir cevap epostası hazırla
 rate|2000 macar forinti lira olarak ne yapar
 file|malzmeler.csv

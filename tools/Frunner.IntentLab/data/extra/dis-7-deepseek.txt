@@ -1081,8 +1081,8 @@ leventten gelen mail	mail
 levente attığım mail	mail
 buraktan gelen mail	mail
 burak a attığım mail	mail
-serkandan gelen mail	mail
-serkana attığım mail	mail
+mehmetdan gelen mail	mail
+mehmeta attığım mail	mail
 volkandan gelen mail	mail
 volkana attığım maili bul	mail
 erdal dan gelen mail	mail

@@ -25,7 +25,7 @@ using WindowActivatedEventArgs = Microsoft.UI.Xaml.WindowActivatedEventArgs;
 namespace Frunner.App;
 
 public sealed record AppServices(SearchCoordinator Coordinator, FileSearchProvider Files, SettingsStore Store, AppSettings Settings,
-    UsageStore Usage, Autostart Autostart, string ExePath, IconService Icons, MailProvider Mail, Frunner.Launcher.Content.ContentSearchProvider Content);
+    UsageStore Usage, Autostart Autostart, string ExePath, IconService Icons, MailProvider Mail, Frunner.Launcher.Content.ContentSearchProvider Content, Frunner.Launcher.Updates.UpdateCoordinator Updates);
 
 public sealed partial class MainWindow : Window
 {
@@ -51,6 +51,8 @@ public sealed partial class MainWindow : Window
     string _displayKey = "";
 
     public event Action? QuitRequested;
+    /// <summary>Kullanıcı indirilmiş sürümü kurmak istedi (tepsi ya da Ayarlar → Hakkında).</summary>
+    public event Action? UpdateRequested;
 
     public MainWindow(AppServices services, bool startHidden)
     {
@@ -703,7 +705,7 @@ public sealed partial class MainWindow : Window
         if (_hotkey.Registered) HideLauncher();
     }
 
-    void Quit()
+    public void Quit()
     {
         _hotkey.Dispose();
         _glow.Dispose();
@@ -719,8 +721,11 @@ public sealed partial class MainWindow : Window
             case TrayCommand.OpenSettings: OpenSettings(); break;
             case TrayCommand.ToggleAutostart: ToggleAutostart(); break;
             case TrayCommand.Quit: Quit(); break;
+            case TrayCommand.Update: RequestUpdate(); break;
         }
     }
+
+    public void RequestUpdate() => UpdateRequested?.Invoke();
 
     void ToggleAutostart()
     {

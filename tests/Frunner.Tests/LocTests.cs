@@ -52,7 +52,7 @@ public sealed partial class LocTests : IDisposable
     }
 
     // Marka ve iki dilde aynı yazılan metinler sözlükte olmayabilir.
-    static bool IntentionallySame(string key) => key is "Frunner" or "Outlook" or "Türkçe" or "English";
+    static bool IntentionallySame(string key) => key is "Frunner" or "Outlook";
 
     [Fact]
     public void ManuallyPassedLabels_AreTranslated()
@@ -67,6 +67,35 @@ public sealed partial class LocTests : IDisposable
     {
         var bad = Loc.EnglishTable.Where(p => Slots(p.Key) != Slots(p.Value)).Select(p => p.Key).ToList();
         Assert.True(bad.Count == 0, "{n} yer tutucuları uyuşmuyor:\n" + string.Join("\n", bad));
+    }
+
+    public static TheoryData<string> OtherLanguages => new(Loc.Languages.Select(l => l.Code).Where(c => c is not ("tr" or "en")));
+
+    [Theory]
+    [MemberData(nameof(OtherLanguages))]
+    public void EveryLanguage_CoversAllTexts_WithTheSamePlaceholders(string code)
+    {
+        var table = Loc.Table(code);
+        var bad = Loc.EnglishTable.Keys.Where(k => !table.TryGetValue(k, out var v) || string.IsNullOrWhiteSpace(v) || Slots(k) != Slots(v)).ToList();
+        Assert.True(bad.Count == 0, code + " eksik ya da {n} uyuşmuyor:\n" + string.Join("\n", bad));
+        Assert.Equal(Loc.EnglishTable.Count, table.Count);
+    }
+
+    [Fact]
+    public void OtherLanguages_TranslateFormatAndRetranslate()
+    {
+        Loc.Set("de");
+        Assert.Equal("Öffnen", Loc.T("Aç"));
+        Assert.Equal("24 Treffer", Loc.F("{0} sonuç", 24));
+        Assert.Equal("1.234,5", Loc.Number(1234.5m));
+        Assert.Equal("24.09.2026", Loc.ShortDate(new DateOnly(2026, 9, 24), true));
+        Loc.Set("fr");
+        Assert.Equal("1\u00A0234,5", Loc.Number(1234.5m));
+        Assert.Equal("24/09/2026", Loc.ShortDate(new DateOnly(2026, 9, 24), true));
+        Assert.Equal("Application", Loc.Retranslate("App"));   // saklı English başlık
+        Assert.Equal("Application", Loc.Retranslate("Uygulama"));
+        Loc.Set("tr");
+        Assert.Equal("Uygulama", Loc.Retranslate("Application"));
     }
 
     static string Slots(string s) => string.Join(",", Regex.Matches(s, @"\{(\d+)\}").Select(m => m.Groups[1].Value).OrderBy(x => x));
@@ -193,16 +222,15 @@ public sealed partial class LocTests : IDisposable
     }
 
     [Theory]
-    [InlineData("auto", true)]  // test makinesinin dili belirsiz: yalnızca çökmeden bir dil seçtiğini doğrular
-    [InlineData("tr", true)]
-    [InlineData("en", false)]
-    [InlineData("klingon", true)] // bilinmeyen değer = otomatik
-    public void Resolve_ReturnsASupportedLanguage(string setting, bool turkishExpectedOrAny)
+    [InlineData("tr", "tr")]
+    [InlineData("EN", "en")]
+    [InlineData("ru", "ru")]
+    [InlineData("auto", null)]    // test makinesinin dili belirsiz: desteklenen bir dil seçmeli
+    [InlineData("klingon", null)] // bilinmeyen değer = otomatik
+    public void Resolve_ReturnsASupportedLanguage(string setting, string? expected)
     {
         var code = Loc.Resolve(setting);
-        Assert.Contains(code, new[] { "tr", "en" });
-        if (setting == "tr") Assert.Equal("tr", code);
-        if (setting == "en") Assert.Equal("en", code);
-        Assert.True(turkishExpectedOrAny || code == "en");
+        Assert.Contains(code, Loc.Languages.Select(l => l.Code));
+        if (expected is not null) Assert.Equal(expected, code);
     }
 }

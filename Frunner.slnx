@@ -1,9 +1,4 @@
 <Solution>
-  <Folder Name="/spikes/">
-    <Project Path="spikes/Frunner.Spike.Shared/Frunner.Spike.Shared.csproj" />
-    <Project Path="spikes/Frunner.Spike.Wpf/Frunner.Spike.Wpf.csproj" />
-    <Project Path="spikes/Frunner.Spike.WinUI/Frunner.Spike.WinUI.csproj" />
-  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Frunner.App/Frunner.App.csproj">
       <Platform Project="x64" />

@@ -2,7 +2,7 @@ using System.Runtime.InteropServices;
 
 namespace Frunner.App;
 
-public enum TrayCommand { Show = 1, OpenSettings = 2, ToggleAutostart = 3, Quit = 4 }
+public enum TrayCommand { Show = 1, OpenSettings = 2, ToggleAutostart = 3, Quit = 4, Update = 5 }
 
 /// <summary>
 /// Bildirim alanı simgesi. Sol tık pencereyi açar; sağ tık menü: Göster, Ayarlar dosyası, Windows'la başlat, Çıkış.
@@ -12,7 +12,8 @@ public enum TrayCommand { Show = 1, OpenSettings = 2, ToggleAutostart = 3, Quit 
 sealed unsafe partial class TrayIcon : IDisposable
 {
     const uint WM_NULL = 0, WM_LBUTTONUP = 0x0202, WM_RBUTTONUP = 0x0205, WM_TRAY = 0x8000 + 1;
-    const uint NIM_ADD = 0, NIM_MODIFY = 1, NIM_DELETE = 2, NIF_MESSAGE = 1, NIF_ICON = 2, NIF_TIP = 4;
+    const uint NIM_ADD = 0, NIM_MODIFY = 1, NIM_DELETE = 2, NIF_MESSAGE = 1, NIF_ICON = 2, NIF_TIP = 4, NIF_INFO = 0x10;
+    const uint NIN_BALLOONUSERCLICK = 0x0405;
     const uint MF_STRING = 0, MF_CHECKED = 8, MF_SEPARATOR = 0x800;
     const uint TPM_RIGHTBUTTON = 2, TPM_RETURNCMD = 0x100;
     const uint WS_POPUP = 0x80000000;
@@ -24,10 +25,12 @@ sealed unsafe partial class TrayIcon : IDisposable
     readonly uint _taskbarCreated;
     readonly Action<TrayCommand> _onCommand;
     readonly Func<bool> _autostartEnabled;
+    readonly Func<string?> _updateVersion;
     NOTIFYICONDATAW _data;
 
-    public TrayIcon(Action<TrayCommand> onCommand, Func<bool> autostartEnabled, string tooltip)
+    public TrayIcon(Action<TrayCommand> onCommand, Func<bool> autostartEnabled, string tooltip, Func<string?> updateVersion)
     {
+        _updateVersion = updateVersion;
         _onCommand = onCommand;
         _autostartEnabled = autostartEnabled;
         _current = this;
@@ -77,6 +80,22 @@ sealed unsafe partial class TrayIcon : IDisposable
         Shell_NotifyIconW(NIM_MODIFY, ref _data);
     }
 
+    /// <summary>Tepsi bildirimi; tıklanınca Ayarlar açılır.</summary>
+    public void ShowBalloon(string title, string text)
+    {
+        fixed (char* t = _data.szInfoTitle) Copy(title, new Span<char>(t, 64));
+        fixed (char* b = _data.szInfo) Copy(text, new Span<char>(b, 256));
+        _data.uFlags |= NIF_INFO;
+        Shell_NotifyIconW(NIM_MODIFY, ref _data);
+        _data.uFlags &= ~NIF_INFO; // sonraki değişiklikler bildirimi yinelemesin
+
+        static void Copy(string value, Span<char> to)
+        {
+            to.Clear();
+            value.AsSpan(0, Math.Min(value.Length, to.Length - 1)).CopyTo(to);
+        }
+    }
+
     void Invoke(TrayCommand command)
     {
         try { _onCommand(command); }
@@ -86,6 +105,11 @@ sealed unsafe partial class TrayIcon : IDisposable
     void ShowMenu()
     {
         var menu = CreatePopupMenu();
+        if (_updateVersion() is { } version)
+        {
+            AppendMenuW(menu, MF_STRING, (nint)TrayCommand.Update, Frunner.Core.Loc.F("{0} sürümünü kur ve yeniden başlat", version));
+            AppendMenuW(menu, MF_SEPARATOR, 0, null);
+        }
         AppendMenuW(menu, MF_STRING, (nint)TrayCommand.Show, Frunner.Core.Loc.T("Göster"));
         AppendMenuW(menu, MF_STRING, (nint)TrayCommand.OpenSettings, Frunner.Core.Loc.T("Ayarlar"));
         AppendMenuW(menu, MF_STRING | (_autostartEnabled() ? MF_CHECKED : 0), (nint)TrayCommand.ToggleAutostart, Frunner.Core.Loc.T("Windows'la başlat"));
@@ -114,6 +138,7 @@ sealed unsafe partial class TrayIcon : IDisposable
                     var mouse = (uint)(lParam & 0xFFFF);
                     if (mouse == WM_LBUTTONUP) tray.Invoke(TrayCommand.Show);
                     else if (mouse == WM_RBUTTONUP) tray.ShowMenu();
+                    else if (mouse == NIN_BALLOONUSERCLICK) tray.Invoke(TrayCommand.OpenSettings);
                     return 0;
                 }
                 if (msg == tray._taskbarCreated) { tray.Add(); return 0; } // Gezgin yeniden başladı

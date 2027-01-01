@@ -468,7 +468,7 @@ app|teams uygulamasını aç
 web|ankara izmir kaç saat sürüyor
 chat|müşteri randevu onay e-postası
 file|stok_kodlari_2026.xlsx
-mail|gelen kutusu serkan bey
+mail|gelen kutusu mehmet bey
 rate|200 kanada doları kaç lira
 calc|18500 + 9400
 app|outlook uygulamasını aç
@@ -944,7 +944,7 @@ app|outlook başlat
 web|marmaray saatleri 2026
 chat|müşteriye teslimat bilgilendirme mesajı
 file|musteri_listesi_2026_v2.xlsx
-mail|gelen kutusu serkan
+mail|gelen kutusu mehmet
 rate|1 sterlin kaç tl bugün canlı kur
 calc|125000 + 18000
 app|teams başlat
